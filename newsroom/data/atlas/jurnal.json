@@ -1,7 +1,79 @@
 {
- "diperbarui": "2026-11-30T02:53:50.207513+00:00",
- "edisi": 385,
+ "diperbarui": "2026-11-30T22:51:28.488236+00:00",
+ "edisi": 387,
  "pilihan": [
+  {
+   "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
+   "wadah": "Economics Letters",
+   "doi": "10.1016/j.econlet.2026.113376",
+   "tanggal": "2027-11",
+   "alasan": "Meneliti dampak pajak kendaraan terhadap pengurangan emisi di Indonesia. Studi ini relevan untuk merancang kebijakan lingkungan, transportasi, dan peningkatan kualitas udara di kota-kota besar Indonesia.",
+   "kategori": "KEBIJAKAN & LINGKUNGAN",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Membandingkan berbagai model untuk prakiraan demam berdarah di Indonesia. Hasilnya penting untuk upaya pencegahan dan mitigasi wabah DBD, serta meningkatkan keamanan publik dari penyakit ini.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Mengevaluasi risiko iklim dan kerentanan keanekaragaman hayati lamun di Indonesia. Kajian ini penting untuk mendukung perencanaan tata ruang laut, konservasi ekosistem pesisir, dan keberlanjutan sumber daya bahari.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Mengkaji ekologi politik di balik penurunan perikanan skala kecil di Indonesia. Studi ini relevan untuk memahami dampak pada masyarakat pesisir, ketahanan pangan, dan perumusan kebijakan kelautan nasional.",
+   "kategori": "LAUT & MASYARAKAT",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
+   "wadah": "Geosystems and Geoenvironment",
+   "doi": "10.1016/j.geogeo.2026.100570",
+   "tanggal": "2027-2",
+   "alasan": "Menyelidiki zona permeabel potensial dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan, Indonesia. Penelitian ini penting untuk pengembangan energi terbarukan dan pemahaman geologi di wilayah Sumatera Barat.",
+   "kategori": "SUMBER DAYA & GEOLOGI",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Model Komunikasi Kepemimpinan Adaptif dalam Pemulihan Kepercayaan Nasabah Prioritas di Tengah Volatilitas Pergerakan Indeks Harga Saham Gabungan (IHSG) Berdasarkan Faktor Analisis Teknikal Pasar pada Krisis Perbankan",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2226",
+   "tanggal": "2027-1-10",
+   "alasan": "Meneliti model komunikasi kepemimpinan adaptif dalam pemulihan kepercayaan nasabah prioritas di tengah volatilitas IHSG. Ini relevan untuk menjaga stabilitas keuangan dan manajemen krisis perbankan di Indonesia.",
+   "kategori": "EKONOMI & KEUANGAN",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Representasi Citra Politik Presiden Prabowo Melalui Akun Instagram @bakom.ri pada 100 Hari Pertama Pemerintahan",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2254",
+   "tanggal": "2027-1-10",
+   "alasan": "Menganalisis representasi citra politik Presiden Prabowo melalui akun Instagram @bakom.ri pada 100 hari pertama pemerintahannya. Studi ini penting untuk memahami komunikasi politik dan persepsi publik di Indonesia.",
+   "kategori": "POLITIK & MEDIA",
+   "sejak_edisi": 387
+  },
+  {
+   "judul": "Pengembangan Sistem Informasi Berbasis Web MusiRiverCare untuk Edukasi Lingkungan dan Pelaporan Dugaan Pencemaran Sungai Musi",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2163",
+   "tanggal": "2027-1-10",
+   "alasan": "Mengembangkan sistem informasi berbasis web MusiRiverCare untuk edukasi lingkungan dan pelaporan dugaan pencemaran Sungai Musi. Inisiatif ini penting untuk konservasi sungai dan partisipasi publik dalam menjaga ekosistem perairan Indonesia.",
+   "kategori": "LINGKUNGAN & TEKNOLOGI",
+   "sejak_edisi": 387
+  },
   {
    "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
    "wadah": "Geoscience Frontiers",
@@ -36,78 +108,6 @@
    "tanggal": "2027-1-10",
    "alasan": "Riset ini mengkaji pengaruh iklan pinjaman daring terhadap perilaku konsumtif remaja di Desa Simpang Kubu. Ini penting untuk memahami dampak teknologi finansial dan perlindungan konsumen muda di Indonesia.",
    "kategori": "MASYARAKAT & EKONOMI",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Key determinants of high-performance organisations in accelerating land registration in Indonesia: a configurational analysis",
-   "wadah": "International Journal of Management Practice",
-   "doi": "10.1504/ijmp.2027.10079818",
-   "tanggal": "2027",
-   "alasan": "Studi ini mengidentifikasi determinan organisasi berkinerja tinggi dalam mempercepat pendaftaran tanah di Indonesia. Ini krusial untuk reformasi agraria dan peningkatan tata kelola pemerintahan yang efektif.",
-   "kategori": "KEBIJAKAN PUBLIK",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Targeted metagenomic sequencing for respiratory pathogen detection in hospitalized SARI patients in Indonesia: Comparison with routine RT-qPCR",
-   "wadah": "Diagnostic Microbiology and Infectious Disease",
-   "doi": "10.1016/j.diagmicrobio.2026.117663",
-   "tanggal": "2027-1",
-   "alasan": "Riset ini membandingkan metode deteksi patogen pernapasan pada pasien SARI yang dirawat di rumah sakit di Indonesia. Temuan ini penting untuk meningkatkan diagnostik dan respons terhadap penyakit infeksi di Indonesia.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Biomass potential and sustainability assessment of bioenergy in Indonesia",
-   "wadah": "Environmental Development",
-   "doi": "10.1016/j.envdev.2026.101576",
-   "tanggal": "2027-1",
-   "alasan": "Penelitian ini mengevaluasi potensi biomassa dan keberlanjutan bioenergi di Indonesia. Studi ini krusial untuk perencanaan energi terbarukan nasional dan kebijakan lingkungan yang berkelanjutan.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Seasonal variability of chlorophyll-a and its environmental drivers in the waters of the Kei Islands, Indonesia (2001–2025)",
-   "wadah": "Estuarine, Coastal and Shelf Science",
-   "doi": "10.1016/j.ecss.2026.110409",
-   "tanggal": "2027-1",
-   "alasan": "Riset ini mengkaji variabilitas musiman klorofil-a dan faktor lingkungannya di perairan Kepulauan Kei, Indonesia. Informasi ini penting untuk pemahaman ekologi laut, perikanan, dan dampak perubahan iklim di wilayah pesisir Indonesia.",
-   "kategori": "KELAUTAN & LINGKUNGAN",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Asesmen Pasca-MEF dalam Holding Defend ID Terhadap Resiliensi Manajemen Industri Pertahanan Indonesia",
-   "wadah": "JENIUS : Jurnal Terapan Teknik Industri",
-   "doi": "10.37373/jenius.v8i1.2344",
-   "tanggal": "2027-5-31",
-   "alasan": "Meneliti ketahanan manajemen industri pertahanan Indonesia pasca restrukturisasi holding Defend ID. Relevan bagi pembaca untuk memahami kemandirian pertahanan negara, efisiensi manajemen, dan efektivitas kebijakan pemerintah di sektor strategis.",
-   "kategori": "PERTAHANAN NASIONAL",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Mengkaji hambatan pengembangan panas bumi di Indonesia, khususnya di cekungan sedimen, serta tinjauan kebijakan. Penting untuk memahami potensi energi bersih nasional dan tantangan dalam mencapai ketahanan energi hijau Indonesia.",
-   "kategori": "ENERGI TERBARUKAN",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Membahas kontrol operasional penambangan timah lepas pantai yang terfragmentasi di Pulau Bangka. Relevan menyoroti isu tata kelola sumber daya, konflik kepentingan, serta dampaknya terhadap lingkungan dan masyarakat pesisir di Indonesia.",
-   "kategori": "SUMBER DAYA PESISIR",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Menjelajahi faktor-faktor di balik keberhasilan konservasi di Raja Ampat, Indonesia. Studi ini relevan untuk memahami model perlindungan alam yang efektif dan peran masyarakat lokal dalam menjaga keanekaragaman hayati laut Indonesia.",
-   "kategori": "KONSERVASI LAUT",
    "sejak_edisi": 385
   }
  ]
