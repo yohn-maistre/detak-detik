@@ -4,8 +4,45 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-11-27T19:06:35+00:00",
+ "diambil": "2026-12-01T10:04:57+00:00",
  "acara": [
+  {
+   "id": "22a85417cacc",
+   "url": "https://setkab.go.id/presiden-prabowo-optimistis-indonesia-terus-melaju-meski-hadapi-berbagai-gangguan/",
+   "judul": "Presiden Prabowo Optimistis Indonesia Terus Melaju Meski Hadapi Berbagai Gangguan",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-11-29",
+   "tanggal_terbit": "2026-11-29",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "ac8ccccff356",
+   "url": "https://setkab.go.id/presiden-prabowo-resmikan-gedung-harapan-kita-tokushukai-perkuat-layanan-kesehatan-jantung-nasional/",
+   "judul": "Presiden Prabowo Resmikan Gedung Harapan Kita–Tokushukai, Perkuat Layanan Kesehatan Jantung Nasional",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-11-28",
+   "tanggal_terbit": "2026-11-28",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "luar-negeri",
+    "kesehatan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "b9cd21595f42",
    "url": "https://setkab.go.id/presiden-prabowo-hadiri-puncak-peringatan-hari-guru-nasional-2026/",
@@ -23,6 +60,23 @@
    "kota": null,
    "prov": "32",
    "prov_nama": "Jawa Barat"
+  },
+  {
+   "id": "29eb6ad775dc",
+   "url": "https://setkab.go.id/ekonomi-indonesia-tumbuh-547-persen-di-tengah-gejolak-global-presiden-prabowo-apresiasi-sinergi-sektor-keuangan/",
+   "judul": "Ekonomi Indonesia Tumbuh 5,47 Persen di Tengah Gejolak Global, Presiden Prabowo Apresiasi Sinergi Sektor Keuangan",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-11-27",
+   "tanggal_terbit": "2026-11-27",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
   },
   {
    "id": "bdce87b6b03e",

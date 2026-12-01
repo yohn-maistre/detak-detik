@@ -1,7 +1,79 @@
 {
- "diperbarui": "2026-11-30T22:51:28.488236+00:00",
- "edisi": 387,
+ "diperbarui": "2026-12-01T10:07:52.061544+00:00",
+ "edisi": 388,
  "pilihan": [
+  {
+   "judul": "Asesmen Pasca-MEF dalam Holding Defend ID Terhadap Resiliensi Manajemen Industri Pertahanan Indonesia",
+   "wadah": "JENIUS : Jurnal Terapan Teknik Industri",
+   "doi": "10.37373/jenius.v8i1.2344",
+   "tanggal": "2027-5-31",
+   "alasan": "Meneliti resiliensi manajemen industri pertahanan Indonesia setelah restrukturisasi dalam Holding Defend ID. Hasil studi ini sangat relevan untuk pembaca yang ingin memahami kekuatan pertahanan negara serta arah kebijakan ekonomi strategis yang mendukung kedaulatan nasional.",
+   "kategori": "KEBIJAKAN NASIONAL",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
+   "wadah": "Unconventional Resources",
+   "doi": "10.1016/j.uncres.2026.100518",
+   "tanggal": "2027-5",
+   "alasan": "Studi ini mengkaji hambatan-hambatan dalam pengembangan energi panas bumi di Indonesia, terutama pada cekungan sedimen. Temuan dan rekomendasi kebijakan sangat penting untuk mendorong transisi menuju energi bersih dan memastikan keberlanjutan pembangunan energi di masa depan bagi Indonesia.",
+   "kategori": "ENERGI & LINGKUNGAN",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini menganalisis efektivitas biaya regimen pengobatan HIV Dolutegravir dibandingkan Efavirenz di Indonesia dalam konteks pelayanan kesehatan primer. Hasilnya krusial untuk membantu pembuat kebijakan kesehatan dalam menentukan strategi pengadaan obat yang efisien dan meningkatkan akses pengobatan bagi pasien HIV di seluruh Indonesia.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini menyoroti kompleksitas fragmentasi kontrol operasional dalam penambangan timah lepas pantai di Pulau Bangka, Indonesia. Hal ini sangat relevan bagi pembaca untuk memahami dampak lingkungan, konflik sosial-ekonomi di wilayah pesisir, serta tantangan tata kelola sumber daya maritim dan mineral Indonesia.",
+   "kategori": "SUMBER DAYA LAUT",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengeksplorasi faktor-faktor di balik keberhasilan konservasi di Raja Ampat, Indonesia, dengan melihat peran struktur dan agensi. Temuan ini penting untuk pembelajaran praktik pelestarian alam yang efektif, pengelolaan keanekaragaman hayati, dan bagaimana masyarakat lokal dapat berkontribusi pada perlindungan ekosistem yang rapuh.",
+   "kategori": "KONSERVASI & LINGKUNGAN",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini mengidentifikasi opsi kebijakan untuk jalur perawatan transisional yang akuntabel bagi pasien pasca-operasi fraktur di Indonesia. Temuan ini sangat krusial untuk meningkatkan kualitas layanan kesehatan, memastikan kesinambungan perawatan dari rumah sakit ke rumah, serta memperkuat sistem kesehatan nasional secara menyeluruh.",
+   "kategori": "LAYANAN KESEHATAN",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
+   "wadah": "International Journal of Refrigeration",
+   "doi": "10.1016/j.ijrefrig.2026.107223",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini membahas perancangan dan evaluasi sistem es bubur air laut untuk perikanan skala kecil di Indramayu, Indonesia. Inovasi teknologi ini sangat relevan untuk meningkatkan efisiensi dan keberlanjutan operasional nelayan tropis, menjaga kualitas hasil laut, serta mendukung peningkatan ekonomi masyarakat pesisir Indonesia.",
+   "kategori": "PERIKANAN & TEKNOLOGI",
+   "sejak_edisi": 388
+  },
+  {
+   "judul": "Audit Komunikasi Narasi Resistensi tentang Pembagian Kuota Haji",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2248",
+   "tanggal": "2027-1-10",
+   "alasan": "Studi ini melakukan audit komunikasi terhadap narasi resistensi mengenai pembagian kuota haji di Indonesia. Hal ini sangat penting untuk memahami dinamika opini publik, tantangan dalam komunikasi kebijakan pemerintah terkait isu keagamaan nasional, serta respons masyarakat terhadap regulasi yang berdampak luas.",
+   "kategori": "SOSIAL & AGAMA",
+   "sejak_edisi": 388
+  },
   {
    "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
    "wadah": "Economics Letters",
@@ -37,78 +109,6 @@
    "alasan": "Mengkaji ekologi politik di balik penurunan perikanan skala kecil di Indonesia. Studi ini relevan untuk memahami dampak pada masyarakat pesisir, ketahanan pangan, dan perumusan kebijakan kelautan nasional.",
    "kategori": "LAUT & MASYARAKAT",
    "sejak_edisi": 387
-  },
-  {
-   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
-   "wadah": "Geosystems and Geoenvironment",
-   "doi": "10.1016/j.geogeo.2026.100570",
-   "tanggal": "2027-2",
-   "alasan": "Menyelidiki zona permeabel potensial dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan, Indonesia. Penelitian ini penting untuk pengembangan energi terbarukan dan pemahaman geologi di wilayah Sumatera Barat.",
-   "kategori": "SUMBER DAYA & GEOLOGI",
-   "sejak_edisi": 387
-  },
-  {
-   "judul": "Model Komunikasi Kepemimpinan Adaptif dalam Pemulihan Kepercayaan Nasabah Prioritas di Tengah Volatilitas Pergerakan Indeks Harga Saham Gabungan (IHSG) Berdasarkan Faktor Analisis Teknikal Pasar pada Krisis Perbankan",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2226",
-   "tanggal": "2027-1-10",
-   "alasan": "Meneliti model komunikasi kepemimpinan adaptif dalam pemulihan kepercayaan nasabah prioritas di tengah volatilitas IHSG. Ini relevan untuk menjaga stabilitas keuangan dan manajemen krisis perbankan di Indonesia.",
-   "kategori": "EKONOMI & KEUANGAN",
-   "sejak_edisi": 387
-  },
-  {
-   "judul": "Representasi Citra Politik Presiden Prabowo Melalui Akun Instagram @bakom.ri pada 100 Hari Pertama Pemerintahan",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2254",
-   "tanggal": "2027-1-10",
-   "alasan": "Menganalisis representasi citra politik Presiden Prabowo melalui akun Instagram @bakom.ri pada 100 hari pertama pemerintahannya. Studi ini penting untuk memahami komunikasi politik dan persepsi publik di Indonesia.",
-   "kategori": "POLITIK & MEDIA",
-   "sejak_edisi": 387
-  },
-  {
-   "judul": "Pengembangan Sistem Informasi Berbasis Web MusiRiverCare untuk Edukasi Lingkungan dan Pelaporan Dugaan Pencemaran Sungai Musi",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2163",
-   "tanggal": "2027-1-10",
-   "alasan": "Mengembangkan sistem informasi berbasis web MusiRiverCare untuk edukasi lingkungan dan pelaporan dugaan pencemaran Sungai Musi. Inisiatif ini penting untuk konservasi sungai dan partisipasi publik dalam menjaga ekosistem perairan Indonesia.",
-   "kategori": "LINGKUNGAN & TEKNOLOGI",
-   "sejak_edisi": 387
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini menganalisis asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah. Temuan ini penting untuk pemetaan potensi energi terbarukan dan pemahaman geologi unik di wilayah Indonesia.",
-   "kategori": "SUMBER DAYA ALAM",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
-   "wadah": "Jurnal Ilmiah Multidisiplin",
-   "doi": "10.62282/juilmu.v4i1.90-104",
-   "tanggal": "2027-1-15",
-   "alasan": "Studi ini membahas integrasi sistem peringatan dini ke dalam pendidikan bencana bagi siswa di pesisir Banten. Ini sangat relevan untuk meningkatkan kesiapsiagaan masyarakat Indonesia menghadapi bencana alam.",
-   "kategori": "BENCANA & EDUKASI",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Analisis Wacana Kritis terhadap Kritik Kebijakan Pemotongan Bantuan Sosial Pelaku Judi Online di TikTok",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2137",
-   "tanggal": "2027-1-10",
-   "alasan": "Makalah ini melakukan analisis wacana kritis terhadap kebijakan pemotongan bantuan sosial bagi pelaku judi online. Ini relevan untuk memahami diskursus publik dan respons pemerintah terhadap isu sosial di Indonesia.",
-   "kategori": "SOSIAL & KEBIJAKAN",
-   "sejak_edisi": 385
-  },
-  {
-   "judul": "Pengaruh Iklan Pinjaman Daring terhadap Perilaku Konsumtif Remaja di Desa Simpang Kubu",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2165",
-   "tanggal": "2027-1-10",
-   "alasan": "Riset ini mengkaji pengaruh iklan pinjaman daring terhadap perilaku konsumtif remaja di Desa Simpang Kubu. Ini penting untuk memahami dampak teknologi finansial dan perlindungan konsumen muda di Indonesia.",
-   "kategori": "MASYARAKAT & EKONOMI",
-   "sejak_edisi": 385
   }
  ]
 }
