@@ -4,8 +4,25 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-01T10:04:57+00:00",
+ "diambil": "2026-12-02T07:06:40+00:00",
  "acara": [
+  {
+   "id": "be4df697c70b",
+   "url": "https://setkab.go.id/presiden-prabowo-buka-muktamar-viii-icmi-tegaskan-peran-cendekiawan-dalam-pembangunan-bangsa/",
+   "judul": "Presiden Prabowo Buka Muktamar VIII ICMI, Tegaskan Peran Cendekiawan dalam Pembangunan Bangsa",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-01",
+   "tanggal_terbit": "2026-12-01",
+   "audiens": null,
+   "topik": [
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "22a85417cacc",
    "url": "https://setkab.go.id/presiden-prabowo-optimistis-indonesia-terus-melaju-meski-hadapi-berbagai-gangguan/",
