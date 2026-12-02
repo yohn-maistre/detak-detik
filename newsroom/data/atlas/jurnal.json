@@ -1,7 +1,70 @@
 {
- "diperbarui": "2026-12-02T07:07:18.847147+00:00",
+ "diperbarui": "2026-12-02T16:58:11.770625+00:00",
  "edisi": 390,
  "pilihan": [
+  {
+   "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
+   "wadah": "Economics Letters",
+   "doi": "10.1016/j.econlet.2026.113376",
+   "tanggal": "2027-11",
+   "alasan": "Penelitian ini mengkaji hubungan antara pajak kendaraan dan pengurangan emisi dengan mengambil bukti empiris dari Indonesia. Topik ini sangat relevan bagi pembaca Indonesia di tengah upaya pemerintah menekan polusi udara perkotaan melalui regulasi sektor transportasi.",
+   "kategori": "KEBIJAKAN & EKONOMI",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini melakukan peramalan spasial temporal terhadap kasus demam berdarah dengue di Indonesia menggunakan model GSTARX, GSTARIMAX, dan LSTM. Relevan bagi publik karena menawarkan pendekatan analitis untuk meningkatkan keselamatan dan mitigasi wabah penyakit.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati guna mendukung perencanaan ruang laut di Indonesia. Sangat penting bagi pembaca untuk memahami upaya perlindungan ekosistem pesisir nasional dari ancaman perubahan iklim.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini mengeksplorasi ekologi politik di balik kemunduran perikanan skala kecil di Indonesia melalui sudut pandang defisherization. Relevan untuk menyoroti tantangan struktural yang dihadapi oleh nelayan tradisional dalam mempertahankan penghidupan mereka.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
+   "wadah": "Emotion, Space and Society",
+   "doi": "10.1016/j.emospa.2026.101253",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini meneliti emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta, Indonesia. Temuan ini memberikan wawasan mendalam bagi masyarakat mengenai dinamika perubahan sosial, memori kolektif, dan ruang hidup perkotaan di Indonesia.",
+   "kategori": "MASYARAKAT & RUANG",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2215",
+   "tanggal": "2027-1-10",
+   "alasan": "Makalah ini menganalisis distribusi penggunaan internet produktif di berbagai wilayah kabupaten dan kota di Indonesia. Hasilnya relevan untuk memetakan kesenjangan digital serta efektivitas pemanfaatan teknologi informasi di tingkat daerah secara nasional.",
+   "kategori": "INFRASTRUKTUR DIGITAL",
+   "sejak_edisi": 390
+  },
+  {
+   "judul": "Visual to Text Representation of Balinese Keris Warangka for Digital Cultural Heritage Preservation Using Fine-Tuning Qwen2.5-VL",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2275",
+   "tanggal": "2027-1-10",
+   "alasan": "Penelitian ini menerapkan model Qwen2.5-VL untuk representasi visual ke teks warangka keris Bali guna pelestarian warisan budaya digital. Relevan bagi pembaca Indonesia dalam upaya memanfaatkan teknologi kecerdasan buatan untuk merawat artefak tradisi.",
+   "kategori": "WARISAN BUDAYA",
+   "sejak_edisi": 390
+  },
   {
    "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
    "wadah": "Geoscience Frontiers",
@@ -46,69 +109,6 @@
    "alasan": "Pengembangan sistem informasi MusiRiverCare dirancang untuk edukasi lingkungan dan pelaporan dugaan pencemaran di Sungai Musi. Relevan bagi masyarakat Sumatera Selatan dalam memantau dan menjaga kelestarian ekosistem sungai.",
    "kategori": "LINGKUNGAN & SUNGAI",
    "sejak_edisi": 390
-  },
-  {
-   "judul": "Asesmen Pasca-MEF dalam Holding Defend ID Terhadap Resiliensi Manajemen Industri Pertahanan Indonesia",
-   "wadah": "JENIUS : Jurnal Terapan Teknik Industri",
-   "doi": "10.37373/jenius.v8i1.2344",
-   "tanggal": "2027-5-31",
-   "alasan": "Meneliti resiliensi manajemen industri pertahanan Indonesia setelah restrukturisasi dalam Holding Defend ID. Hasil studi ini sangat relevan untuk pembaca yang ingin memahami kekuatan pertahanan negara serta arah kebijakan ekonomi strategis yang mendukung kedaulatan nasional.",
-   "kategori": "KEBIJAKAN NASIONAL",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Studi ini mengkaji hambatan-hambatan dalam pengembangan energi panas bumi di Indonesia, terutama pada cekungan sedimen. Temuan dan rekomendasi kebijakan sangat penting untuk mendorong transisi menuju energi bersih dan memastikan keberlanjutan pembangunan energi di masa depan bagi Indonesia.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
-   "wadah": "Value in Health Regional Issues",
-   "doi": "10.1016/j.vhri.2026.101676",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini menganalisis efektivitas biaya regimen pengobatan HIV Dolutegravir dibandingkan Efavirenz di Indonesia dalam konteks pelayanan kesehatan primer. Hasilnya krusial untuk membantu pembuat kebijakan kesehatan dalam menentukan strategi pengadaan obat yang efisien dan meningkatkan akses pengobatan bagi pasien HIV di seluruh Indonesia.",
-   "kategori": "KESEHATAN MASYARAKAT",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini menyoroti kompleksitas fragmentasi kontrol operasional dalam penambangan timah lepas pantai di Pulau Bangka, Indonesia. Hal ini sangat relevan bagi pembaca untuk memahami dampak lingkungan, konflik sosial-ekonomi di wilayah pesisir, serta tantangan tata kelola sumber daya maritim dan mineral Indonesia.",
-   "kategori": "SUMBER DAYA LAUT",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengeksplorasi faktor-faktor di balik keberhasilan konservasi di Raja Ampat, Indonesia, dengan melihat peran struktur dan agensi. Temuan ini penting untuk pembelajaran praktik pelestarian alam yang efektif, pengelolaan keanekaragaman hayati, dan bagaimana masyarakat lokal dapat berkontribusi pada perlindungan ekosistem yang rapuh.",
-   "kategori": "KONSERVASI & LINGKUNGAN",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
-   "wadah": "Health Policy and Technology",
-   "doi": "10.1016/j.hlpt.2026.101356",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini mengidentifikasi opsi kebijakan untuk jalur perawatan transisional yang akuntabel bagi pasien pasca-operasi fraktur di Indonesia. Temuan ini sangat krusial untuk meningkatkan kualitas layanan kesehatan, memastikan kesinambungan perawatan dari rumah sakit ke rumah, serta memperkuat sistem kesehatan nasional secara menyeluruh.",
-   "kategori": "LAYANAN KESEHATAN",
-   "sejak_edisi": 388
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini membahas perancangan dan evaluasi sistem es bubur air laut untuk perikanan skala kecil di Indramayu, Indonesia. Inovasi teknologi ini sangat relevan untuk meningkatkan efisiensi dan keberlanjutan operasional nelayan tropis, menjaga kualitas hasil laut, serta mendukung peningkatan ekonomi masyarakat pesisir Indonesia.",
-   "kategori": "PERIKANAN & TEKNOLOGI",
-   "sejak_edisi": 388
   }
  ]
 }

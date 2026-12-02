@@ -1,6 +1,6 @@
 {
  "edisi": 390,
- "terbit": "2026-12-02T07:06:13.934191+00:00",
+ "terbit": "2026-12-02T16:55:45.016696+00:00",
  "sesi": "petang",
  "angka": {
   "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
@@ -8,64 +8,64 @@
  },
  "kliping": [
   {
-   "id": "klp-390-03",
-   "judul": "Eks Kapolri Listyo Sigit dipecat dari Polri, beredar foto-foto Listyo di balik terali rutan Brimob – Apa saja fakta yang diketahui?",
-   "skor": 26
-  },
-  {
    "id": "klp-390-01",
-   "judul": "Kericuhan berlangsung di Jayapura, Manokwari dan sejumlah wilayah di Papua – Buntut pengepungan asrama mahasiswa di Kendari?",
-   "skor": 31
+   "judul": "Kericuhan terjadi di Jayapura, Manokwari, dan sejumlah wilayah di Papua – Buntut kekerasan terhadap mahasiswa Papua di Kendari?",
+   "skor": 35
   },
   {
-   "id": "klp-390-02",
-   "judul": "Prabowo: Ternyata Kita Berhasil Swasembada Pangan dalam 1 Tahun, 3-4 Tahun Lagi Tak Impor BBM",
-   "skor": 28
-  },
-  {
-   "id": "klp-390-05",
-   "judul": "Waspada! Bojonegoro hingga Ponorogo Berpotensi Hujan Lebat Disertai Angin Kencang Tiga Hari ke Depan",
-   "skor": 18
-  },
-  {
-   "id": "klp-390-23",
-   "judul": "1.499 Travel Umrah Tercatat Bermasalah, Kemenhaj Bakal Blokir dan Tutup",
-   "skor": 7
-  },
-  {
-   "id": "klp-390-09",
-   "judul": "Anggota DPD dan DPR RI Kompak Tolak Pemilihan Wapres RI Lewat Aklamasi, Minta Voting Tertutup",
-   "skor": 14
-  },
-  {
-   "id": "klp-390-20",
-   "judul": "'Saya memohon keadilan untuk anak saya' – Kasus dugaan perundungan siswi SMA di Malang, polisi tetapkan empat tersangka baru",
+   "id": "klp-390-22",
+   "judul": "Kerusuhan Papua Meluas, Rumah Wakapolresta Sorong Kota hingga Kantor Pemerintahan Dibakar",
    "skor": 9
   },
   {
-   "id": "klp-390-13",
-   "judul": "5 Berita Terpopuler: Kesempatan Emas, Aturan Mutasi 10 Tahun Dipangkas, Cek Tanggal Pendaftaran Guru CPNS 2026",
-   "skor": 13
-  },
-  {
-   "id": "klp-390-14",
-   "judul": "Hari Ini Amran-Sugiono Teken Pakta Integritas Terkait Pemilihan Wapres RI di Gedung MPR",
+   "id": "klp-390-10",
+   "judul": "Masyarakat Diminta Waspada Potensi Cuaca Ekstrem Jelang Libur Natal dan Tahun Baru",
    "skor": 12
   },
   {
-   "id": "klp-390-06",
-   "judul": "Irjen Slamet Uliandi Si Kapten Jack Jalani Sidang Etik Secara Online, Pertama dalam Sejarah Polri!",
-   "skor": 17
+   "id": "klp-390-23",
+   "judul": "Rupiah Makin Terpuruk, Pengamat Ramal Bisa Tembus Rp 19.000 pada Desember",
+   "skor": 9
   },
   {
-   "id": "klp-390-07",
-   "judul": "Biaya Pilkada Langsung Dinilai Mahal, Pengamat Soroti Opsi Pemilihan Lewat DPRD",
-   "skor": 15
+   "id": "klp-390-02",
+   "judul": "Polri Sita Senjata Api Laras Panjang dan Amunisi Terkait Kasus Makar Listyo Sigit, Ini Penampakannya!",
+   "skor": 27
   },
   {
-   "id": "klp-390-10",
-   "judul": "Pelaku Pengeroyokan Maut di Bandung Diminta Dijerat Pasal Pembunuhan dan Tak Diizinkan Ujian",
-   "skor": 14
+   "id": "klp-390-16",
+   "judul": "Gempa 5.5 Magnitudo Guncang Pariaman Sumbar Malam Ini, Tak Berpotensi Tsunami",
+   "skor": 10
+  },
+  {
+   "id": "klp-390-03",
+   "judul": "Panitia Ad Hoc MPR Sepakat Skema Pemilihan Wapres Mendahulukan Musyawarah, Voting Bila Tak Tercapai",
+   "skor": 24
+  },
+  {
+   "id": "klp-390-04",
+   "judul": "Percepat Pemulihan Pascabencana, Kasatgas PRR Tito Salurkan Bantuan Alat Berat dan Logistik untuk Gayo Lues",
+   "skor": 20
+  },
+  {
+   "id": "klp-390-20",
+   "judul": "Maruli Siahaan Desak Komnas HAM dan LPSK Kawal Kasus Ricuh Jayapura",
+   "skor": 9
+  },
+  {
+   "id": "klp-390-05",
+   "judul": "'Saya memohon keadilan untuk anak saya' – Kasus dugaan perundungan siswi SMA di Malang, polisi tetapkan empat tersangka baru",
+   "skor": 19
+  },
+  {
+   "id": "klp-390-19",
+   "judul": "Dekan FH UGM Minta Polisi Kabulkan Penangguhan Penahanan Mahasiswa terkait Demo",
+   "skor": 9
+  },
+  {
+   "id": "klp-390-09",
+   "judul": "Kemenag Buka 5.840 Formasi CPNS Dosen, Pendaftaran hingga 21 Desember, Ini Rinciannya",
+   "skor": 13
   }
  ],
  "janji": [
