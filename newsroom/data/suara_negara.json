@@ -9,8 +9,649 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-02T17:10:10+00:00",
+ "diambil": "2026-12-03T12:25:04+00:00",
  "baris": [
+  {
+   "id": "317407dc2a92",
+   "url": "https://pks.id/content/tempe-diakui-dunia-pks-bukti-pangan-lokal-pangan-masa-depan",
+   "judul": "Tempe Diakui Dunia, PKS: Bukti Pangan Lokal Pangan Masa Depan",
+   "ringkas": "Ketua DPP PKS Bidang Petani, Peternak, dan Nelayan, Riyono Caping, menyambut positif pengakuan UNESCO terhadap Budaya Tempe sebagai Warisan Budaya Takbenda Kemanusiaan (Intangible Cultural Heritage of Humanity).",
+   "tanggal": "2026-12-03",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "fd2af10e875d",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/legislator-sesalkan-kerusuhan-kendari-dan-papua-minta-masyarakat-tak-terprovokasi",
+   "judul": "Legislator Sesalkan Kerusuhan Kendari dan Papua, Minta Masyarakat Tak Terprovokasi",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi I DPR RI, TB Hasanuddin menyesalkan kerusuhan yang terjadi di Kendari, Sulawesi Tenggara, hingga memicu aksi serupa di sejumlah wilayah di Papua. Ia pun meminta agar masyarakat tidak terprovokasi dengan informasi yang belum terverifikasi ke",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "78d51f3d6f91",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/jelang-nataru-rina-saadah-dorong-operasi-pasar-jaga-stabilitas-harga-pangan",
+   "judul": "Jelang Nataru, Rina Sa’adah Dorong Operasi Pasar, Jaga Stabilitas Harga Pangan",
+   "ringkas": "PARLEMENTARIA, Surabaya – Menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru), Anggota Komisi IV DPR RI Rina Sa’adah mendorong pemerintah segera menggelar operasi pasar untuk menjaga stabilitas harga pangan. Langkah tersebut dinilai penting agar masyarakat tetap dapat meme",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "abf7554e9035",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/johan-rosihan-soroti-ketidakjelasan-status-hpl-transmigrasi-dan-program-ekspedisi-patriot",
+   "judul": "Johan Rosihan Soroti Ketidakjelasan Status HPL Transmigrasi dan Program Ekspedisi Patriot",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi V DPR RI Johan Rosihan menyoroti belum tuntasnya persoalan status hukum dan kepastian lahan transmigrasi yang dinilai dapat menghambat upaya pemerintah menjadikan kawasan transmigrasi sebagai instrumen penguatan ketahanan pangan nasional. B",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "07d4500966bd",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-vii-dorong-tkdn-kendaraan-listrik-capai-80-persen",
+   "judul": "Komisi VII Dorong TKDN Kendaraan Listrik Capai 80 Persen",
+   "ringkas": "PARLEMENTARIA, Bandung — Wakil Ketua Komisi VII DPR RI Evita Nursanty mendorong peningkatan Tingkat Komponen Dalam Negeri (TKDN) industri kendaraan listrik nasional hingga mencapai 80 persen. Upaya tersebut dinilai penting untuk memperkuat kemampuan produksi dalam negeri sekaligu",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "37dd1fdb24b6",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/kamrussamad-soroti-beban-bi-rate-6-persen-bagi-dunia-usaha",
+   "judul": "Kamrussamad Soroti Beban BI Rate 6 Persen bagi Dunia Usaha",
+   "ringkas": "PARLEMENTARIA, Bogor - Anggota Komisi XI DPR RI Kamrussamad menyoroti dampak suku bunga acuan Bank Indonesia (BI Rate) sebesar 6 persen terhadap sektor riil. Meski kebijakan tersebut diharapkan mampu menjaga stabilitas nilai tukar rupiah, tingginya suku bunga juga berpotensi meni",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "4f54b36fe7b4",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komaruddin-ingatkan-peristiwa-98-jika-aph-terlibat-dalam-urusan-pemilu",
+   "judul": "Komaruddin Ingatkan Peristiwa 98 Jika APH Terlibat dalam Urusan Pemilu",
+   "ringkas": "PARLEMENTARIA, Jakarta – Anggota Komisi II DPR RI Komaruddin Watubun mengingatkan ancaman keterlibatan institusi negara dalam penyelenggaraan Pemilu. Ia pun mempertanyakan arah demokrasi jika aparat dan lembaga negara ikut bermain dalam kontestasi politik periodik tersebut.",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "bb9479dbf88d",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/peran-dan-tanggung-jawab-hukum-orang-tua-harus-diatur-dalam-ruu-perlindungan-anak",
+   "judul": "Peran dan Tanggung Jawab Hukum Orang Tua Harus Diatur dalam RUU Perlindungan Anak",
+   "ringkas": "PARLEMENTARIA, Jakarta — Pemenuhan hak anak melalui pengasuhan yang layak, mulai dari jaminan kesehatan, gizi, pendidikan hingga pembentukan karakter, perlu diperkuat dengan tanggung jawab hukum orangtua. Hal ini dinilai penting agar kewajiban keluarga dalam memastikan tumbuh kem",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "451cd836bc13",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-xiii-dorong-diskresi-bagi-anak-berkewarganegaraan-ganda",
+   "judul": "Komisi XIII Dorong Diskresi bagi Anak Berkewarganegaraan Ganda",
+   "ringkas": "PARLEMENTARIA, Jakarta - Wakil Ketua Komisi XIII DPR RI Sugiat Santoso mendesak pemerintah segera menyelesaikan persoalan administrasi status kewarganegaraan Anak Berkewarganegaraan Ganda (ABG) yang berpotensi menjadi tanpa kewarganegaraan (stateless). Demi mempercepat penyelesai",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "7e7a7e901c2a",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/musthofa-kredit-perbankan-jangan-hanya-tumbuh-di-atas-kertas",
+   "judul": "Musthofa: Kredit Perbankan Jangan Hanya Tumbuh di Atas Kertas",
+   "ringkas": "PARLEMENTARIA, Bekasi - Anggota Komisi XI DPR RI Musthofa menyatakan pertumbuhan kredit perbankan perlu diikuti pemerataan akses pembiayaan, terutama bagi pelaku usaha mikro dan kecil. Pasalnya, peningkatan penyaluran kredit belum tentu mencerminkan kemudahan masyarakat kecil dal",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "b551e916e799",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/jangan-hanya-kejar-pajak-rakyat-kecil-legislator-dorong-optimalisasi-sda",
+   "judul": "Jangan Hanya Kejar Pajak Rakyat Kecil, Legislator Dorong Optimalisasi SDA",
+   "ringkas": "PARLEMENTARIA, Bekasi - Pemerintah didorong memperluas sumber penerimaan negara dengan mengoptimalkan potensi sektor usaha besar dan sumber daya alam (SDA). Upaya meningkatkan pendapatan negara dinilai tidak seharusnya hanya bertumpu pada pemungutan pajak masyarakat perorangan, t",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "f795c6f6e9dd",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/endang-thohari-usul-revisi-uu-kehutanan-perberat-sanksi-pelaku-pembalakan-liar",
+   "judul": "Endang Thohari Usul Revisi UU Kehutanan Perberat Sanksi Pelaku Pembalakan Liar",
+   "ringkas": "PARLEMENTARIA, Surabaya — Anggota Komisi IV DPR RI Endang Setyawati Thohari mendorong revisi Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan dapat memperkuat penegakan hukum terhadap praktik pembalakan liar (illegal logging) yang dinilai semakin merajalela. Penguatan regulasi",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "354f44b88fa8",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/saleh-daulay-minta-impor-ban-dikendalikan-industri-nasional-harus-diperkuat",
+   "judul": "Saleh Daulay Minta Impor Ban Dikendalikan, Industri Nasional Harus Diperkuat",
+   "ringkas": "PARLEMENTARIA, Tangerang — Ketua Komisi VII DPR RI Saleh Partaonan Daulay meminta pemerintah mengendalikan impor ban agar tidak mengganggu pasar domestik dan melemahkan daya saing industri nasional. Ia menegaskan, industri dalam negeri harus mendapat ruang untuk berkembang dan me",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "8d931768caae",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-vii-dorong-penguatan-industri-kendaraan-nasional",
+   "judul": "Komisi VII Dorong Penguatan Industri Kendaraan Nasional",
+   "ringkas": "PARLEMENTARIA, Bandung — Wakil Ketua Komisi VII DPR RI Evita Nursanty mendorong Indonesia memperkuat kemandirian industri kendaraan nasional agar tidak hanya menjadi tempat perakitan, tetapi juga mampu menguasai proses produksi, rantai pasok, dan pengembangan teknologi di dalam n",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "754ec68a553c",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/rsu-prima-medika-diharapkan-perkuat-jejaring-layanan-kesehatan-di-bali",
+   "judul": "RSU Prima Medika Diharapkan Perkuat Jejaring Layanan Kesehatan di Bali",
+   "ringkas": "PARLEMENTARIA, Denpasar – Badan Urusan Rumah Tangga (BURT) DPR RI meninjau kesiapan fasilitas dan kualitas pelayanan kesehatan Rumah Sakit Umum (RSU) Prima Medika, Denpasar, Bali, Selasa (1/12/2026). Kunjungan ini merupakan bagian dari upaya BURT memastikan kesiapan fasilitas kes",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "82c27f880b2c",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/hadapi-aturan-eudr-rina-saadah-soroti-kesiapan-pemasok-kayu-indonesia",
+   "judul": "Hadapi Aturan EUDR, Rina Sa’adah Soroti Kesiapan Pemasok Kayu Indonesia",
+   "ringkas": "PARLEMENTARIA, Surabaya – Anggota Komisi IV DPR RI Rina Sa’adah menyoroti penegakan hukum terhadap praktik pembalakan liar (illegal logging) serta kesiapan pemasok komoditas hasil hutan dalam memenuhi standar keberlanjutan pasar Eropa. Upaya tersebut dinilai penting untuk menjaga",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "93457d47a1dc",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/temuan-bpk-bertahun-tahun-tak-tuntas-legislator-pertanyakan-akuntabilitas-basarnas",
+   "judul": "Temuan BPK Bertahun-tahun Tak Tuntas, Legislator Pertanyakan Akuntabilitas Basarnas",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Komisi V DPR RI Hamka B. Kady menyoroti sejumlah temuan pemeriksaan Badan Pemeriksa Keuangan (BPK) terhadap Badan Nasional Pencarian dan Pertolongan (Basarnas) yang belum terselesaikan selama bertahun-tahun. Ia meminta agar persoalan tersebut sege",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "5cde40c19633",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/illegal-logging-masih-marak-alex-indra-lukman-siapkan-penguatan-regulasi-kehutanan",
+   "judul": "Illegal Logging Masih Marak, Alex Indra Lukman Siapkan Penguatan Regulasi Kehutanan",
+   "ringkas": "PARLEMENTARIA, Surabaya – Wakil Ketua Komisi IV DPR RI Alex Indra Lukman menyoroti masih maraknya praktik pembalakan liar (illegal logging) yang mengancam kelestarian hutan. Menurutnya, praktik penyelundupan kayu dalam volume besar menunjukkan perlunya evaluasi menyeluruh terhada",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "da65131a8f75",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/ingatkan-basarnas-dan-bmkg-haryanto-temuan-bpk-jangan-terus-berulang",
+   "judul": "Ingatkan Basarnas dan BMKG, Haryanto: Temuan BPK Jangan Terus Berulang",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Komisi V DPR RI Haryanto menyoroti meningkatnya jumlah temuan dan rekomendasi hasil pemeriksaan Badan Pemeriksa Keuangan (BPK) terhadap Badan Nasional Pencarian dan Pertolongan (Basarnas) serta Badan Meteorologi, Klimatologi, dan Geofisika (BMKG).",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "c8e290c6b9fb",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/firman-minta-bapanas-evaluasi-penyaluran-sphp-dan-perketat-pengawasan-stok-bulog",
+   "judul": "Firman Minta Bapanas Evaluasi Penyaluran SPHP dan Perketat Pengawasan Stok Bulog",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Komisi IV DPR RI Firman Soebagyo menyoroti lambannya penyaluran beras Stabilisasi Pasokan dan Harga Pangan (SPHP) yang dinilai berdampak terhadap tingginya harga pangan di pasaran. Ia mengingatkan bahwa keberhasilan program tidak cukup hanya diuku",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "d0453491d59d",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-iv-dan-bapanas-sepakati-enam-poin-utama-percepatan-bantuan-pangan-jadi-prioritas",
+   "judul": "Komisi IV dan Bapanas Sepakati Enam Poin Utama, Percepatan Bantuan Pangan Jadi Prioritas",
+   "ringkas": "PARLEMENTARIA, Jakarta - Komisi IV DPR RI bersama Badan Pangan Nasional (Bapanas) menyepakati enam poin keputusan sebagai langkah memperkuat pelaksanaan program pangan nasional, menjaga stabilitas pasokan dan harga pangan, serta memastikan penyaluran bantuan pangan tepat sasaran.",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "1e77262dc717",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/ruu-perlindungan-anak-harus-cegah-eksploitasi-di-ruang-digital",
+   "judul": "RUU Perlindungan Anak Harus Cegah Eksploitasi di Ruang Digital",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Badan Legislasi (Baleg) DPR RI Ledia Hanifa Amaliah menilai penguatan perlindungan anak di ruang digital perlu menjadi perhatian dalam pembahasan perubahan Undang-Undang tentang Perlindungan Anak. Perlindungan tersebut tidak hanya menyangkut keama",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "c3b580b15718",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/revisi-uu-sistem-peradilan-anak-harus-pertimbangan-kondisi-geografis-rawan-bencana",
+   "judul": "Revisi UU Sistem Peradilan Anak Harus Pertimbangan Kondisi Geografis Rawan Bencana",
+   "ringkas": "PARLEMENTARIA, Jakarta — Badan Legislasi (Baleg) DPR RI menggelar rapat Panitia Kerja (Panja) penyusunan RUU tentang Perubahan Ketiga atas Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak serta RUU tentang Perubahan atas UU Nomor 11 Tahun 2012 tentang Sistem Peradilan ",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "5dfa7d4bd2e4",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/perkuat-diplomasi-indonesia-bksap-dpr-ri-serap-masukan-akademisi-ui",
+   "judul": "Perkuat Diplomasi Indonesia, BKSAP DPR RI Serap Masukan Akademisi UI",
+   "ringkas": "PARLEMENTARIA, Depok — Badan Kerja Sama Antar-Parlemen (BKSAP) DPR RI menyerap masukan akademisi Universitas Indonesia (UI) untuk memperkuat strategi diplomasi Indonesia dalam menghadapi dinamika internasional melalui forum BKSAP Day. Masukan tersebut diperlukan untuk memperkaya ",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "62689b2e0698",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/jangan-sampai-masyarakat-miskin-di-pulau-terluar-luput-dari-bansos",
+   "judul": "Jangan Sampai Masyarakat Miskin di Pulau Terluar Luput dari Bansos",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI, Saadiah Uluputty, mengapresiasi capaian kinerja Kementerian Sosial (Kemensos) sepanjang 2026, baik dari sisi realisasi anggaran maupun pelaksanaan program. Namun, ia mengingatkan agar evaluasi penyaluran bantuan sosial (bansos)",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "5a6deedf0585",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/revisi-uu-sppa-perkuat-perlindungan-korban-tanpa-abaikan-anak-berhadapan-hukum",
+   "judul": "Revisi UU SPPA Perkuat Perlindungan Korban tanpa Abaikan Anak Berhadapan Hukum",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Badan Legislasi (Baleg) DPR RI Selly Andriany Gantina menilai revisi Undang-Undang tentang Sistem Peradilan Pidana Anak (SPPA) perlu memperkuat perlindungan terhadap korban tanpa mengabaikan proses pemulihan Anak yang Berhadapan dengan Hukum (ABH)",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "13e8f8fe9b48",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/darurat-kekerasan-anak-baleg-percepat-pembaruan-regulasi-ruu-pa-dan-ruu-sppa",
+   "judul": "Darurat Kekerasan Anak, Baleg Percepat Pembaruan Regulasi RUU PA dan RUU SPPA",
+   "ringkas": "PARLEMENTARIA, Jakarta — Badan Legislasi (Baleg) DPR RI menggelar Rapat Panja Penyusunan Rancangan Undang-Undang (RUU) tentang Perlindungan Anak (PA) dan RUU tentang Sistem Peradilan Pidana Anak (SPPA) ini sebagai langkah awal mempercepat penyempurnaan regulasi dalam merespons ko",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "2f957876f788",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/ledia-soroti-peredaran-miras-dan-anak-tidak-sekolah-pascakekerasan-remaja-di-bandung",
+   "judul": "Ledia Soroti Peredaran Miras dan Anak Tidak Sekolah Pascakekerasan Remaja di Bandung",
+   "ringkas": "PARLEMENTARIA, Bandung – Anggota Komisi X DPR RI Ledia Hanifa Amaliah menyampaikan keprihatinan atas kasus pengeroyokan yang menewaskan seorang remaja berusia 17 tahun di Kecamatan Cicendo, Kota Bandung, Jawa Barat. Kasus kekerasan yang melibatkan sesama remaja tersebut, menurut ",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "7ce0c11b09d2",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/soedeson-minta-hak-terpidana-mati-dalam-pendampingan-hukum-tetap-dijamin",
+   "judul": "Soedeson Minta Hak Terpidana Mati dalam Pendampingan Hukum Tetap Dijamin",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi III DPR RI Soedeson Tandra menilai pendampingan hukum bagi terpidana mati perlu didukung fasilitas dan pembiayaan yang memadai. Menurutnya, kewajiban pendampingan advokat tidak cukup hanya dicantumkan dalam ketentuan undang-undang, tetapi j",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "40c61690cb71",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/pengawasan-pemilu-jangan-tunggu-pelanggaran-terjadi-harus-cegah-potensi-penyimpangan",
+   "judul": "Pengawasan Pemilu Jangan Tunggu Pelanggaran Terjadi, Harus Cegah Potensi Penyimpangan",
+   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Komisi II DPR RI Aria Bima mendorong penguatan pengawasan pemilu melalui peningkatan kapasitas Badan Pengawas Pemilu (Bawaslu) dan pelibatan masyarakat secara lebih luas. Menurutnya, pengawasan tidak cukup hanya mengandalkan penindakan setelah",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "9bf653179da1",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/ruu-komoditas-strategis-harus-lindungi-kepentingan-nasional-petani-hingga-nelayan-kecil",
+   "judul": "RUU Komoditas Strategis Harus Lindungi Kepentingan Nasional, Petani hingga Nelayan Kecil",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Badan Legislasi (Baleg) DPR RI Eva Monalisa menekankan pentingnya pengaturan komoditas strategis yang tidak hanya berorientasi pada aspek produksi, tetapi juga mencakup distribusi, tata niaga, serta keberlanjutan bagi petani, nelayan, dan pelaku u",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "91cd2e1fc708",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/apresiasi-kepemimpinan-indonesia-di-global-alliance-bksap-desak-langkah-nyata-akhiri-penjajahan-atas-palestina",
+   "judul": "Apresiasi Kepemimpinan Indonesia di Global Alliance, BKSAP Desak Langkah Nyata Akhiri Penjajahan atas Palestina",
+   "ringkas": "PARLEMENTARIA, Jakarta - Ketua Badan Kerja Sama Antar-Parlemen (BKSAP) DPR RI Hidayat Nur Wahid mengapresiasi terobosan diplomasi Pemerintah Indonesia yang bersama Belanda dipercaya memimpin pertemuan tingkat tinggi Global Alliance for the Implementation of the Two-State Solution",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "0a2ba4a88f2e",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/cek-persiapan-nataru-ke-polda-metro-jaya-yulius-pengamanan-sudah-berjalan-baik",
+   "judul": "Cek Persiapan Nataru ke Polda Metro Jaya, Yulius: Pengamanan Sudah Berjalan Baik",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Komisi III DPR RI Yulius Setiarto memastikan pengamanan Natal 2026 dan Tahun Baru 2027 di Jakarta sudah berjalan baik. Hal itu disampaikan usai kunjungan Komisi III DPR RI ke Polda Metro Jaya, Jumat (27/11/2026), hadir juga dalam pertemuan itu Kej",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "651a97d652bc",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/revisi-uu-perlindungan-anak-dan-uu-sppa-harus-perkuat-pencegahan-dari-hulu-ke-hilir",
+   "judul": "Revisi UU Perlindungan Anak dan UU SPPA Harus Perkuat Pencegahan Dari Hulu ke Hilir",
+   "ringkas": "PARLEMENTARIA, Jakarta – Anggota Badan Legislasi (Baleg) DPR RI Atalia Praratya menekankan bahwa revisi Undang-Undang Perlindungan Anak dan Undang-Undang Sistem Peradilan Pidana Anak (SPPA), harus berjalan dari hulu ke hilir dengan memperkuat pencegahan yang dekat dengan anak. Me",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "f0b74ce51f38",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/kasus-kekerasan-di-malang-jadi-alarm-serius-perlindungan-anak",
+   "judul": "Kasus Kekerasan di Malang Jadi Alarm Serius Perlindungan Anak",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi IX DPR RI Netty Prasetiyani Aher menegaskan bahwa kekerasan yang menimpa Silva Nur Intania Putri (17) di Malang hingga mengakibatkan korban meninggal dunia bukan sekadar kenakalan remaja, melainkan persoalan serius yang membutuhkan penegaka",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "7a7524c7c2e0",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/sudian-noor-minta-kemenhaj-pastikan-usia-pesawat-haji-maksimal-15-tahun",
+   "judul": "Sudian Noor Minta Kemenhaj Pastikan Usia Pesawat Haji Maksimal 15 Tahun",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Sudian Noor meminta Kementerian Haji dan Umrah (Kemenhaj) memastikan seluruh armada pesawat yang digunakan dalam penyelenggaraan ibadah haji 2027 memenuhi ketentuan batas usia maksimal 15 tahun. Hal ini menyusul adanya informasi",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "eb89491c010a",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/perajin-tahu-tempe-siap-mogok-produksi-puan-minta-pemerintah-segera-atasi-lonjakan-harga-kedelai",
+   "judul": "Perajin Tahu-Tempe Siap Mogok Produksi, Puan Minta Pemerintah Segera Atasi Lonjakan Harga Kedelai",
+   "ringkas": "PARLEMENTARIA, Jakarta — Ketua DPR RI Puan Maharani meminta Pemerintah segera menindaklanjuti kesulitan perajin tahu dan tempe karena kenaikan harga kedelai. Meroketnya harga kedelai jelang akhir tahun berdampak terhadap biaya produksi bahan pangan tahu dan tempe.",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "a8b4c767653e",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-ix-setujui-realokasi-rp184-miliar-untuk-kontribusi-indonesia-ke-the-global-fund",
+   "judul": "Komisi IX Setujui Realokasi Rp184 Miliar untuk Kontribusi Indonesia ke The Global Fund",
+   "ringkas": "PARLEMENTARIA, Jakarta — Komisi IX DPR RI menyetujui usulan Kementerian Kesehatan (Kemenkes) terkait perpindahan anggaran antarprogram senilai Rp184 miliar atau setara USD10 juta untuk memenuhi kontribusi Pemerintah Indonesia kepada The Global Fund. Persetujuan tersebut diberikan",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "80d13440a403",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/marwan-dasopang-dorong-penguatan-kemitraan-bpkh-dan-perbankan-syariah",
+   "judul": "Marwan Dasopang Dorong Penguatan Kemitraan BPKH dan Perbankan Syariah",
+   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi VIII DPR RI Marwan Dasopang menegaskan pentingnya memperkuat hubungan kelembagaan antara Badan Pengelola Keuangan Haji (BPKH) dan perbankan syariah dalam revisi Undang-Undang (UU) tentang Pengelolaan Keuangan Haji. Penguatan tersebut diperluk",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "946fc0566b73",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/revisi-uu-perlindungan-anak-harus-beri-kepastian-hukum-bagi-guru",
+   "judul": "Revisi UU Perlindungan Anak Harus Beri Kepastian Hukum bagi Guru",
+   "ringkas": "PARLEMENTARIA, Jakarta – Anggota Badan Legislasi (Baleg) DPR RI Umbu Kabunang Rudiyanto Hunga menilai revisi Undang-Undang Perlindungan Anak perlu memberikan kepastian hukum bagi guru agar dapat menjalankan tugas mendidik tanpa dibayangi ancaman pidana. Menurutnya, guru memiliki ",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "51df915dbc31",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/memperkuat-kualitas-demokrasi-lewat-ruu-pemilu",
+   "judul": "Memperkuat Kualitas Demokrasi Lewat RUU Pemilu",
+   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Komisi II DPR RI Agun Gunandjar Sudarsa mendorong penyusunan Rancangan Undang-Undang (RUU) tentang Pemilu tidak hanya berorientasi pada aspek teknis penyelenggaraan, tetapi juga memperkuat kualitas demokrasi, persatuan, dan adab dalam kehidupa",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "d9bb410a29a4",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/baleg-dpr-ri-pembahasan-penyusunan-ruu-tentang-perlindungan-anak-dan-sistem-peradilan-pidana-anak",
+   "judul": "BALEG DPR RI - PEMBAHASAN PENYUSUNAN RUU TENTANG PERLINDUNGAN ANAK DAN SISTEM PERADILAN PIDANA ANAK",
+   "ringkas": "BALEG DPR RI - PEMBAHASAN PENYUSUNAN RUU TENTANG PERLINDUNGAN ANAK DAN SISTEM PERADILAN PIDANA ANAK",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "1c9c5b931931",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/sonny-danaparamita-minta-pemerintah-perhatikan-nasib-penyuluh-yang-terkena-efisiensi",
+   "judul": "Sonny Danaparamita Minta Pemerintah Perhatikan Nasib Penyuluh yang Terkena Efisiensi",
+   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi IV DPR RI Sonny T Danaparamita meminta pemerintah memberikan perhatian serius terhadap nasib lebih dari 3.000 penyuluh pertanian yang terkena efisiensi dari total 10.500 penyuluh. Ia berharap proses penyelesaian persoalan tersebut dapat seg",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "0c62b7d0e4ab",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/nataru-di-maluku-widya-pratiwi-tekankan-konektivitas-antarpulau-dan-tarif-terjangkau",
+   "judul": "Nataru di Maluku, Widya Pratiwi Tekankan Konektivitas Antarpulau dan Tarif Terjangkau",
+   "ringkas": "PARLEMENTARIA, Ambon — Anggota Komisi V DPR RI Widya Pratiwi meminta kesiapan transportasi laut dan udara di Provinsi Maluku ditingkatkan menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru). Hal tersebut dinilai penting untuk mengantisipasi lonjakan penumpang sekaligus mem",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "6b3217781a32",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/maruli-siahaan-desak-komnas-ham-dan-lpsk-kawal-kasus-jayapura",
+   "judul": "Maruli Siahaan Desak Komnas HAM dan LPSK Kawal Kasus Jayapura",
+   "ringkas": "PARLEMENTARIA, Jakarta - Anggota Komisi XIII DPR RI Maruli Siahaan mendesak aparat penegak hukum (APH) segera mengusut kericuhan disertai pembakaran di Kota Jayapura, Papua, yang dilaporkan mengakibatkan enam orang meninggal dunia, termasuk seorang anggota Polri. Pernyataan ini d",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "fca0ae86932f",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/tenaga-teknis-perlu-dapat-perhatian-kebijakan-asn",
+   "judul": "Tenaga Teknis Perlu Dapat Perhatian Kebijakan ASN",
+   "ringkas": "PARLEMENTARIA, Jakarta - Wakil Ketua Komisi II DPR RI Dede Yusuf Macan Effendi menegaskan perhatian Pemerintah terhadap kesejahteraan PPPK tidak hanya perlu diberikan kepada tenaga pendidik, tetapi juga tenaga teknis yang bertugas langsung memberikan pelayanan kepada masyarakat. ",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "575b0eb53560",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/wahyu-sanjaya-dorong-perbankan-perbesar-kredit-produktif",
+   "judul": "Wahyu Sanjaya Dorong Perbankan Perbesar Kredit Produktif",
+   "ringkas": "PARLEMENTARIA, Bekasi - Anggota Komisi XI DPR RI Wahyu Sanjaya mendorong perbankan memperbesar porsi penyaluran kredit produktif dibandingkan kredit konsumtif. Menurutnya, pembiayaan perbankan perlu lebih diarahkan untuk mendukung kegiatan usaha agar mampu menciptakan pertumbuhan",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "118462e01d2d",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/komisi-xi-desak-hasil-penertiban-hutan-masuk-kas-negara",
+   "judul": "Komisi XI Desak Hasil Penertiban Hutan Masuk Kas Negara",
+   "ringkas": "PARLEMENTARIA, Bekasi - Wakil Ketua Komisi XI DPR RI Muhammad Hanif Dhakiri meminta pemerintah memastikan hasil penertiban kawasan hutan melalui Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH) benar-benar memberikan kontribusi terhadap penerimaan negara. Menurutnya, keberhasil",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "f34b517a0292",
+   "url": "https://emedia.dpr.go.id/news/2026/12/03/keamanan-dan-keberlanjutan-dana-jemaah-jadi-prioritas-revisi-uu-haji",
+   "judul": "Keamanan dan Keberlanjutan Dana Jemaah Jadi Prioritas Revisi UU Haji",
+   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi VIII DPR RI Marwan Dasopang menegaskan perubahan Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji harus mampu memperkuat tata kelola Badan Pengelola Keuangan Haji (BPKH). Penguatan regulasi tersebut juga harus menjamin keam",
+   "tanggal": "2026-12-03",
+   "kanal": "dewan",
+   "lembaga": "DPR RI · e-Media",
+   "cabang": "legislatif"
+  },
+  {
+   "id": "f06fad11d730",
+   "url": "https://gerindra.id/2026/12/03/sugiat-santoso-orangtua-harus-bertanggung-jawab-hukum-atas-tumbuh-kembang-anak/",
+   "judul": "Sugiat Santoso: Orangtua Harus Bertanggung Jawab Hukum atas Tumbuh Kembang Anak",
+   "ringkas": "Pemenuhan hak anak melalui pengasuhan yang layak, mulai dari jaminan kesehatan, gizi, pendidikan, hingga pembentukan karakter, perlu diperkuat dengan tanggung jawab hukum orangtua. Langkah ini dinilai penting agar kewajiban keluarga dalam memastikan tumbuh kembang anak tidak seka",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "f0ff6cf3df97",
+   "url": "https://gerindra.id/2026/12/03/dukung-stabilitas-rupiah-kamrussamad-minta-bi-perhatikan-sektor-riil/",
+   "judul": "Dukung Stabilitas Rupiah, Kamrussamad Minta BI Perhatikan Sektor Riil",
+   "ringkas": "Anggota Komisi XI DPR RI, Kamrussamad, menyoroti dampak suku bunga acuan Bank Indonesia (BI Rate) sebesar 6 persen terhadap sektor riil. Meski kebijakan tersebut diharapkan mampu menjaga stabilitas nilai tukar rupiah, tingginya suku bunga juga berpotensi meningkatkan biaya pinjam",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "51e8977a459d",
+   "url": "https://gerindra.id/2026/12/03/sugiat-santoso-dorong-percepatan-penyelesaian-status-kewarganegaraan-anak-ganda/",
+   "judul": "Sugiat Santoso Dorong Percepatan Penyelesaian Status Kewarganegaraan Anak Ganda",
+   "ringkas": "Wakil Ketua Komisi XIII DPR RI, Sugiat Santoso, mendesak pemerintah segera menyelesaikan persoalan administrasi status kewarganegaraan Anak Berkewarganegaraan Ganda (ABG) yang berpotensi menjadi tanpa kewarganegaraan (stateless). Untuk mempercepat penyelesaian persoalan tersebut,",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "59744bd94a2c",
+   "url": "https://gerindra.id/2026/12/03/berantas-pembalakan-liar-endang-setyawati-minta-sanksi-korporasi-diperberat/",
+   "judul": "Berantas Pembalakan Liar, Endang Setyawati Minta Sanksi Korporasi Diperberat",
+   "ringkas": "Anggota Komisi IV DPR RI, Endang Setyawati Thohari, mendorong revisi Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan untuk memperkuat penegakan hukum terhadap praktik pembalakan liar (illegal logging) yang dinilai semakin marak. Penguatan regulasi diperlukan agar pelaku kejah",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "7b5bdc481975",
+   "url": "https://gerindra.id/2026/12/03/wardatul-asriah-tinjau-rsu-prima-medika-pastikan-kesiapan-layanan-jamkestama/",
+   "judul": "Wardatul Asriah Tinjau RSU Prima Medika, Pastikan Kesiapan Layanan Jamkestama",
+   "ringkas": "Badan Urusan Rumah Tangga (BURT) DPR RI meninjau kesiapan fasilitas dan kualitas pelayanan kesehatan Rumah Sakit Umum (RSU) Prima Medika, Denpasar, Bali, Rabu (2/12/2026). Kunjungan ini merupakan bagian dari upaya BURT memastikan kesiapan fasilitas kesehatan dalam mendukung pelak",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "235a96b77b1d",
+   "url": "https://gerindra.id/2026/12/03/gandeng-akademisi-ui-husein-fadlulloh-matangkan-strategi-diplomasi-parlemen/",
+   "judul": "Gandeng Akademisi UI, Husein Fadlulloh Matangkan Strategi Diplomasi Parlemen",
+   "ringkas": "Badan Kerja Sama Antar-Parlemen (BKSAP) DPR RI menyerap masukan dari akademisi Universitas Indonesia (UI) untuk memperkuat strategi diplomasi Indonesia dalam menghadapi dinamika internasional. Masukan tersebut dihimpun melalui forum BKSAP Day sebagai bahan pengayaan diplomasi par",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "3449cc7335c4",
+   "url": "https://gerindra.id/2026/12/03/dari-mineral-hingga-energi-surya-presiden-prabowo-paparkan-peluang-besar-ekonomi-indonesia/",
+   "judul": "Dari Mineral hingga Energi Surya, Presiden Prabowo Paparkan Peluang Besar Ekonomi Indonesia",
+   "ringkas": "Presiden Prabowo Subianto menyampaikan bahwa Indonesia terus menemukan cadangan baru berbagai komoditas mineral strategis, mulai dari emas, tembaga, logam tanah jarang (rare earth), antimon, hingga gas alam. Berbagai penemuan tersebut dinilai membuka peluang besar untuk memperkua",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "156514f7a9de",
+   "url": "https://gerindra.id/2026/12/03/seribu-kawan-terlalu-sedikit-presdien-prabowo-tegaskan-komitmen-persahabatan-dengan-semua-negara/",
+   "judul": "Seribu Kawan Terlalu Sedikit, Presdien Prabowo Tegaskan Komitmen Persahabatan dengan Semua Negara",
+   "ringkas": "Presiden Prabowo Subianto menegaskan bahwa politik luar negeri Indonesia akan terus mengedepankan persahabatan, dialog, dan hubungan baik dengan seluruh negara. Namun, pendekatan tersebut tetap diiringi komitmen kuat untuk menjaga kedaulatan, integritas wilayah, dan kepentingan n",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "bdf7b0cc77a1",
+   "url": "https://gerindra.id/2026/12/03/presiden-prabowo-prioritaskan-pendidikan-104-ribu-sekolah-telah-direnovasi/",
+   "judul": "Presiden Prabowo Prioritaskan Pendidikan, 104 Ribu Sekolah Telah Direnovasi",
+   "ringkas": "Presiden Prabowo Subianto menegaskan pendidikan menjadi salah satu prioritas utama pemerintah dalam meningkatkan kualitas sumber daya manusia Indonesia. Berbagai langkah strategis terus dilakukan, mulai dari renovasi sekolah, pemerataan akses pembelajaran digital, hingga pengemba",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "6d9ebc783d1d",
+   "url": "https://gerindra.id/2026/12/03/presiden-prabowo-tegaskan-perang-terhadap-korupsi-tak-ada-yang-kebal-hukum-termasuk-orang-dekat/",
+   "judul": "Presiden Prabowo Tegaskan Perang terhadap Korupsi: Tak Ada yang Kebal Hukum, Termasuk Orang Dekat",
+   "ringkas": "Presiden Prabowo Subianto menegaskan komitmennya untuk memberantas korupsi tanpa pandang bulu, termasuk terhadap pejabat tinggi negara maupun orang-orang yang memiliki kedekatan dengannya. Penegasan tersebut disampaikan Kepala Negara dalam pidatonya pada New Asia Forum (NAF) 2026",
+   "tanggal": "2026-12-03",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "b88372184583",
+   "url": "https://www.kemhan.go.id/2026/12/03/sinergi-pusat-dan-daerah-di-wamena-menhan-bersama-panglima-tni-kapolri-ka-bin-dan-kasad-rangkul-tokoh-adat-perkuat-persaudaraan-dan-percepat-pemulihan.html",
+   "judul": "Sinergi Pusat dan Daerah di Wamena: Menhan Bersama Panglima TNI, Kapolri, Ka BIN, dan Kasad Rangkul Tokoh Adat Perkuat Persaudaraan dan Percepat Pemulihan",
+   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala Badan Intelijen Negara (Ka BIN),...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "4e0e658915c1",
+   "url": "https://www.kemhan.go.id/2026/12/03/menhan-ri-terima-kunjungan-secretary-of-defence-industries-turkiye-perkuat-kemitraan-strategis-pertahanan.html",
+   "judul": "Menhan RI Terima Kunjungan Secretary of Defence Industries Türkiye, Perkuat Kemitraan Strategis Pertahanan",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menerima kunjungan Secretary of Defence Industries of the Republic of...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1bcca18c252d",
+   "url": "https://www.kemhan.go.id/2026/12/03/pemerintah-bergerak-cepat-tangani-situasi-wamena-menhan-sjafrie-pimpin-peninjauan-bersama.html",
+   "judul": "Pemerintah Bergerak Cepat Tangani Situasi Wamena, Menhan Sjafrie Pimpin Peninjauan Bersama",
+   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala BIN, Kepala Staf Angkatan Darat...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "140f0e457855",
+   "url": "https://kontras.org/dari-kendari-mimika-sorong-makassar-yogyakarta-sampai-jakarta-hentikan-kekerasan-rasial-terhadap-bangsa-papua-usut-tuntas-penyerangan-asrama-mahasiswa-papua-di-kendari-sulawesi-tenggara/",
+   "judul": "Dari Kendari, Mimika, Sorong, Makassar, Yogyakarta, sampai Jakarta  Hentikan Kekerasan Rasial terhadap Bangsa Papua: Usut Tuntas Penyerangan Asrama Mahasiswa Papua di Kendari, Sulawesi Tenggara",
+   "ringkas": "Kami mengecam penyerangan terhadap Asrama Mahasiswa Nduga Papua di Kendari, Sulawesi Tenggara, yang terjadi pada Selasa malam, 1 Desember 2026 yang menyebabkan satu orang meninggal dan puluhan lainnya mengalami luka-luka. Tidak hanya di Kendari, serangan dan/atau pembatasan kebeb",
+   "tanggal": "2026-12-03",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
+  },
   {
    "id": "ec0b1f664eb7",
    "url": "https://pks.id/content/legislator-pks-pemilihan-wapres-harus-beri-ruang-demokrasi-di-mpr",
@@ -181,286 +822,6 @@
    "url": "https://emedia.dpr.go.id/news/2026/12/02/komisi-ii-terus-dorong-kesetaraan-pppk-dan-pns",
    "judul": "Komisi II Terus Dorong Kesetaraan PPPK dan PNS",
    "ringkas": "PARLEMENTARIA, Jakarta - Wakil Ketua Komisi II DPR RI Dede Yusuf Macan Effendi menegaskan komitmen Komisi II DPR RI untuk terus mendorong kesetaraan antara Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) dan Pegawai Negeri Sipil (PNS), khususnya dalam aspek kesejahteraan dan pe",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "16dda7924d9f",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/selaraskan-dengan-uu-ite-penyebaran-konten-perundungan-diusulkan-masuk-pemberatan-pidana",
-   "judul": "Selaraskan dengan UU ITE, Penyebaran Konten Perundungan Diusulkan Masuk Pemberatan Pidana",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi I DPR RI Sarifah Ainun Jariyah mendesak agar tindakan merekam dan menyebarkan aksi perundungan (bullying) ke ruang digital, dapat dijadikan faktor pemberat pidana. Desakan ini disampaikan melalui penyelarasan Undang-Undang Perlindungan Anak",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "3121b61cd600",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/penilaian-perilaku-terpidana-mati-harus-terukur-jangan-buka-ruang-multitafsir",
-   "judul": "Penilaian Perilaku Terpidana Mati Harus Terukur, Jangan Buka Ruang Multitafsir",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi III DPR RI Soedeson Tandra meminta kriteria penilaian perilaku terpidana mati selama menjalani masa percobaan dirumuskan secara jelas dan terukur. Hal ini penting agar perubahan pidana mati menjadi pidana penjara seumur hidup atau pidana pe",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "3f8238250035",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/dorong-penguatan-open-parliament-hingga-keamanan-siber-bersama-wfd-dan-uk-fcdo",
-   "judul": "Dorong Penguatan Open Parliament hingga Keamanan Siber Bersama WFD dan UK FCDO",
-   "ringkas": "PARLEMENTARIA, Jakarta - Badan Kerja Sama Antar-Parlemen (BKSAP) DPR RI membahas penguatan implementasi Open Parliament, tata kelola Akal Imitasi (Artificial Intelligence/AI Governance), hingga keamanan siber. Pembahasan ini dalam pertemuan dengan Westminster Foundation for Democ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "c39396e7501d",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/121-anak-tewas-akibat-kekerasan-atalia-dorong-penguatan-perlindungan-anak",
-   "judul": "121 Anak Tewas Akibat Kekerasan, Atalia Dorong Penguatan Perlindungan Anak",
-   "ringkas": "PARLEMENTARIA, Jakarta — Tingginya angka kematian akibat kekerasan di lingkungan pendidikan sepanjang 2026 menjadi perhatian serius Anggota Komisi VIII DPR RI Atalia Praratya. Berdasarkan pemantauan Jaringan Pemantau Pendidikan Indonesia (JPPI), tercatat 121 korban jiwa dari 109 ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "e7dc4bbc1051",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/purnamasidi-dorong-bps-diperkuat-langsung-di-bawah-presiden",
-   "judul": "Purnamasidi Dorong BPS Diperkuat Langsung di Bawah Presiden",
-   "ringkas": "PARLEMENTARIA, Jakarta — Penguatan kelembagaan Badan Pusat Statistik (BPS) dinilai menjadi kunci untuk menjamin akurasi dan kredibilitas data nasional. Karena itu, dalam pembahasan revisi Undang-Undang (UU) tentang Statistik, Komisi X DPR RI mendorong penguatan kedudukan BPS agar",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "c0a3ffbc3b4c",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/bps-perlu-diperkuat-sebagai-leading-sector-statistik-nasional",
-   "judul": "BPS Perlu Diperkuat sebagai Leading Sector Statistik Nasional",
-   "ringkas": "PARLEMENTARIA, Jakarta — Komisi X DPR RI mendorong penguatan peran Badan Pusat Statistik (BPS) sebagai leading sector atau sektor pemimpin dalam penyelenggaraan statistik nasional. Langkah tersebut menjadi salah satu poin penting dalam pembahasan revisi Undang-Undang (UU) tentang",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "8ea0579d1746",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/bam-dpr-fasilitasi-dua-sengketa-lahan-taufiq-keberpihakan-kami-kepada-rakyat",
-   "judul": "BAM DPR Fasilitasi Dua Sengketa Lahan, Taufiq: Keberpihakan Kami kepada Rakyat",
-   "ringkas": "PARLEMENTARIA, Manado — Badan Aspirasi Masyarakat (BAM) DPR RI memfasilitasi penyelesaian dua pengaduan masyarakat terkait sengketa lahan di Sulawesi Utara (Sulut). Kedua persoalan tersebut menyangkut lahan seluas 144 hektare dan 70 hektare yang berpotensi memicu keresahan warga,",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "b37a3eed47ba",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/bam-dpr-dorong-implementasi-uu-reforma-agraria-untuk-minimalisir-konflik-pertanahan",
-   "judul": "BAM DPR Dorong Implementasi UU Reforma Agraria untuk Minimalisir Konflik Pertanahan",
-   "ringkas": "PARLEMENTARIA, Manado — Wakil Ketua Badan Aspirasi Masyarakat (BAM) DPR RI Taufiq R. Abdulah menekankan pentingnya implementasi nyata Undang-Undang Nomor 10 Tahun 2026 tentang Pengaturan Reforma Agraria untuk menjawab berbagai persoalan pertanahan sekaligus meminimalisir konflik ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "8882d02d55bc",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/soroti-mahalnya-harga-buku-hingga-dominasi-gadget-baleg-dukung-revisi-uu-sistem-perbukuan",
-   "judul": "Soroti Mahalnya Harga Buku hingga Dominasi Gadget, Baleg Dukung Revisi UU Sistem Perbukuan",
-   "ringkas": "PARLEMENTARIA, Jakarta – Wakil Ketua Badan Legislasi (Baleg) DPR RI Sturman Panjaitan menyoroti darurat minat baca nasional yang dipicu oleh mahalnya harga buku, akses distribusi yang sulit, serta dominasi gawai yang membuat masyarakat makin malas membaca. Atas kondisi tersebut, ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "5e02b026b7f1",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/kasus-perundungan-kembali-terjadi-legislator-ingatkan-alarm-darurat-perlindungan-anak",
-   "judul": "Kasus Perundungan Kembali Terjadi, Legislator Ingatkan Alarm Darurat Perlindungan Anak",
-   "ringkas": "PARLEMENTARIA, Jakarta - Anggota DPR RI Amelia Anggraini mengecam kasus perundungan hingga meninggal dunia siswi SMA di Malang, Jawa Timur. Dia menilai, kasus ini menunjukkan masih banyak pekerjaan rumah dalam perlindungan anak di Indonesia. Terlebih lagi belum genap dua bulan la",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "473e9e6551ac",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/skema-pembayaran-gaji-dan-garis-arahan-harus-jelas-sebelum-alih-status-pppk",
-   "judul": "Skema Pembayaran Gaji dan Garis Arahan Harus Jelas Sebelum Alih Status PPPK",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi II DPR RI Azis Subekti menekankan perlunya kejelasan skema pembayaran gaji dan garis arahan, sebelum rencana pengalihan status sejumlah kelompok PPPK ke kementerian pusat diberlakukan pada 2027. Sinkronisasi antara Kementerian PANRB, Badan ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "a61d38362338",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/hak-tradisional-dan-perlindungan-masyarakat-adat-diperkuat-lewat-ruu",
-   "judul": "Hak Tradisional dan Perlindungan Masyarakat Adat Diperkuat Lewat RUU",
-   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Badan Legislasi (Baleg) DPR RI Martin Manurung menegaskan pentingnya perlindungan hukum bagi masyarakat adat dalam menjalankan ritual maupun hak-hak tradisionalnya. Melalui Rancangan Undang-Undang (RUU) tentang Masyarakat Adat, negara diharapk",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "50e18f8fd82e",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/revisi-uu-statistik-diharapkan-perkuat-peran-bps-dan-kualitas-data",
-   "judul": "Revisi UU Statistik Diharapkan Perkuat Peran BPS dan Kualitas Data",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi X DPR RI Karmila Sari menegaskan revisi Undang-Undang tentang Statistik (UU Statistik) diarahkan untuk memperkuat tata kelola statistik nasional, terutama melalui sinkronisasi data antarkementerian/lembaga (K/L), penguatan peran Badan Pusat",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "face3ff3dde6",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/habib-syarief-pendidikan-karakter-harus-tercermin-dalam-perilaku-siswa",
-   "judul": "Habib Syarief: Pendidikan Karakter Harus Tercermin dalam Perilaku Siswa",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi X DPR RI Habib Syarief Muhammad menilai penguatan karakter, akhlak, dan budi pekerti harus menjadi bagian penting dalam pembenahan ekosistem pendidikan nasional. Menurutnya, pendidikan karakter tidak cukup hanya disampaikan sebagai materi p",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "1fa8f562ba72",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/marwan-dorong-zakat-jadi-instrumen-perlindungan-korban-pinjol",
-   "judul": "Marwan Dorong Zakat Jadi Instrumen Perlindungan Korban Pinjol",
-   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi VIII DPR RI Marwan Dasopang meminta Badan Amil Zakat Nasional (Baznas) mengambil peran lebih aktif dalam membantu masyarakat yang terjerat pinjaman online (pinjol). Menurutnya, dana zakat dapat menjadi salah satu instrumen perlindungan sosial",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "45cbbd006d0a",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/pencegahan-perundungan-pada-siswa-tak-cukup-hanya-lewat-imbauan",
-   "judul": "Pencegahan Perundungan pada Siswa Tak Cukup Hanya Lewat Imbauan",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI, Maman Imanulhaq mengingatkan bahwa pencegahan perundungan tidak cukup dilakukan melalui imbauan atau kampanye antikekerasan sesaat. Maman menyebut sekolah harus memiliki mekanisme pencegahan, deteksi dini, pengaduan yang aman, ",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "d43c752d045d",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/bukan-lagi-kenakalan-remaja-legislator-nilai-perundungan-persoalan-kemanusiaan-serius",
-   "judul": "Bukan Lagi Kenakalan Remaja, Legislator Nilai Perundungan Persoalan Kemanusiaan Serius",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI, Maman Imanulhaq mengecam keras dugaan kekerasan dan perundungan terhadap seorang siswi SMAN 7 Kota Malang, Silva Nur Intania Putri (17), yang berujung pada kematian. Ia menilai peristiwa tersebut menjadi alarm serius bahwa perl",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "7d80b9be2a5e",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/hari-aids-2026-puan-tekankan-pentingnya-perlindungan-bagi-remaja-dari-penyebaran-hiv",
-   "judul": "Hari AIDS 2026, Puan Tekankan Pentingnya Perlindungan Bagi Remaja dari Penyebaran HIV",
-   "ringkas": "PARLEMENTARIA, Jakarta — Ketua DPR RI Puan Maharani menyoroti kasus prostitusi yang melibatkan anak di bawah umur di Bekasi, Jawa Barat. Ia pun menilai kasus ini menjadi pengingat, terutama dalam momen Hari AIDS sedunia yang diperingati setiap tanggal 1 Desember.",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "cfc2622f2aff",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/cegah-eksploitasi-bbl-berlebihan-riyono-tekankan-pentingnya-sistem-kuota",
-   "judul": "Cegah Eksploitasi BBL Berlebihan, Riyono Tekankan Pentingnya Sistem Kuota",
-   "ringkas": "PARLEMENTARIA, Situbondo - Anggota Komisi IV DPR RI Riyono menilai pengelolaan Benih Bening Lobster (BBL) perlu dilakukan melalui pengaturan yang terukur dengan mempertimbangkan kelestarian sumber daya alam dan kesejahteraan masyarakat pesisir. Menurutnya, kebijakan ekspor BBL ti",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "a1cb49e0fb87",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/soroti-nasib-nelayan-bbl-legislator-nilai-kepastian-ekspor-perlu-segera-diputuskan",
-   "judul": "Soroti Nasib Nelayan BBL, Legislator Nilai Kepastian Ekspor Perlu Segera Diputuskan",
-   "ringkas": "PARLEMENTARIA, Situbondo - Anggota Komisi IV DPR RI Sonny T. Danaparamita mendorong pemerintah mengevaluasi Peraturan Menteri Kelautan dan Perikanan (Permen KP) Nomor 5 Tahun 2026 agar ekspor Benih Bening Lobster (BBL) dapat kembali dibuka dengan mekanisme kuota yang terukur. Men",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "a7c3ba31e3e9",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/legislator-minta-pln-jamin-pasokan-listrik-aman-tanpa-pemadaman-selama-nataru",
-   "judul": "Legislator Minta PLN Jamin Pasokan Listrik Aman Tanpa Pemadaman Selama Nataru",
-   "ringkas": "PARLEMENTARIA, Manado – Menjelang momentum perayaan Natal dan Tahun Baru (Nataru), Anggota Komisi VI DPR RI, Nurwayah mengingatkan PT PLN (Persero) untuk menyiapkan mitigasi teknis secara matang guna mengantisipasi gangguan pasokan kelistrikan. Ia menegaskan agar tidak ada pemada",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "5cc374813804",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/cegah-karhutla-berulang-titiek-soeharto-dorong-mitigasi-dan-penegakan-hukum",
-   "judul": "Cegah Karhutla Berulang, Titiek Soeharto Dorong Mitigasi dan Penegakan Hukum",
-   "ringkas": "PARLEMENTARIA, Balikpapan - Ketua Komisi IV DPR, Siti Hediati Soeharto, mendorong penguatan langkah pencegahan kebakaran hutan dan lahan (karhutla) yang berulang setiap musim kemarau. Selain penguatan infrastruktur pendukung pemadaman, ia juga meminta pemerintah memberikan sanksi",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "efb124ece696",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/nanang-samodra-minta-baznas-perjelas-hubungan-kelembagaan-pusat-dan-daerah",
-   "judul": "Nanang Samodra Minta Baznas Perjelas Hubungan Kelembagaan Pusat dan Daerah",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Nanang Samodra meminta Badan Amil Zakat Nasional (Baznas) memperjelas hubungan kelembagaan antara Baznas pusat dan daerah. Menurutnya, perlu ada kejelasan mengenai pola hubungan kewenangan dan koordinasi agar kebijakan serta pro",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "8b722b398845",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/pencegahan-karhutla-belum-optimal-legislator-minta-pemerintah-perkuat-langkah-antisipatif",
-   "judul": "Pencegahan Karhutla Belum Optimal, Legislator Minta Pemerintah Perkuat Langkah Antisipatif",
-   "ringkas": "PARLEMENTARIA, Balikpapan - Anggota Komisi IV DPR RI Sulaeman L. Hamzah, menyoroti belum optimalnya upaya pencegahan kebakaran hutan dan lahan (karhutla) yang hampir setiap tahun terjadi pada musim kemarau. Menurutnya, pemerintah perlu memperkuat langkah antisipatif agar penangan",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "276c751f76f2",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/baleg-dpr-ri-rapat-panja-penyusunan-ruu-tentang-perlindungan-anak-dan-sistem-peradilan-pidana-anak",
-   "judul": "BALEG DPR RI - RAPAT PANJA PENYUSUNAN RUU TENTANG PERLINDUNGAN ANAK DAN SISTEM PERADILAN PIDANA ANAK",
-   "ringkas": "BALEG DPR RI - RAPAT PANJA PENYUSUNAN RUU TENTANG PERLINDUNGAN ANAK DAN SISTEM PERADILAN PIDANA ANAK",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "f9b282c62938",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/marwan-dasopang-minta-baznas-ukur-keberhasilan-zakat-dari-dampak-pengentasan-kemiskinan",
-   "judul": "Marwan Dasopang Minta Baznas Ukur Keberhasilan Zakat dari Dampak Pengentasan Kemiskinan",
-   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi VIII DPR RI Marwan Dasopang meminta Badan Amil Zakat Nasional (Baznas) mengevaluasi mekanisme pengelolaan dan penyaluran zakat agar lebih berorientasi pada hasil serta dampak nyata bagi masyarakat. Menurutnya, keberhasilan pengelolaan zakat t",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "3b5545feb263",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/habib-syarief-dorong-ruu-antiperundungan-masuk-prolegnas-prioritas-2027",
-   "judul": "Habib Syarief Dorong RUU Antiperundungan Masuk Prolegnas Prioritas 2027",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi X DPR RI Habib Syarief Muhammad mendorong agar Rancangan Undang-Undang (RUU) Antiperundungan masuk dalam Program Legislasi Nasional (Prolegnas) Prioritas 2027. Menurutnya, berulangnya kasus perundungan di berbagai daerah sepanjang 2026 menu",
-   "tanggal": "2026-12-02",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "c341bedee9a1",
-   "url": "https://emedia.dpr.go.id/news/2026/12/02/ruu-daerah-kepulauan-perlu-perjelas-peran-pemprov-sumbar-bagi-mentawai",
-   "judul": "RUU Daerah Kepulauan Perlu Perjelas Peran Pemprov Sumbar bagi Mentawai",
-   "ringkas": "PARLEMENTARIA, Padang — Wakil Ketua Panitia Khusus (Pansus) Rancangan Undang-Undang (RUU) tentang Daerah Kepulauan DPR RI Herry Dermawan menekankan pentingnya kejelasan pembagian kewenangan dan tanggung jawab antara pemerintah pusat, pemerintah provinsi, dan pemerintah kabupaten ",
    "tanggal": "2026-12-02",
    "kanal": "dewan",
    "lembaga": "DPR RI · e-Media",
@@ -684,206 +1045,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "99bf449fa20e",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/bam-soroti-persoalan-agraria-di-sulut",
-   "judul": "BAM Soroti Persoalan Agraria di Sulut",
-   "ringkas": "PARLEMENTARIA, Manado - Pada Festival Aspirasi kali ini, Badan Aspirasi Masyarakat (BAM) DPR RI menyoroti persoalan agraria di Sulawesi Utara (Sulut). Persoaln tanah tidak selalu dapat diselesaikan dengan melihat dokumen. Sejarah penguasaan tanah harus selalu dicermati sebelum me",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "f5b2908547bb",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/netty-prasetiyani-minta-kasus-kematian-siswi-sman-7-malang-diusut-tuntas",
-   "judul": "Netty Prasetiyani Minta Kasus Kematian Siswi SMAN 7 Malang Diusut Tuntas",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi IX DPR RI Netty Prasetiyani Aher meminta aparat penegak hukum mengusut tuntas kasus meninggalnya Silva Nur Intania Putri (17), siswi kelas XII SMAN 7 Kota Malang, yang diduga menjadi korban pengeroyokan oleh sejumlah remaja perempuan pada R",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "5e39d9fde15a",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/andreas-pengendalian-pembangunan-penting-untuk-pastikan-program-tepat-sasaran",
-   "judul": "Andreas: Pengendalian Pembangunan Penting untuk Pastikan Program Tepat Sasaran",
-   "ringkas": "PARLEMENTARIA, Depok — Anggota Komisi XI DPR RI Andreas Edy Susetyo menekankan pentingnya penguatan pengendalian pembangunan nasional untuk memastikan program pemerintah berjalan sesuai prioritas dan memberikan manfaat nyata bagi masyarakat.",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "b503e81df477",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/panja-ruu-statistik-sepakati-sensus-penduduk-ekonomi-dan-pertanian-lima-tahun-sekali",
-   "judul": "Panja RUU Statistik Sepakati Sensus Penduduk, Ekonomi, dan Pertanian Lima Tahun Sekali",
-   "ringkas": "PARLEMENTARIA, Jakarta — Panitia Kerja (Panja) RUU tentang Statistik Komisi X DPR RI bersama pemerintah menyepakati perubahan siklus pelaksanaan sensus penduduk, sensus ekonomi, dan sensus pertanian dari sebelumnya 10 tahun menjadi lima tahun sekali. Kesepakatan tersebut menjadi ",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "74406b2536c0",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/atalia-praratya-desak-polisi-usut-tuntas-kasus-pengeroyokan-anak-di-bandung",
-   "judul": "Atalia Praratya Desak Polisi Usut Tuntas Kasus Pengeroyokan Anak di Bandung",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Atalia Praratya mendesak aparat penegak hukum mengusut secara menyeluruh dan transparan kasus pengeroyokan yang menyebabkan seorang anak bernama Reza meninggal dunia di Bandung, Jawa Barat. Ia menegaskan, seluruh pihak yang terl",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "0938c2193ce4",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/selly-dorong-penguatan-pencegahan-dan-deteksi-dini-perundungan-anak",
-   "judul": "Selly Dorong Penguatan Pencegahan dan Deteksi Dini Perundungan Anak",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Selly Andriany Gantina mendorong penguatan langkah pencegahan dan deteksi dini perundungan sebagai bagian dari upaya melindungi anak dari ancaman kekerasan, baik di lingkungan pendidikan maupun pergaulan sosial. Menurutnya, perl",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "059bada8bd8a",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/pansus-ruu-daerah-kepulauan-dalami-kebutuhan-afirmatif-mentawai",
-   "judul": "Pansus RUU Daerah Kepulauan Dalami Kebutuhan Afirmatif Mentawai",
-   "ringkas": "PARLEMENTARIA, Padang — Panitia Khusus (Pansus) Rancangan Undang-Undang (RUU) tentang Daerah Kepulauan DPR RI mendalami berbagai persoalan pembangunan dan pelayanan publik yang dihadapi Kabupaten Kepulauan Mentawai, Sumatera Barat. Mulai dari keterbatasan konektivitas antarpulau,",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "bf7fa7f99052",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/mercy-barends-ruu-daerah-kepulauan-perlu-terobosan-hukum-untuk-perkuat-kewenangan-daerah",
-   "judul": "Mercy Barends: RUU Daerah Kepulauan Perlu Terobosan Hukum untuk Perkuat Kewenangan Daerah",
-   "ringkas": "PARLEMENTARIA, Sumenep – Penguatan kewenangan pemerintah daerah menjadi salah satu substansi penting dalam pembahasan Rancangan Undang-Undang (RUU) tentang Daerah Kepulauan. Pengaturannya membutuhkan terobosan hukum agar kewenangan daerah berciri kepulauan dapat diperkuat tanpa m",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "47716351e599",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/revisi-uu-sistem-perbukuan-diharapkan-perkuat-ekosistem-literasi",
-   "judul": "Revisi UU Sistem Perbukuan Diharapkan Perkuat Ekosistem Literasi",
-   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi XIII DPR RI Willy Aditya menilai penguatan ekosistem perbukuan membutuhkan dukungan kebijakan negara secara menyeluruh. Menurutnya, keberlangsungan dunia perbukuan tidak bisa hanya diserahkan kepada mekanisme pasar, mengingat buku memiliki pe",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "6f1a58597924",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/sekolah-harus-jadi-ruang-aman-bagi-seluruh-anak",
-   "judul": "Sekolah Harus Jadi Ruang Aman bagi Seluruh Anak",
-   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Komisi VIII DPR RI Syahrul Aidi Maazat mendorong seluruh satuan pendidikan di Indonesia membangun komitmen bersama untuk menciptakan lingkungan sekolah yang bebas dari perundungan. Menurutnya, upaya pencegahan tidak cukup hanya melalui ceramah",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "70e721096073",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/cegah-korban-berikutnya-marwan-dasopang-minta-sistem-perlindungan-anak-dibenahi",
-   "judul": "Cegah Korban Berikutnya, Marwan Dasopang Minta Sistem Perlindungan Anak Dibenahi",
-   "ringkas": "PARLEMENTARIA, Jakarta — Ketua Komisi VIII DPR RI Marwan Dasopang mendorong revisi Undang-Undang (UU) Perlindungan Anak untuk memperkuat sistem pencegahan kekerasan dan perundungan terhadap anak. Menurutnya, regulasi yang berlaku saat ini belum mengatur secara komprehensif upaya ",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "cab2cc80faae",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/lalu-hadrian-dorong-penguatan-pendidikan-karakter-untuk-cegah-perundungan-di-sekolah",
-   "judul": "Lalu Hadrian Dorong Penguatan Pendidikan Karakter untuk Cegah Perundungan di Sekolah",
-   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Komisi X DPR RI Lalu Hadrian Irfani meminta Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) memperkuat pendidikan karakter dalam kurikulum sebagai upaya mencegah perundungan dan kekerasan di lingkungan pendidikan. Penanaman nilai et",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "a204e86cca1d",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/hnw-desak-revisi-uu-perlindungan-anak-dan-uu-sppa-dipercepat-sanksi-pelaku-kekerasan-perlu-dievaluasi",
-   "judul": "HNW Desak Revisi UU Perlindungan Anak dan UU SPPA Dipercepat, Sanksi Pelaku Kekerasan Perlu Dievaluasi",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Hidayat Nur Wahid mendesak percepatan revisi Undang-Undang (UU) Perlindungan Anak dan UU Sistem Peradilan Pidana Anak (SPPA). Langkah tersebut dinilai mendesak menyusul maraknya kasus kekerasan terhadap anak yang dilakukan oleh ",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "27b5c876a30e",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/pelaksanaan-sensus-harus-sesuai-kebutuhan-data-nasional",
-   "judul": "Pelaksanaan Sensus Harus Sesuai Kebutuhan Data Nasional",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi X DPR RI Ferdiansyah menilai pelaksanaan sensus nasional perlu disesuaikan dengan kebutuhan dan dinamika data yang diperlukan negara. Menurutnya, frekuensi sensus tidak harus seragam setiap sepuluh tahun, tetapi dapat dilakukan dalam period",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "6be64f7898f6",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/lalu-hadrian-minta-satgas-pencegahan-perundungan-di-sekolah-dievaluasi",
-   "judul": "Lalu Hadrian Minta Satgas Pencegahan Perundungan di Sekolah Dievaluasi",
-   "ringkas": "PARLEMENTARIA, Jakarta — Wakil Ketua Komisi X DPR RI Lalu Hadrian Irfani meminta pemerintah mengevaluasi efektivitas Satuan Tugas (Satgas) pencegahan dan penanganan kekerasan di satuan pendidikan. Evaluasi tersebut dinilai mendesak menyusul kembali terjadinya dugaan kekerasan ter",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "9165ad3f0048",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/selly-keadilan-korban-harus-diutamakan-dalam-kasus-perundungan-anak",
-   "judul": "Selly: Keadilan Korban Harus Diutamakan dalam Kasus Perundungan Anak",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Selly Andriany Gantina menegaskan perlindungan terhadap korban harus menjadi prioritas dalam penanganan kasus kekerasan terhadap anak. Menurutnya, pemenuhan hak pelaku yang masih berusia anak tidak boleh membuat korban dan kelua",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "aef20e459c02",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/muhammad-kholid-dorong-sinkronisasi-pembangunan-pusat-dan-daerah",
-   "judul": "Muhammad Kholid Dorong Sinkronisasi Pembangunan Pusat dan Daerah",
-   "ringkas": "PARLEMENTARIA, Depok – Anggota Komisi XI DPR RI Muhammad Kholid menekankan pentingnya sinkronisasi perencanaan pembangunan antara pemerintah pusat dan daerah agar program nasional dapat terlaksana secara efektif dan menjawab kebutuhan masyarakat.",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "5e9d2e1b9fb6",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/mulyadi-dorong-peningkatan-anggaran-lkpp-seiring-perubahan-status-menjadi-badan",
-   "judul": "Mulyadi Dorong Peningkatan Anggaran LKPP Seiring Perubahan Status Menjadi Badan",
-   "ringkas": "PARLEMENTARIA, Bogor — Anggota Komisi XI DPR RI Mulyadi mendorong peningkatan dukungan anggaran bagi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP) seiring rencana perubahan status kelembagaan menjadi badan. Penguatan tersebut dinilai penting agar LKPP mampu menjalanka",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "b75ea3e03baf",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/deddy-sitorus-paradigma-pembangunan-belum-berpihak-pada-daerah-kepulauan",
-   "judul": "Deddy Sitorus: Paradigma Pembangunan Belum Berpihak pada Daerah Kepulauan",
-   "ringkas": "PARLEMENTARIA, Sumenep – Paradigma pembangunan Indonesia dinilai belum sepenuhnya berpihak pada karakteristik negara kepulauan. Meski dikenal sebagai negara kepulauan terbesar di dunia, kebijakan pemerintah masih cenderung berorientasi pada wilayah daratan dan sentralistik.",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
-  },
-  {
-   "id": "eb3432eef72f",
-   "url": "https://emedia.dpr.go.id/news/2026/12/01/perundungan-anak-marak-legislator-dorong-evaluasi-sistem-perlindungan",
-   "judul": "Perundungan Anak Marak, Legislator Dorong Evaluasi Sistem Perlindungan",
-   "ringkas": "PARLEMENTARIA, Jakarta — Anggota Komisi VIII DPR RI Hetifah Sjaifudian menilai maraknya kasus kekerasan terhadap anak perlu menjadi momentum untuk mengevaluasi sistem pengawasan dan pencegahan yang selama ini berjalan. Evaluasi tersebut diperlukan agar upaya perlindungan anak tid",
-   "tanggal": "2026-12-01",
-   "kanal": "dewan",
-   "lembaga": "DPR RI · e-Media",
-   "cabang": "legislatif"
   },
   {
    "id": "c79f547da344",
@@ -1393,26 +1554,6 @@
    "partai": "gerindra"
   },
   {
-   "id": "1ce7f6fd25f4",
-   "url": "https://www.kemhan.go.id/2026/11/27/kemhan-ri-gelar-dicm-ke-13-indonesia-turkiye-perkuat-kerja-sama-industri-pertahanan-kedua-negara.html",
-   "judul": "Kemhan RI Gelar DICM ke-13 Indonesia–Türkiye, Perkuat Kerja Sama Industri Pertahanan Kedua Negara",
-   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan Defence Industry Cooperation Meeting (DICM) ke-13...",
-   "tanggal": "2026-11-27",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "152abf07abb3",
-   "url": "https://www.kemhan.go.id/2026/11/27/wamenhan-richard-pimpin-rapat-satgas-pkh-bahas-pengelolaan-aset-negara.html",
-   "judul": "Wamenhan Richard Pimpin Rapat Satgas PKH Bahas Pengelolaan Aset Negara",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon,...",
-   "tanggal": "2026-11-27",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "546c2094d3bf",
    "url": "https://tniad.mil.id/sukses-evakuasi-fdr-heli-mi-17-kasad-apresiasi-penyelam-tni-al/",
    "judul": "Sukses Evakuasi FDR Heli MI-17, Kasad Apresiasi Penyelam TNI AL",
@@ -1430,6 +1571,26 @@
    "tanggal": "2026-11-27",
    "kanal": "tniad",
    "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1ce7f6fd25f4",
+   "url": "https://www.kemhan.go.id/2026/11/27/kemhan-ri-gelar-dicm-ke-13-indonesia-turkiye-perkuat-kerja-sama-industri-pertahanan-kedua-negara.html",
+   "judul": "Kemhan RI Gelar DICM ke-13 Indonesia–Türkiye, Perkuat Kerja Sama Industri Pertahanan Kedua Negara",
+   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan Defence Industry Cooperation Meeting (DICM) ke-13...",
+   "tanggal": "2026-11-27",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "152abf07abb3",
+   "url": "https://www.kemhan.go.id/2026/11/27/wamenhan-richard-pimpin-rapat-satgas-pkh-bahas-pengelolaan-aset-negara.html",
+   "judul": "Wamenhan Richard Pimpin Rapat Satgas PKH Bahas Pengelolaan Aset Negara",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon,...",
+   "tanggal": "2026-11-27",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
    "cabang": "aparat"
   },
   {
@@ -1609,6 +1770,26 @@
    "partai": "gerindra"
   },
   {
+   "id": "30c3fd282a12",
+   "url": "https://tniad.mil.id/tegaskan-komitmen-tni-ad-perangi-narkoba-kasad-hadiri-pemusnahan-6017-ton-barang-bukti/",
+   "judul": "Tegaskan Komitmen TNI AD Perangi Narkoba, Kasad Hadiri Pemusnahan 601,7 Ton Barang Bukti",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menegaskan komitmennya untuk mendukung upaya nasional pemberantasan narkoba melalui penguatan sinergi dengan Polri dan seluruh pemangku kepentingan. Komitmen tersebut ditunjukkan melalui kehadiran Kepala Staf...",
+   "tanggal": "2026-11-26",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "2135a831f71c",
+   "url": "https://tniad.mil.id/kasad-perwira-harus-jadi-contoh-dan-teladan-bagi-anggota/",
+   "judul": "Kasad: Perwira Harus Jadi Contoh dan Teladan bagi Anggota",
+   "ringkas": "Bandung, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melantik 675 perwira remaja TNI Angkatan Darat (TNI AD) lulusan Pendidikan Pembentukan Perwira Khusus (Diktukpasus) Secapa AD Tahun...",
+   "tanggal": "2026-11-26",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "fc81ca52f088",
    "url": "https://www.kemhan.go.id/2026/11/26/menhan-sjafrie-hadiri-pemusnahan-barang-bukti-narkoba-dan-pengungkapan-penipuan-daring-jaringan-internasional.html",
    "judul": "Menhan Sjafrie Hadiri Pemusnahan Barang Bukti Narkoba dan Pengungkapan Penipuan Daring Jaringan Internasional",
@@ -1636,26 +1817,6 @@
    "tanggal": "2026-11-26",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "30c3fd282a12",
-   "url": "https://tniad.mil.id/tegaskan-komitmen-tni-ad-perangi-narkoba-kasad-hadiri-pemusnahan-6017-ton-barang-bukti/",
-   "judul": "Tegaskan Komitmen TNI AD Perangi Narkoba, Kasad Hadiri Pemusnahan 601,7 Ton Barang Bukti",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menegaskan komitmennya untuk mendukung upaya nasional pemberantasan narkoba melalui penguatan sinergi dengan Polri dan seluruh pemangku kepentingan. Komitmen tersebut ditunjukkan melalui kehadiran Kepala Staf...",
-   "tanggal": "2026-11-26",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "2135a831f71c",
-   "url": "https://tniad.mil.id/kasad-perwira-harus-jadi-contoh-dan-teladan-bagi-anggota/",
-   "judul": "Kasad: Perwira Harus Jadi Contoh dan Teladan bagi Anggota",
-   "ringkas": "Bandung, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melantik 675 perwira remaja TNI Angkatan Darat (TNI AD) lulusan Pendidikan Pembentukan Perwira Khusus (Diktukpasus) Secapa AD Tahun...",
-   "tanggal": "2026-11-26",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -1802,6 +1963,16 @@
    "partai": "gerindra"
   },
   {
+   "id": "9b0d6c50c0a0",
+   "url": "https://tniad.mil.id/danpussiberad-kartika-cyber-hackathon-2026-dorong-kemandirian-teknologi-siber-bangsa/",
+   "judul": "Danpussiberad: Kartika Cyber Hackathon 2026 Dorong Kemandirian Teknologi Siber Bangsa",
+   "ringkas": "Komandan Pusat Siber TNI AD, Brigjen TNI Dr. Fransiscus Ari Susetio, S.E., M.Han., memberikan keterangan kepada media usai Babak Final Kartika Cyber Hackathon 2026 di Hotel Aston Kartika, Jakarta, Selasa...",
+   "tanggal": "2026-11-25",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "8016aeced28f",
    "url": "https://www.kemhan.go.id/2026/11/25/menhan-ri-terima-tim-verifikasi-mpr-konfirmasi-keabsahan-dokumen-pendidikan-sugiono.html",
    "judul": "Menhan RI Terima Tim Verifikasi MPR, Konfirmasi Keabsahan Dokumen Pendidikan Sugiono",
@@ -1840,16 +2011,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "9b0d6c50c0a0",
-   "url": "https://tniad.mil.id/danpussiberad-kartika-cyber-hackathon-2026-dorong-kemandirian-teknologi-siber-bangsa/",
-   "judul": "Danpussiberad: Kartika Cyber Hackathon 2026 Dorong Kemandirian Teknologi Siber Bangsa",
-   "ringkas": "Komandan Pusat Siber TNI AD, Brigjen TNI Dr. Fransiscus Ari Susetio, S.E., M.Han., memberikan keterangan kepada media usai Babak Final Kartika Cyber Hackathon 2026 di Hotel Aston Kartika, Jakarta, Selasa...",
-   "tanggal": "2026-11-25",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "7cb0f238aeb2",
@@ -1955,61 +2116,6 @@
    "url": "https://gerindra.id/2026/11/24/presiden-prabowo-prestasi-dan-pengabdian-jadi-pertimbangan-usulan-dua-nama-calon-wapres/",
    "judul": "Presiden Prabowo: Prestasi dan Pengabdian Jadi Pertimbangan Usulan Dua Nama Calon Wapres",
    "ringkas": "Presiden Prabowo Subianto menegaskan bahwa pengusulan dua nama calon Wakil Presiden Republik Indonesia kepada Majelis Permusyawaratan Rakyat (MPR) RI dilakukan sesuai ketentuan konstitusi. Kedua nama tersebut selanjutnya akan menjalani proses verifikasi selama 14 hari kerja sebel",
-   "tanggal": "2026-11-24",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "0fc24bb42075",
-   "url": "https://gerindra.id/2026/11/24/presiden-prabowo-resmi-ajukan-dua-nama-calon-wakil-presiden-ke-mpr/",
-   "judul": "Presiden Prabowo Resmi Ajukan Dua Nama Calon Wakil Presiden ke MPR",
-   "ringkas": "Presiden Prabowo Subianto menyerahkan dua nama calon Wakil Presiden Republik Indonesia untuk mengisi jabatan sisa masa jabatan 2024–2029 kepada pimpinan Majelis Permusyawaratan Rakyat Republik Indonesia (MPR RI). Penyerahan tersebut berlangsung di Gedung Nusantara, Kompleks Parle",
-   "tanggal": "2026-11-24",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "52a5e730dd9d",
-   "url": "https://gerindra.id/2026/11/24/respons-aduan-warga-abdurrahman-ahmad-bantu-penerangan-sepanjang-jalan-baet-sibreh/",
-   "judul": "Respons Aduan Warga, Abdurrahman Ahmad Bantu Penerangan Sepanjang Jalan Baet Sibreh",
-   "ringkas": "Kepedulian terhadap kebutuhan masyarakat kembali diwujudkan melalui aksi nyata. Sekretaris DPD Partai Gerindra Aceh sekaligus Ketua Fraksi Gerindra DPR Aceh, Drs. H. Abdurrahman Ahmad, menyalurkan bantuan lampu penerangan jalan bagi masyarakat di kawasan Jalan Baet, Kecamatan Suk",
-   "tanggal": "2026-11-24",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "ec122deaaffa",
-   "url": "https://gerindra.id/2026/11/24/bob-hasan-ruu-perumahan-disiapkan-terintegrasi-dari-hulu-hingga-hilir/",
-   "judul": "Bob Hasan: RUU Perumahan Disiapkan Terintegrasi dari Hulu hingga Hilir",
-   "ringkas": "Badan Legislasi (Baleg) DPR RI menegaskan penyusunan Rancangan Undang-Undang (RUU) tentang Perumahan dan Kawasan Permukiman diarahkan untuk mengintegrasikan berbagai regulasi lintas sektor secara menyeluruh. Pengaturannya mencakup seluruh tahapan penyediaan hunian, mulai dari lah",
-   "tanggal": "2026-11-24",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "7a2b2d37ba0a",
-   "url": "https://gerindra.id/2026/11/24/amran-dan-sugiono-diusulkan-jadi-cawapres-dasco-ikuti-proses-di-mpr/",
-   "judul": "Amran dan Sugiono Diusulkan Jadi Cawapres, Dasco: Ikuti Proses di MPR",
-   "ringkas": "Wakil Ketua DPR RI, Sufmi Dasco Ahmad, mengungkapkan bahwa Presiden Prabowo Subianto telah menyerahkan dua nama calon Wakil Presiden Republik Indonesia kepada Majelis Permusyawaratan Rakyat (MPR) RI. Kedua nama tersebut adalah Menteri Pertanian Andi Amran Sulaiman dan Menko PMK S",
-   "tanggal": "2026-11-24",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "6e9c25550ee1",
-   "url": "https://gerindra.id/2026/11/24/kawal-bantuan-pangan-titiek-soeharto-pastikan-hak-masyarakat-terpenuhi/",
-   "judul": "Kawal Bantuan Pangan, Titiek Soeharto Pastikan Hak Masyarakat Terpenuhi",
-   "ringkas": "Ketua Komisi IV DPR RI, Siti Hediati Soeharto, menegaskan pentingnya pengawasan penyaluran bantuan pangan agar tepat sasaran dan benar-benar diterima masyarakat yang berhak. Menurutnya, bantuan pemerintah harus disalurkan tepat jumlah, tepat waktu, serta dengan kualitas yang baik",
    "tanggal": "2026-11-24",
    "kanal": "gerindra",
    "lembaga": "Partai Gerindra",
@@ -2136,59 +2242,14 @@
    "partai": "pks"
   },
   {
-   "id": "ac292b99a788",
-   "url": "https://gerindra.id/2026/11/23/dpc-gerindra-mahakam-ulu-salurkan-1-200-paket-sembako-untuk-warga-terdampak-karhutla/",
-   "judul": "DPC Gerindra Mahakam Ulu Salurkan 1.200 Paket Sembako untuk Warga Terdampak Karhutla",
-   "ringkas": "Sebanyak 1.200 paket sembako bantuan kemanusiaan dari Anggota DPR RI Daerah Pemilihan Kalimantan Timur, Budisatrio Djiwandono, disalurkan kepada masyarakat terdampak kebakaran hutan dan lahan (karhutla) serta musim kemarau di Kabupaten Mahakam Ulu. Bantuan tersebut disalurkan ole",
+   "id": "8356bf53848f",
+   "url": "https://tniad.mil.id/raih-juara-umum-aarm-ke-34-kasad-beri-penghargaan-kepada-31-prajurit/",
+   "judul": "Raih Juara Umum AARM ke-34, Kasad Beri Penghargaan kepada 31 Prajurit",
+   "ringkas": "Jakarta, tniad.mil.id – Keberhasilan Kontingen TNI AD meraih juara umum ASEAN Armies Rifle Meet (AARM) ke-34 Tahun 2026 di Malaysia mendapat apresiasi langsung dari Kepala Staf Angkatan Darat (Kasad) Jenderal...",
    "tanggal": "2026-11-23",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "981053e4cf3c",
-   "url": "https://gerindra.id/2026/11/23/dpc-gerindra-lebak-salurkan-bantuan-untuk-masyarakat-adat-baduy-korban-kebakaran/",
-   "judul": "DPC Gerindra Lebak Salurkan Bantuan untuk Masyarakat Adat Baduy Korban Kebakaran",
-   "ringkas": "Dewan Pimpinan Cabang (DPC) Partai Gerindra Kabupaten Lebak menyalurkan bantuan kepada masyarakat adat Baduy yang menjadi korban kebakaran pada Jumat dini hari, 20 November 2026. Bantuan yang disalurkan meliputi kain sarung khas Baduy, tikar, serta sejumlah perlengkapan lain yang",
-   "tanggal": "2026-11-23",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "b99d96daff27",
-   "url": "https://gerindra.id/2026/11/23/bahas-ruu-jabatan-hakim-bimantoro-usul-pensiun-hakim-hingga-usia-73-tahun/",
-   "judul": "Bahas RUU Jabatan Hakim, Bimantoro Usul Pensiun Hakim hingga Usia 73 Tahun",
-   "ringkas": "Anggota Komisi III DPR RI, Bimantoro Wiyono, mengusulkan agar batas minimal usia calon hakim agung dalam Rancangan Undang-Undang (RUU) tentang Jabatan Hakim diturunkan dari 55 tahun menjadi 50 tahun. Menurutnya, kesempatan menjadi hakim agung perlu terbuka bagi kalangan profesion",
-   "tanggal": "2026-11-23",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "779b4bc716e9",
-   "url": "https://gerindra.id/2026/11/23/sri-meliyana-desak-bpjs-ketenagakerjaan-jemput-bola-lindungi-pekerja-informal/",
-   "judul": "Sri Meliyana Desak BPJS Ketenagakerjaan Jemput Bola Lindungi Pekerja Informal",
-   "ringkas": "Komisi IX DPR RI mendorong BPJS Ketenagakerjaan lebih proaktif memperluas sosialisasi program jaminan sosial ketenagakerjaan, terutama kepada pelaku usaha mikro, kecil, dan menengah (UMKM) serta pekerja informal. Langkah tersebut diperlukan untuk meningkatkan cakupan perlindungan",
-   "tanggal": "2026-11-23",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "890af43cfd83",
-   "url": "https://gerindra.id/2026/11/23/azis-subekti-dorong-revisi-uu-pemilu-atur-biaya-politik-dan-sanksi-politik-uang/",
-   "judul": "Azis Subekti Dorong Revisi UU Pemilu Atur Biaya Politik dan Sanksi Politik Uang",
-   "ringkas": "Anggota Komisi II DPR RI, Azis Subekti, menyoroti tingginya biaya politik serta maraknya praktik politik uang (money politics) yang masih membayangi penyelenggaraan Pemilihan Umum (Pemilu) di Indonesia. Ia menegaskan, revisi Undang-Undang Nomor 7 Tahun 2017 tentang Pemilu harus m",
-   "tanggal": "2026-11-23",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "698bbde47015",
@@ -2251,27 +2312,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "8356bf53848f",
-   "url": "https://tniad.mil.id/raih-juara-umum-aarm-ke-34-kasad-beri-penghargaan-kepada-31-prajurit/",
-   "judul": "Raih Juara Umum AARM ke-34, Kasad Beri Penghargaan kepada 31 Prajurit",
-   "ringkas": "Jakarta, tniad.mil.id – Keberhasilan Kontingen TNI AD meraih juara umum ASEAN Armies Rifle Meet (AARM) ke-34 Tahun 2026 di Malaysia mendapat apresiasi langsung dari Kepala Staf Angkatan Darat (Kasad) Jenderal...",
-   "tanggal": "2026-11-23",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "d8b5f8530624",
-   "url": "https://pks.id/content/mulyanto-mpw-harus-menjadi-simpul-strategis-penguatan-organisasi-dan-gerakan-dakwah-pks",
-   "judul": "Mulyanto: MPW Harus Menjadi Simpul Strategis Penguatan Organisasi dan Gerakan Dakwah PKS",
-   "ringkas": "Mulyanto menegaskan bahwa keberadaan MPW memiliki posisi yang sangat strategis dalam bangunan organisasi dakwah PKS. Ia meyakini, apabila MPW hidup, aktif, dan menjalankan tugas serta fungsinya secara optimal, maka kinerja DPW, DSP, dan keseluruhan aktivitas dakwah PKS di tingkat",
-   "tanggal": "2026-11-22",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
    "id": "f82e0f6e29ce",
    "url": "https://kontras.org/usut-penyiksaan-hentikan-kriminalisasi-dan-perburuan-tarik-tni-ke-barak-kpf-ungkap-temuan-awal-dan-kronologi-pelanggaran-ham-dalam-penanganan-aksi-10-november-di-yogyakarta/",
    "judul": "Usut Penyiksaan, Hentikan Kriminalisasi dan Perburuan, Tarik TNI ke Barak: KPF Ungkap Temuan Awal dan Kronologi Pelanggaran HAM dalam Penanganan Aksi 10 November di Yogyakarta",
@@ -2280,6 +2320,16 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
+  },
+  {
+   "id": "34d4f97189bc",
+   "url": "https://tniad.mil.id/dua-perwira-tni-ad-ukir-prestasi-gemilang-di-joint-and-combined-warfighting-school-amerika-serikat/",
+   "judul": "Dua Perwira TNI AD Ukir Prestasi Gemilang di Joint and Combined Warfighting School Amerika Serikat",
+   "ringkas": "Jakarta, 21 November 2026 — Dua perwira TNI Angkatan Darat berhasil menorehkan prestasi membanggakan dalam pendidikan Joint and Combined Warfighting School (JCWS-R 26-4) di Joint Forces Staff College, National Defense...",
+   "tanggal": "2026-11-21",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "567bfa8924ec",
@@ -2309,16 +2359,6 @@
    "tanggal": "2026-11-21",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "34d4f97189bc",
-   "url": "https://tniad.mil.id/dua-perwira-tni-ad-ukir-prestasi-gemilang-di-joint-and-combined-warfighting-school-amerika-serikat/",
-   "judul": "Dua Perwira TNI AD Ukir Prestasi Gemilang di Joint and Combined Warfighting School Amerika Serikat",
-   "ringkas": "Jakarta, 21 November 2026 — Dua perwira TNI Angkatan Darat berhasil menorehkan prestasi membanggakan dalam pendidikan Joint and Combined Warfighting School (JCWS-R 26-4) di Joint Forces Staff College, National Defense...",
-   "tanggal": "2026-11-21",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -2412,36 +2452,6 @@
    "cabang": "aparat"
   },
   {
-   "id": "3aeaea39c811",
-   "url": "https://www.kemhan.go.id/2026/11/18/menhan-sjafrie-tekankan-kesiapan-tempur-dan-peran-pembangunan-yonif-tp-917-keris-muda-mandar.html",
-   "judul": "Menhan Sjafrie Tekankan Kesiapan Tempur dan Peran Pembangunan Yonif TP 917/Keris Muda Mandar",
-   "ringkas": "Polewali Mandar, Sulawesi Barat – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mengunjungi Marshalling Area Batalyon Infanteri Teritorial Pembangunan...",
-   "tanggal": "2026-11-18",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "8d769c113be7",
-   "url": "https://www.kemhan.go.id/2026/11/18/korpri-kemhan-gelar-seminar-neuro-parenting-dalam-rangka-memperingati-hut-ke-55-korpri-tahun-2026.html",
-   "judul": "KORPRI Kemhan Gelar Seminar Neuro Parenting dalam Rangka Memperingati HUT ke-55 KORPRI Tahun 2026",
-   "ringkas": "Jakarta – Korps Pegawai Republik Indonesia Kementerian Pertahanan (KORPRI Kemhan) melalui KORPRI Pusat Kesehatan Pertahanan (Puskeshan) Kemhan menyelenggarakan Seminar Neuroparenting...",
-   "tanggal": "2026-11-18",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "3e0f84f2220c",
-   "url": "https://kontras.org/penjahat-ham-tetap-jadi-pahlawan-keadilan-telah-mati-dan-impunitas-menjelma-di-pengadilan-tata-usaha-negara-jakarta/",
-   "judul": "Penjahat HAM tetap Jadi Pahlawan: Keadilan Telah Mati dan Impunitas Menjelma di Pengadilan Tata Usaha Negara Jakarta",
-   "ringkas": "Jakarta, 17 November 2026, keadilan telah mati di Pengadilan Tata Usaha Negara Jakarta dan Reformasi telah secara terang dan bangga dikhianati oleh Hukum di Negara ini. Melalui Putusan Nomor 151/G/2026/PTUN.JKT, Pengadilan Tata Usaha Negara (PTUN) Jakarta telah menolak seluruh gu",
-   "tanggal": "2026-11-18",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "ced3539fe941",
    "url": "https://tniad.mil.id/lanjutkan-tradisi-kemenangan-tni-ad-sabet-gelar-juara-umum-ke-15-di-aarm-2026/",
    "judul": "Lanjutkan Tradisi Kemenangan, TNI AD Sabet Gelar Juara Umum ke-15 di AARM 2026",
@@ -2470,6 +2480,36 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "3aeaea39c811",
+   "url": "https://www.kemhan.go.id/2026/11/18/menhan-sjafrie-tekankan-kesiapan-tempur-dan-peran-pembangunan-yonif-tp-917-keris-muda-mandar.html",
+   "judul": "Menhan Sjafrie Tekankan Kesiapan Tempur dan Peran Pembangunan Yonif TP 917/Keris Muda Mandar",
+   "ringkas": "Polewali Mandar, Sulawesi Barat – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mengunjungi Marshalling Area Batalyon Infanteri Teritorial Pembangunan...",
+   "tanggal": "2026-11-18",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "8d769c113be7",
+   "url": "https://www.kemhan.go.id/2026/11/18/korpri-kemhan-gelar-seminar-neuro-parenting-dalam-rangka-memperingati-hut-ke-55-korpri-tahun-2026.html",
+   "judul": "KORPRI Kemhan Gelar Seminar Neuro Parenting dalam Rangka Memperingati HUT ke-55 KORPRI Tahun 2026",
+   "ringkas": "Jakarta – Korps Pegawai Republik Indonesia Kementerian Pertahanan (KORPRI Kemhan) melalui KORPRI Pusat Kesehatan Pertahanan (Puskeshan) Kemhan menyelenggarakan Seminar Neuroparenting...",
+   "tanggal": "2026-11-18",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "3e0f84f2220c",
+   "url": "https://kontras.org/penjahat-ham-tetap-jadi-pahlawan-keadilan-telah-mati-dan-impunitas-menjelma-di-pengadilan-tata-usaha-negara-jakarta/",
+   "judul": "Penjahat HAM tetap Jadi Pahlawan: Keadilan Telah Mati dan Impunitas Menjelma di Pengadilan Tata Usaha Negara Jakarta",
+   "ringkas": "Jakarta, 17 November 2026, keadilan telah mati di Pengadilan Tata Usaha Negara Jakarta dan Reformasi telah secara terang dan bangga dikhianati oleh Hukum di Negara ini. Melalui Putusan Nomor 151/G/2026/PTUN.JKT, Pengadilan Tata Usaha Negara (PTUN) Jakarta telah menolak seluruh gu",
+   "tanggal": "2026-11-18",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "9393198e5654",
@@ -2572,6 +2612,26 @@
    "cabang": "aparat"
   },
   {
+   "id": "93d012f5a77c",
+   "url": "https://tniad.mil.id/kasad-tutup-dikreg-lxviii-seskoad-321-perwira-siap-hadapi-tantangan-tugas/",
+   "judul": "Kasad Tutup Dikreg LXVIII Seskoad, 321 Perwira Siap Hadapi Tantangan Tugas",
+   "ringkas": "Bandung, tniad.mil.id – Sebanyak 321 perwira TNI dan Polri merampungkan Pendidikan Reguler (Dikreg) LXVIII Sekolah Staf dan Komando Angkatan Darat (Seskoad) TA 2026. Pendidikan tersebut secara resmi ditutup Kepala Staf...",
+   "tanggal": "2026-11-13",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "d40745fd7766",
+   "url": "https://tniad.mil.id/kasad-tmmd-perkuat-sishankamrata-melalui-pembangunan-desa/",
+   "judul": "Kasad: TMMD Perkuat Sishankamrata melalui Pembangunan Desa",
+   "ringkas": "Pamekasan, tniad.mil.id – Program TNI Manunggal Membangun Desa (TMMD) tidak hanya mendorong pembangunan di wilayah pedesaan, tetapi juga menjadi salah satu wujud implementasi Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata)....",
+   "tanggal": "2026-11-13",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "bfa37dd84866",
    "url": "https://www.kemhan.go.id/2026/11/13/menhan-ri-terima-kunjungan-kehormatan-dubes-kerajaan-arab-saudi-perkuat-kemitraan-bilateral.html",
    "judul": "Menhan RI Terima Kunjungan Kehormatan Dubes Kerajaan Arab Saudi, Perkuat Kemitraan Bilateral",
@@ -2642,26 +2702,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "93d012f5a77c",
-   "url": "https://tniad.mil.id/kasad-tutup-dikreg-lxviii-seskoad-321-perwira-siap-hadapi-tantangan-tugas/",
-   "judul": "Kasad Tutup Dikreg LXVIII Seskoad, 321 Perwira Siap Hadapi Tantangan Tugas",
-   "ringkas": "Bandung, tniad.mil.id – Sebanyak 321 perwira TNI dan Polri merampungkan Pendidikan Reguler (Dikreg) LXVIII Sekolah Staf dan Komando Angkatan Darat (Seskoad) TA 2026. Pendidikan tersebut secara resmi ditutup Kepala Staf...",
-   "tanggal": "2026-11-13",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "d40745fd7766",
-   "url": "https://tniad.mil.id/kasad-tmmd-perkuat-sishankamrata-melalui-pembangunan-desa/",
-   "judul": "Kasad: TMMD Perkuat Sishankamrata melalui Pembangunan Desa",
-   "ringkas": "Pamekasan, tniad.mil.id – Program TNI Manunggal Membangun Desa (TMMD) tidak hanya mendorong pembangunan di wilayah pedesaan, tetapi juga menjadi salah satu wujud implementasi Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata)....",
-   "tanggal": "2026-11-13",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "789a5ebf73e4",
    "url": "https://www.kemhan.go.id/2026/11/12/menhan-terima-kunjungan-kehormatan-dubes-lebanon-untuk-indonesia-momentum-perkuat-kerja-sama-bilateral.html",
    "judul": "Menhan Terima Kunjungan Kehormatan Dubes Lebanon untuk Indonesia, Momentum Perkuat Kerja Sama Bilateral",
@@ -2702,6 +2742,16 @@
    "cabang": "pengawas"
   },
   {
+   "id": "ebfe254393ec",
+   "url": "https://tniad.mil.id/kasad-wisuda-purna-wira-232-pati-estafet-pengabdian-tni-ad-terus-berlanjut/",
+   "judul": "Kasad Wisuda Purna Wira 232 Pati, Estafet Pengabdian TNI AD Terus Berlanjut",
+   "ringkas": "Magelang, tniad.mil.id – Estafet pengabdian di lingkungan TNI Angkatan Darat terus berlanjut. Hal ini tercermin dalam Wisuda Purna Wira yang dipimpin Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi...",
+   "tanggal": "2026-11-11",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "b41e15b4efab",
    "url": "https://www.kemhan.go.id/2026/11/11/wamenhan-yusuf-hadiri-resepsi-hari-pasukan-bela-diri-jepang-2026-di-jakarta.html",
    "judul": "Wamenhan Yusuf Hadiri Resepsi Hari Pasukan Bela Diri Jepang 2026 di Jakarta",
@@ -2717,46 +2767,6 @@
    "judul": "Menhan Hadiri Penganugerahan Gelar Pahlawan Nasional Kepada 19 Tokoh",
    "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri penganugerahan gelar Pahlawan Nasional kepada 19 tokoh bangsa dalam...",
    "tanggal": "2026-11-11",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "044dadc1d0d3",
-   "url": "https://www.kemhan.go.id/2026/11/11/beri-pengarahan-pegawai-kemhan-menhan-tegaskan-kewaspadaan-nasional-soliditas-birokrasi-dan-komitmen-pengabdian-berdasarkan-konstitusi.html",
-   "judul": "Beri Pengarahan Pegawai Kemhan, Menhan Tegaskan Kewaspadaan Nasional, Soliditas Birokrasi, dan Komitmen Pengabdian Berdasarkan Konstitusi",
-   "ringkas": "Bogor – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin memberikan pengarahan di hadapan Pejabat Eselon I dan II, serta...",
-   "tanggal": "2026-11-11",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "ebfe254393ec",
-   "url": "https://tniad.mil.id/kasad-wisuda-purna-wira-232-pati-estafet-pengabdian-tni-ad-terus-berlanjut/",
-   "judul": "Kasad Wisuda Purna Wira 232 Pati, Estafet Pengabdian TNI AD Terus Berlanjut",
-   "ringkas": "Magelang, tniad.mil.id – Estafet pengabdian di lingkungan TNI Angkatan Darat terus berlanjut. Hal ini tercermin dalam Wisuda Purna Wira yang dipimpin Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi...",
-   "tanggal": "2026-11-11",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "bccb21ce0205",
-   "url": "https://www.kemhan.go.id/2026/11/10/fakultas-manajemen-pertahanan-unhan-ri-gelar-diskusi-hasil-kkln-kaji-transformasi-strategis-tiongkok-di-bidang-pertahanan-energi-dan-ekonomi-2.html",
-   "judul": "Fakultas Manajemen Pertahanan Unhan RI Gelar Diskusi Hasil KKLN, Kaji Transformasi Strategis Tiongkok di Bidang Pertahanan, Energi, dan Ekonomi",
-   "ringkas": "Jakarta – Fakultas Manajemen Pertahanan Universitas Pertahanan Republik Indonesia (Unhan RI) menyelenggarakan Discussion on the Results of the Overseas Study...",
-   "tanggal": "2026-11-10",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "5305877bf18a",
-   "url": "https://www.kemhan.go.id/2026/11/10/wamenhan-yusuf-jauhari-ikuti-ziarah-nasional-peringati-hari-pahlawan-tahun-2026.html",
-   "judul": "Wamenhan Yusuf Jauhari Ikuti Ziarah Nasional Peringati Hari Pahlawan Tahun 2026",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, mengikuti...",
-   "tanggal": "2026-11-10",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
    "cabang": "aparat"
@@ -2792,16 +2802,6 @@
    "cabang": "aparat"
   },
   {
-   "id": "909a4d3cd1be",
-   "url": "https://kontras.org/rilis-pers-bendera-bulan-bintang-bukan-alasan-menembak-warga-usut-tuntas-kekerasan-tni-dan-hentikan-impunitas-di-pidie/",
-   "judul": "Rilis Pers Bendera Bulan Bintang Bukan Alasan Menembak Warga: Usut Tuntas Kekerasan TNI dan Hentikan Impunitas di Pidie!",
-   "ringkas": "Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) mengecam keras segala bentuk tindakan kekerasan yang diduga dilakukan oleh Tentara Nasional Indonesia (TNI) dalam perayaan Maulid Nabi Muhammad SAW di Desa Pulo Keunari, Kecamatan Tiro, Kabupaten Pidie tanggal 4 Nove",
-   "tanggal": "2026-11-06",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "e4d834986e78",
    "url": "https://tniad.mil.id/jenazah-korban-terakhir-kecelakaan-heli-mi-17v5-tni-ad-berhasil-dievakuasi/",
    "judul": "Jenazah Korban Terakhir Kecelakaan Heli MI-17V5 TNI AD Berhasil Dievakuasi",
@@ -2810,6 +2810,16 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "909a4d3cd1be",
+   "url": "https://kontras.org/rilis-pers-bendera-bulan-bintang-bukan-alasan-menembak-warga-usut-tuntas-kekerasan-tni-dan-hentikan-impunitas-di-pidie/",
+   "judul": "Rilis Pers Bendera Bulan Bintang Bukan Alasan Menembak Warga: Usut Tuntas Kekerasan TNI dan Hentikan Impunitas di Pidie!",
+   "ringkas": "Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) mengecam keras segala bentuk tindakan kekerasan yang diduga dilakukan oleh Tentara Nasional Indonesia (TNI) dalam perayaan Maulid Nabi Muhammad SAW di Desa Pulo Keunari, Kecamatan Tiro, Kabupaten Pidie tanggal 4 Nove",
+   "tanggal": "2026-11-06",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "8bb0826f6687",
@@ -2902,16 +2912,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "7d4ff08001fb",
-   "url": "https://kontras.org/ubud-writers-and-readers-festival-2026-melalui-berita-kehilangan-menjaga-mereka-yang-dihilangkan-tetap-hidup-dalam-ingatan/",
-   "judul": "Ubud Writers and Readers Festival 2026: Melalui Berita Kehilangan, Menjaga Mereka yang Dihilangkan Tetap Hidup dalam Ingatan",
-   "ringkas": "Pada Jumat, 23 Oktober 2026 diskusi buku Berita Kehilangan: Antologi Cerita Pendek Penghilangan Paksa diselenggarakan sebagai bagian dari rangkaian Ubud Writers and Readers Festival (UWRF) 2026 dalam sesi diskusi yang bertajuk Human Rights and Collective Memory. Diskusi yang berl",
-   "tanggal": "2026-10-26",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "7d68dd4c3a96",
    "url": "https://tniad.mil.id/kasad-jadi-warga-kehormatan-korpasgat-soliditas-antarmatra-kian-erat/",
    "judul": "Kasad Jadi Warga Kehormatan Korpasgat, Soliditas Antarmatra Kian Erat",
@@ -2920,6 +2920,16 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "7d4ff08001fb",
+   "url": "https://kontras.org/ubud-writers-and-readers-festival-2026-melalui-berita-kehilangan-menjaga-mereka-yang-dihilangkan-tetap-hidup-dalam-ingatan/",
+   "judul": "Ubud Writers and Readers Festival 2026: Melalui Berita Kehilangan, Menjaga Mereka yang Dihilangkan Tetap Hidup dalam Ingatan",
+   "ringkas": "Pada Jumat, 23 Oktober 2026 diskusi buku Berita Kehilangan: Antologi Cerita Pendek Penghilangan Paksa diselenggarakan sebagai bagian dari rangkaian Ubud Writers and Readers Festival (UWRF) 2026 dalam sesi diskusi yang bertajuk Human Rights and Collective Memory. Diskusi yang berl",
+   "tanggal": "2026-10-26",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "a21450049f12",
@@ -2952,16 +2962,6 @@
    "cabang": "aparat"
   },
   {
-   "id": "353a1f269f0e",
-   "url": "https://kontras.org/hari-anti-hukuman-mati-peluncuran-laporan-situasi-pidana-mati-2026-mandala-dan-diskusi-buku-cerita-pendek-antologi-hukuman-mati/",
-   "judul": "Hari Anti Hukuman Mati: Peluncuran Laporan Situasi Pidana Mati 2026, Mandala, dan Diskusi Buku Cerita Pendek Antologi Hukuman Mati",
-   "ringkas": "Jakarta, 9 Oktober 2026 – Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) menyelenggarakan kegiatan Hari Anti Hukuman Mati melalui peluncuran Laporan Situasi Hukuman Mati Indonesia Tahun 2026, peluncuran web Mandala, serta diskusi buku antologi cerita pendek hukum",
-   "tanggal": "2026-10-21",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "f422223b5c6a",
    "url": "https://tniad.mil.id/hadapi-ancaman-hukum-modern-kasad-dorong-penguatan-kompetensi-prajurit-hukum/",
    "judul": "Hadapi Ancaman Hukum Modern, Kasad Dorong Penguatan Kompetensi Prajurit Hukum",
@@ -2972,11 +2972,11 @@
    "cabang": "aparat"
   },
   {
-   "id": "6a0410b8c334",
-   "url": "https://kontras.org/rilis-dua-tahun-prabowo-gibran-impunitas-merajalela-kekerasan-terus-berulang/",
-   "judul": "Rilis  Dua Tahun Prabowo-Gibran: Impunitas Merajalela, Kekerasan Terus Berulang",
-   "ringkas": "20 Oktober 2026 menandai dua tahun sejak Prabowo Subianto dan Gibran Rakabuming Raka dilantik sebagai Presiden dan Wakil Presiden Republik Indonesia. Namun, selama dua tahun kepemimpinan ini justru memperlihatkan semakin buruknya situasi hak asasi manusia di Indonesia. Komisi Unt",
-   "tanggal": "2026-10-20",
+   "id": "353a1f269f0e",
+   "url": "https://kontras.org/hari-anti-hukuman-mati-peluncuran-laporan-situasi-pidana-mati-2026-mandala-dan-diskusi-buku-cerita-pendek-antologi-hukuman-mati/",
+   "judul": "Hari Anti Hukuman Mati: Peluncuran Laporan Situasi Pidana Mati 2026, Mandala, dan Diskusi Buku Cerita Pendek Antologi Hukuman Mati",
+   "ringkas": "Jakarta, 9 Oktober 2026 – Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) menyelenggarakan kegiatan Hari Anti Hukuman Mati melalui peluncuran Laporan Situasi Hukuman Mati Indonesia Tahun 2026, peluncuran web Mandala, serta diskusi buku antologi cerita pendek hukum",
+   "tanggal": "2026-10-21",
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
@@ -2992,6 +2992,16 @@
    "cabang": "aparat"
   },
   {
+   "id": "6a0410b8c334",
+   "url": "https://kontras.org/rilis-dua-tahun-prabowo-gibran-impunitas-merajalela-kekerasan-terus-berulang/",
+   "judul": "Rilis  Dua Tahun Prabowo-Gibran: Impunitas Merajalela, Kekerasan Terus Berulang",
+   "ringkas": "20 Oktober 2026 menandai dua tahun sejak Prabowo Subianto dan Gibran Rakabuming Raka dilantik sebagai Presiden dan Wakil Presiden Republik Indonesia. Namun, selama dua tahun kepemimpinan ini justru memperlihatkan semakin buruknya situasi hak asasi manusia di Indonesia. Komisi Unt",
+   "tanggal": "2026-10-20",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
+  },
+  {
    "id": "aca7f2d896c4",
    "url": "https://tniad.mil.id/kasad-tegaskan-tni-ad-siap-kerahkan-seluruh-potensi-untuk-tangani-karhutla/",
    "judul": "Kasad Tegaskan TNI AD Siap Kerahkan Seluruh Potensi untuk Tangani Karhutla",
@@ -3000,16 +3010,6 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
-  },
-  {
-   "id": "14f903ef1ab7",
-   "url": "https://kontras.org/61-tahun-peristiwa-1965-1966-sejarah-diputihkan-korban-diabaikan-impunitas-dipertahankan/",
-   "judul": "61 Tahun Peristiwa 1965 – 1966: Sejarah Diputihkan, Korban Diabaikan, Impunitas Dipertahankan!",
-   "ringkas": "Enam puluh satu tahun berlalu, tetapi negara masih belum selesai dengan sejarah kekerasan 1965–1966. Alih-alih memastikan kebenaran, keadilan, dan pemulihan bagi korban, negara justru terus mempertahankan impunitas dan menghadirkan kebijakan-kebijakan yang berisiko mengaburkan fa",
-   "tanggal": "2026-10-16",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
   },
   {
    "id": "7e493bcce2fb",
@@ -3027,6 +3027,26 @@
    "judul": "Harumkan TNI AD, Mayor Cpm Hugo Adi Nugroho Raih Dua Penghargaan di Sesko Filipina",
    "ringkas": "FILIPINA, tniad.mil.id – Perwira TNI Angkatan Darat, Mayor Cpm Hugo Adi Nugroho, S.I.P., M.H., M.A., menorehkan prestasi di kancah internasional dengan meraih dua penghargaan sekaligus dalam pendidikan Armed Forces of...",
    "tanggal": "2026-10-16",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "14f903ef1ab7",
+   "url": "https://kontras.org/61-tahun-peristiwa-1965-1966-sejarah-diputihkan-korban-diabaikan-impunitas-dipertahankan/",
+   "judul": "61 Tahun Peristiwa 1965 – 1966: Sejarah Diputihkan, Korban Diabaikan, Impunitas Dipertahankan!",
+   "ringkas": "Enam puluh satu tahun berlalu, tetapi negara masih belum selesai dengan sejarah kekerasan 1965–1966. Alih-alih memastikan kebenaran, keadilan, dan pemulihan bagi korban, negara justru terus mempertahankan impunitas dan menghadirkan kebijakan-kebijakan yang berisiko mengaburkan fa",
+   "tanggal": "2026-10-16",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
+  },
+  {
+   "id": "e108c263eacf",
+   "url": "https://tniad.mil.id/bakti-tni-ad-untuk-pesantren-53-truk-bantuan-disalurkan-ke-30-ponpes/",
+   "judul": "Bakti TNI AD untuk Pesantren, 53 Truk Bantuan Disalurkan ke 30 Ponpes",
+   "ringkas": "Tasikmalaya, tniad.mil.id – TNI Angkatan Darat menyalurkan bantuan untuk mendukung kebutuhan pendidikan dan kehidupan sehari-hari santri di 30 pondok pesantren (Ponpes) wilayah Garut dan Tasikmalaya, Jawa Barat. Sebanyak 53 truk...",
+   "tanggal": "2026-10-15",
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
@@ -3052,16 +3072,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "e108c263eacf",
-   "url": "https://tniad.mil.id/bakti-tni-ad-untuk-pesantren-53-truk-bantuan-disalurkan-ke-30-ponpes/",
-   "judul": "Bakti TNI AD untuk Pesantren, 53 Truk Bantuan Disalurkan ke 30 Ponpes",
-   "ringkas": "Tasikmalaya, tniad.mil.id – TNI Angkatan Darat menyalurkan bantuan untuk mendukung kebutuhan pendidikan dan kehidupan sehari-hari santri di 30 pondok pesantren (Ponpes) wilayah Garut dan Tasikmalaya, Jawa Barat. Sebanyak 53 truk...",
-   "tanggal": "2026-10-15",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "019eb470d32e",
    "url": "https://kontras.org/more-numerous-yet-invisible-the-situation-of-people-sentenced-to-death-in-indonesia/",
    "judul": "More Numerous, Yet Invisible: The Situation of People Sentenced to Death in Indonesia",
@@ -3082,16 +3092,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "f1b28bf8c28a",
-   "url": "https://kontras.org/laporan-situasi-hukuman-mati-indonesia-tahun-2026-kebijakan-pidana-mati-berubah-negara-belum-berbenah/",
-   "judul": "Laporan Situasi Hukuman Mati Indonesia Tahun 2026: Kebijakan Pidana Mati Berubah, Negara Belum Berbenah",
-   "ringkas": "Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) secara konsisten terus bergerak dalam kerja-kerja penghormatan hak asasi manusia (HAM) di Indonesia, khususnya dalam mendorong terpenuhi hak atas hidup serta penghapusan penghukuman yang kejam dan tidak manusiawi sep",
-   "tanggal": "2026-10-09",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "85996b8d6157",
    "url": "https://tniad.mil.id/bangun-komunikasi-terbuka-kasad-undang-pemred-media-nasional-ke-mabesad/",
    "judul": "Bangun Komunikasi Terbuka, Kasad Undang Pemred Media Nasional ke Mabesad",
@@ -3100,6 +3100,16 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "f1b28bf8c28a",
+   "url": "https://kontras.org/laporan-situasi-hukuman-mati-indonesia-tahun-2026-kebijakan-pidana-mati-berubah-negara-belum-berbenah/",
+   "judul": "Laporan Situasi Hukuman Mati Indonesia Tahun 2026: Kebijakan Pidana Mati Berubah, Negara Belum Berbenah",
+   "ringkas": "Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) secara konsisten terus bergerak dalam kerja-kerja penghormatan hak asasi manusia (HAM) di Indonesia, khususnya dalam mendorong terpenuhi hak atas hidup serta penghapusan penghukuman yang kejam dan tidak manusiawi sep",
+   "tanggal": "2026-10-09",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "97c1d43a2552",
@@ -3172,16 +3182,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "61c02226a273",
-   "url": "https://kontras.org/negara-dalam-pusaran-kekerasan-laporan-investigasi-mobilisasi-represi-dalam-demonstrasi-27-agustus-2026/",
-   "judul": "Negara dalam Pusaran Kekerasan: Laporan Investigasi Mobilisasi Represi dalam Demonstrasi 27 Agustus 2026",
-   "ringkas": "Belum selesai negara menunaikan pertanggungjawabannya terhadap 13 orang yang meninggal pada demonstrasi besar di Agustus 2025 lalu, pada tahun ini di bulan yang sama, korban kembali berjatuhan. Demonstrasi yang salah satunya digagas oleh Aliansi Masyarakat Pati Bersatu (AMPB) yan",
-   "tanggal": "2026-09-30",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "bddc2751d07d",
    "url": "https://tniad.mil.id/buku-publikasi-unggulan-yonzipur-1-dhira-dharma/",
    "judul": "Buku Publikasi Unggulan Yonzipur 1/Dhira Dharma",
@@ -3202,11 +3202,31 @@
    "cabang": "aparat"
   },
   {
+   "id": "61c02226a273",
+   "url": "https://kontras.org/negara-dalam-pusaran-kekerasan-laporan-investigasi-mobilisasi-represi-dalam-demonstrasi-27-agustus-2026/",
+   "judul": "Negara dalam Pusaran Kekerasan: Laporan Investigasi Mobilisasi Represi dalam Demonstrasi 27 Agustus 2026",
+   "ringkas": "Belum selesai negara menunaikan pertanggungjawabannya terhadap 13 orang yang meninggal pada demonstrasi besar di Agustus 2025 lalu, pada tahun ini di bulan yang sama, korban kembali berjatuhan. Demonstrasi yang salah satunya digagas oleh Aliansi Masyarakat Pati Bersatu (AMPB) yan",
+   "tanggal": "2026-09-30",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
+  },
+  {
    "id": "b9f0433b1dce",
    "url": "https://tniad.mil.id/bekali-calon-dansat-kasad-sishankamrata-di-perbatasan-harus-diperkuat/",
    "judul": "Bekali Calon Dansat, Kasad: Sishankamrata di Perbatasan Harus Diperkuat!",
    "ringkas": "Jakarta, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Maruli Simanjuntak, M.Sc., menekankan kepada para calon Komandan Satuan (Dansat) TNI AD tentang pentingnya memperkuat Sistem Pertahanan dan Keamanan Rakyat...",
    "tanggal": "2026-09-29",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "b70a3c7df165",
+   "url": "https://tniad.mil.id/sukses-gagalkan-penyelundupan-narkoba-di-perbatasan-tni-ad-serahkan-164-kg-sabu-ke-bnnp-kalbar/",
+   "judul": "Sukses Gagalkan Penyelundupan Narkoba di Perbatasan, TNI AD Serahkan 16,4 Kg Sabu ke BNNP Kalbar",
+   "ringkas": "Pontianak, tniad.mil.id – TNI Angkatan Darat (TNI AD) melalui Korem 121/Alambhana Wanawwai (Abw) menyerahkan barang bukti narkotika jenis sabu seberat 16,4 kilogram kepada Badan Narkotika Nasional Provinsi (BNNP) Kalimantan Barat...",
+   "tanggal": "2026-09-28",
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
@@ -3220,16 +3240,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "b70a3c7df165",
-   "url": "https://tniad.mil.id/sukses-gagalkan-penyelundupan-narkoba-di-perbatasan-tni-ad-serahkan-164-kg-sabu-ke-bnnp-kalbar/",
-   "judul": "Sukses Gagalkan Penyelundupan Narkoba di Perbatasan, TNI AD Serahkan 16,4 Kg Sabu ke BNNP Kalbar",
-   "ringkas": "Pontianak, tniad.mil.id – TNI Angkatan Darat (TNI AD) melalui Korem 121/Alambhana Wanawwai (Abw) menyerahkan barang bukti narkotika jenis sabu seberat 16,4 kilogram kepada Badan Narkotika Nasional Provinsi (BNNP) Kalimantan Barat...",
-   "tanggal": "2026-09-28",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "d8ada46724cf",
@@ -3382,16 +3392,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "037df738555c",
-   "url": "https://kontras.org/september-hitam-2026-indonesia-darurat-impunitas-dan-kekerasan-negara/",
-   "judul": "September Hitam 2026: Indonesia Darurat Impunitas dan Kekerasan Negara",
-   "ringkas": "Pekatnya kegelapan dalam September Hitam semakin meningkat pada tahun 2026. Sebelumnya, dari tahun ke tahun, September Hitam diperingati untuk merawat ingatan mengenai berbagai peristiwa kekerasan negara dan pelanggaran hak asasi manusia (HAM) yang banyak terjadi di bulan Septemb",
-   "tanggal": "2026-09-08",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "124b9a73b5ed",
    "url": "https://tniad.mil.id/penpas-waspada-abu-vulkanik/",
    "judul": "Waspada Abu Vulkanik",
@@ -3400,6 +3400,16 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "037df738555c",
+   "url": "https://kontras.org/september-hitam-2026-indonesia-darurat-impunitas-dan-kekerasan-negara/",
+   "judul": "September Hitam 2026: Indonesia Darurat Impunitas dan Kekerasan Negara",
+   "ringkas": "Pekatnya kegelapan dalam September Hitam semakin meningkat pada tahun 2026. Sebelumnya, dari tahun ke tahun, September Hitam diperingati untuk merawat ingatan mengenai berbagai peristiwa kekerasan negara dan pelanggaran hak asasi manusia (HAM) yang banyak terjadi di bulan Septemb",
+   "tanggal": "2026-09-08",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "7edac06ee19a",
@@ -3452,6 +3462,16 @@
    "cabang": "pengawas"
   },
   {
+   "id": "fa13f65f0ce6",
+   "url": "https://tniad.mil.id/dari-energi-hingga-sampah-kasad-dorong-solusi-nyata-tni-ad-untuk-masyarakat/",
+   "judul": "Dari Energi hingga Sampah, Kasad Dorong Solusi Nyata TNI AD untuk Masyarakat",
+   "ringkas": "Garut, tniad.mil.id – Dalam kunjungan kerja di wilayah Kodam III/Siliwangi, Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Maruli Simanjuntak, M.Sc., meninjau sejumlah program TNI Angkatan Darat yang menyentuh kebutuhan masyarakat...",
+   "tanggal": "2026-09-04",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "772c338d53e4",
    "url": "https://kontras.org/awaiting-their-returns-impunity-and-the-states-failure-to-resolve-enforced-disappearances/",
    "judul": "“Awaiting Their Returns: Impunity and the State’s Failure to Resolve Enforced Disappearances”",
@@ -3480,16 +3500,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "fa13f65f0ce6",
-   "url": "https://tniad.mil.id/dari-energi-hingga-sampah-kasad-dorong-solusi-nyata-tni-ad-untuk-masyarakat/",
-   "judul": "Dari Energi hingga Sampah, Kasad Dorong Solusi Nyata TNI AD untuk Masyarakat",
-   "ringkas": "Garut, tniad.mil.id – Dalam kunjungan kerja di wilayah Kodam III/Siliwangi, Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Maruli Simanjuntak, M.Sc., meninjau sejumlah program TNI Angkatan Darat yang menyentuh kebutuhan masyarakat...",
-   "tanggal": "2026-09-04",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "a1165827dbad",
@@ -3522,16 +3532,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "4d9f19e8969a",
-   "url": "https://kontras.org/swarga-edisi-ke-5-merdeka-di-atas-kertas/",
-   "judul": "Swarga Edisi ke-5: Merdeka di Atas Kertas",
-   "ringkas": "Setiap tanggal 17 Agustus, Indonesia merayakan kemerdekaan sebagai momentum bersejarah untuk mengenang Proklamasi 1945. Narasi kemerdekaan terus diwariskan secara simbolis melalui upacara bendera, lagu kebangsaan, dan ornamen nasionalisme. Namun, di balik seremonial tersebut, mun",
-   "tanggal": "2026-09-01",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
    "id": "97ba93eb0c4b",
    "url": "https://tniad.mil.id/tni-ad-serahkan-kendaraan-kepada-pemenang-lomba-posyandu-dan-istri-danyon-berdampak/",
    "judul": "TNI AD Serahkan Kendaraan kepada Pemenang Lomba Posyandu dan Istri Danyon Berdampak",
@@ -3540,6 +3540,16 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
+  },
+  {
+   "id": "4d9f19e8969a",
+   "url": "https://kontras.org/swarga-edisi-ke-5-merdeka-di-atas-kertas/",
+   "judul": "Swarga Edisi ke-5: Merdeka di Atas Kertas",
+   "ringkas": "Setiap tanggal 17 Agustus, Indonesia merayakan kemerdekaan sebagai momentum bersejarah untuk mengenang Proklamasi 1945. Narasi kemerdekaan terus diwariskan secara simbolis melalui upacara bendera, lagu kebangsaan, dan ornamen nasionalisme. Namun, di balik seremonial tersebut, mun",
+   "tanggal": "2026-09-01",
+   "kanal": "kontras",
+   "lembaga": "KontraS",
+   "cabang": "pengawas"
   },
   {
    "id": "a883fa433842",
@@ -3727,16 +3737,6 @@
    "judul": "Rilis Pers Koalisi Masyarakat Sipil Reformasi sektor keamanan Hentikan Pelibatan Babinsa dalam Pengawasan Pajak: Kepatuhan Pajak Tidak Boleh Dibangun melalui Militerisasi Ruang Sipil",
    "ringkas": "Koalisi Masyarakat Sipil Reformasi Sektor keamanan menyatakan penolakan keras terhadap kebijakan Direktorat Jenderal Pajak (DJP) yang membuka ruang pelibatan Bintara Pembina Desa (Babinsa) TNI dalam pengawasan kepatuhan wajib pajak melalui pembangunan jejaring informasi sampai ti",
    "tanggal": "2026-07-21",
-   "kanal": "kontras",
-   "lembaga": "KontraS",
-   "cabang": "pengawas"
-  },
-  {
-   "id": "40b103c519b9",
-   "url": "https://kontras.org/siaran-pers-diskusi-publik-dan-launching-catatan-kritis-draf-ruu-ham-pusat-studi-hukum-dan-kebijakan-pshk-komisi-untuk-orang-hilang-dan-korban-tindak-kekerasan-kontras/",
-   "judul": "Siaran Pers Diskusi Publik dan Launching Catatan Kritis Draf RUU HAM Pusat Studi Hukum dan Kebijakan (PSHK) & Komisi Untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS)",
-   "ringkas": "Rabu, 15 Juli 2026 bertempat di STH Indonesia Jentera. Pusat Studi Hukum dan Kebijakan (PSHK) dan Komisi Untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) bersama-sama menyelenggarakan Launching Catatan Kritis atas RUU HAM dirangkaikan dengan Diskusi Publik yang bertujuan ",
-   "tanggal": "2026-07-16",
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
