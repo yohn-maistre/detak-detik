@@ -1,7 +1,43 @@
 {
- "diperbarui": "2026-12-02T16:58:11.770625+00:00",
- "edisi": 390,
+ "diperbarui": "2026-12-03T11:52:14.865780+00:00",
+ "edisi": 392,
  "pilihan": [
+  {
+   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
+   "wadah": "Unconventional Resources",
+   "doi": "10.1016/j.uncres.2026.100518",
+   "tanggal": "2027-5",
+   "alasan": "Penelitian ini mengkaji hambatan pengembangan energi panas bumi di Indonesia melalui tinjauan kebijakan naratif berbasis cekungan sedimen. Topik ini sangat relevan bagi pembaca Indonesia untuk memahami strategi transisi energi nasional dan pemanfaatan potensi sumber daya terbarukan secara berkelanjutan.",
+   "kategori": "ENERGI & KEBIJAKAN",
+   "sejak_edisi": 392
+  },
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini meneliti teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Relevan bagi pembaca Indonesia untuk memahami dampak lingkungan serta tata kelola ruang laut di wilayah pesisir kepulauan.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 392
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat. Sangat relevan untuk pembaca Indonesia karena mengulas dinamika perlindungan ekosistem laut dan darat di salah satu kawasan biodiversitas terpenting di tanah air.",
+   "kategori": "KONSERVASI ALAM",
+   "sejak_edisi": 392
+  },
+  {
+   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
+   "wadah": "International Journal of Refrigeration",
+   "doi": "10.1016/j.ijrefrig.2026.107223",
+   "tanggal": "2027-2",
+   "alasan": "Riset ini merancang dan menilai kinerja sistem es sluri berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu. Relevan bagi pembaca Indonesia guna mendukung modernisasi teknologi rantai pasok dingin bagi nelayan tradisional.",
+   "kategori": "PERIKANAN & KELAUTAN",
+   "sejak_edisi": 392
+  },
   {
    "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
    "wadah": "Economics Letters",
@@ -72,42 +108,6 @@
    "tanggal": "2027-3",
    "alasan": "Studi ini meneliti asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah, menggunakan pendekatan geosains. Riset ini relevan bagi pembaca Indonesia untuk memahami potensi sumber energi baru dan terbarukan di wilayah tersebut.",
    "kategori": "BUMI & ENERGI",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Implementation challenges of postmortem CT-scan in a low-resource setting: Lesson from a methanol poisoning case in Indonesia",
-   "wadah": "Forensic Imaging",
-   "doi": "10.1016/j.fri.2026.200850",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini mengkaji tantangan penerapan CT-scan postmortem pada kasus keracunan metanol di fasilitas kesehatan terbatas di Indonesia. Pembaca dapat memahami hambatan teknis medis forensik dalam menangani kasus keracunan massal.",
-   "kategori": "KESEHATAN & FORENSIK",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
-   "wadah": "Geosystems and Geoenvironment",
-   "doi": "10.1016/j.geogeo.2026.100570",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini menyelidiki zona permeabel pada sistem panas bumi vulkanik di Kabupaten Solok Selatan, Sumatera Barat, dengan peran struktur warisan geologis. Relevan bagi pengelola energi untuk pemetaan potensi panas bumi lokal.",
-   "kategori": "BUMI & ENERGI",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
-   "wadah": "Jurnal Ilmiah Multidisiplin",
-   "doi": "10.62282/juilmu.v4i1.90-104",
-   "tanggal": "2027-1-15",
-   "alasan": "Kajian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan mitigasi bencana bagi pelajar di pesisir Banten. Penting bagi pembaca sipil untuk meningkatkan kesiapsiagaan menghadapi ancaman bencana di wilayah pesisir.",
-   "kategori": "MASYARAKAT & BENCANA",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Pengembangan Sistem Informasi Berbasis Web MusiRiverCare untuk Edukasi Lingkungan dan Pelaporan Dugaan Pencemaran Sungai Musi",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2163",
-   "tanggal": "2027-1-10",
-   "alasan": "Pengembangan sistem informasi MusiRiverCare dirancang untuk edukasi lingkungan dan pelaporan dugaan pencemaran di Sungai Musi. Relevan bagi masyarakat Sumatera Selatan dalam memantau dan menjaga kelestarian ekosistem sungai.",
-   "kategori": "LINGKUNGAN & SUNGAI",
    "sejak_edisi": 390
   }
  ]

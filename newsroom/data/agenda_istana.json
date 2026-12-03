@@ -4,8 +4,48 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-02T07:06:40+00:00",
+ "diambil": "2026-12-03T11:51:12+00:00",
  "acara": [
+  {
+   "id": "e7c75747674b",
+   "url": "https://setkab.go.id/presiden-prabowo-instruksikan-penanganan-situasi-keamanan-terkait-papua-secara-tegas-dan-terukur-utamakan-keselamatan-masyarakat/",
+   "judul": "Presiden Prabowo Instruksikan Penanganan Situasi Keamanan terkait Papua secara Tegas dan Terukur, Utamakan Keselamatan Masyarakat",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-02",
+   "tanggal_terbit": "2026-12-02",
+   "audiens": null,
+   "topik": [
+    "pertahanan-keamanan",
+    "hukum",
+    "infrastruktur",
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "7b9ae6667682",
+   "url": "https://setkab.go.id/presiden-prabowo-hadiri-panen-raya-1-935-ton-bawang-putih-tegaskan-kemampuan-indonesia-wujudkan-swasembada-pangan/",
+   "judul": "Presiden Prabowo Hadiri Panen Raya 1.935 Ton Bawang Putih, Tegaskan Kemampuan Indonesia Wujudkan Swasembada Pangan",
+   "aktor": "PRESIDEN",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-02",
+   "tanggal_terbit": "2026-12-02",
+   "audiens": null,
+   "topik": [
+    "pangan",
+    "pertahanan-keamanan",
+    "infrastruktur",
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": "52",
+   "prov_nama": "Nusa Tenggara Barat"
+  },
   {
    "id": "be4df697c70b",
    "url": "https://setkab.go.id/presiden-prabowo-buka-muktamar-viii-icmi-tegaskan-peran-cendekiawan-dalam-pembangunan-bangsa/",
