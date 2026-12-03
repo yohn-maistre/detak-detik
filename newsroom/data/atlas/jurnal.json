@@ -1,7 +1,61 @@
 {
- "diperbarui": "2026-12-03T11:52:14.865780+00:00",
- "edisi": 392,
+ "diperbarui": "2026-12-03T21:06:47.473883+00:00",
+ "edisi": 393,
  "pilihan": [
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini meneliti analisis biaya-utilitas regimen obat HIV Dolutegravir versus Efavirenz di fasilitas layanan kesehatan primer Indonesia. Relevan bagi pembaca untuk memahami efisiensi kebijakan pengobatan HIV nasional.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 393
+  },
+  {
+   "judul": "Implementation challenges of postmortem CT-scan in a low-resource setting: Lesson from a methanol poisoning case in Indonesia",
+   "wadah": "Forensic Imaging",
+   "doi": "10.1016/j.fri.2026.200850",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini membahas tantangan penerapan CT-scan pascamortem pada kasus keracunan metanol di fasilitas kesehatan Indonesia dengan sumber daya terbatas. Temuannya penting untuk evaluasi prosedur forensik medis di tanah air.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 393
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian mengevaluasi opsi kebijakan untuk jalur perawatan transisional yang akuntabel antara rumah sakit dan rumah pasca-operasi fraktur di Indonesia. Relevan dalam memperbaiki sistem pelayanan kesehatan bagi pasien ortopedi lokal.",
+   "kategori": "KEBIJAKAN KESEHATAN",
+   "sejak_edisi": 393
+  },
+  {
+   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
+   "wadah": "Geosystems and Geoenvironment",
+   "doi": "10.1016/j.geogeo.2026.100570",
+   "tanggal": "2027-2",
+   "alasan": "Peneliti menginvestigasi zona permeabel pada sistem panas bumi vulkanik di Solok Selatan menggunakan struktur warisan geologi. Topik ini krusial untuk pengembangan energi terbarukan dan mitigasi risiko di wilayah tersebut.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 393
+  },
+  {
+   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
+   "wadah": "Jurnal Ilmiah Multidisiplin",
+   "doi": "10.62282/juilmu.v4i1.90-104",
+   "tanggal": "2027-1-15",
+   "alasan": "Kajian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan kebencanaan bagi siswa di pesisir Banten yang rawan bencana. Sangat penting bagi pembaca untuk memahami peningkatan kesiagaan pelajar di wilayah pesisir.",
+   "kategori": "PENDIDIKAN BENCANA",
+   "sejak_edisi": 393
+  },
+  {
+   "judul": "Pengembangan Sistem Informasi Berbasis Web MusiRiverCare untuk Edukasi Lingkungan dan Pelaporan Dugaan Pencemaran Sungai Musi",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2163",
+   "tanggal": "2027-1-10",
+   "alasan": "Penelitian ini mengembangkan sistem informasi berbasis web MusiRiverCare untuk edukasi lingkungan dan pelaporan dugaan pencemaran Sungai Musi. Relevan bagi publik dalam memantau dan menjaga kelestarian sungai di Indonesia.",
+   "kategori": "LINGKUNGAN HIDUP",
+   "sejak_edisi": 393
+  },
   {
    "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
    "wadah": "Unconventional Resources",
@@ -54,60 +108,6 @@
    "tanggal": "2027-3",
    "alasan": "Studi ini melakukan peramalan spasial temporal terhadap kasus demam berdarah dengue di Indonesia menggunakan model GSTARX, GSTARIMAX, dan LSTM. Relevan bagi publik karena menawarkan pendekatan analitis untuk meningkatkan keselamatan dan mitigasi wabah penyakit.",
    "kategori": "KESEHATAN MASYARAKAT",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107326",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati guna mendukung perencanaan ruang laut di Indonesia. Sangat penting bagi pembaca untuk memahami upaya perlindungan ekosistem pesisir nasional dari ancaman perubahan iklim.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107325",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini mengeksplorasi ekologi politik di balik kemunduran perikanan skala kecil di Indonesia melalui sudut pandang defisherization. Relevan untuk menyoroti tantangan struktural yang dihadapi oleh nelayan tradisional dalam mempertahankan penghidupan mereka.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
-   "wadah": "Emotion, Space and Society",
-   "doi": "10.1016/j.emospa.2026.101253",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini meneliti emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta, Indonesia. Temuan ini memberikan wawasan mendalam bagi masyarakat mengenai dinamika perubahan sosial, memori kolektif, dan ruang hidup perkotaan di Indonesia.",
-   "kategori": "MASYARAKAT & RUANG",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2215",
-   "tanggal": "2027-1-10",
-   "alasan": "Makalah ini menganalisis distribusi penggunaan internet produktif di berbagai wilayah kabupaten dan kota di Indonesia. Hasilnya relevan untuk memetakan kesenjangan digital serta efektivitas pemanfaatan teknologi informasi di tingkat daerah secara nasional.",
-   "kategori": "INFRASTRUKTUR DIGITAL",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Visual to Text Representation of Balinese Keris Warangka for Digital Cultural Heritage Preservation Using Fine-Tuning Qwen2.5-VL",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2275",
-   "tanggal": "2027-1-10",
-   "alasan": "Penelitian ini menerapkan model Qwen2.5-VL untuk representasi visual ke teks warangka keris Bali guna pelestarian warisan budaya digital. Relevan bagi pembaca Indonesia dalam upaya memanfaatkan teknologi kecerdasan buatan untuk merawat artefak tradisi.",
-   "kategori": "WARISAN BUDAYA",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini meneliti asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah, menggunakan pendekatan geosains. Riset ini relevan bagi pembaca Indonesia untuk memahami potensi sumber energi baru dan terbarukan di wilayah tersebut.",
-   "kategori": "BUMI & ENERGI",
    "sejak_edisi": 390
   }
  ]
