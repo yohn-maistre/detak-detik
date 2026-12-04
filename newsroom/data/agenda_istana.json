@@ -4,8 +4,23 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-03T11:51:12+00:00",
+ "diambil": "2026-12-04T18:12:59+00:00",
  "acara": [
+  {
+   "id": "264b970d96c0",
+   "url": "https://wapresri.go.id/perkuat-strategi-komunikasi-bpmi-setwapres-gelar-webinar-beyond-the-headlines/",
+   "judul": "Perkuat Strategi Komunikasi di Era Digital, BPMI Setwapres Gelar Webinar “Beyond the Headlines”",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-04",
+   "tanggal_terbit": "2026-12-04",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "e7c75747674b",
    "url": "https://setkab.go.id/presiden-prabowo-instruksikan-penanganan-situasi-keamanan-terkait-papua-secara-tegas-dan-terukur-utamakan-keselamatan-masyarakat/",
