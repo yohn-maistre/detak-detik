@@ -1,7 +1,61 @@
 {
- "diperbarui": "2026-12-03T21:06:47.473883+00:00",
- "edisi": 393,
+ "diperbarui": "2026-12-04T10:47:30.987483+00:00",
+ "edisi": 394,
  "pilihan": [
+  {
+   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
+   "wadah": "Geoscience Frontiers",
+   "doi": "10.1016/j.gsf.2026.102472",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah. Temuan ini memberikan wawasan penting mengenai potensi sumber energi bersih baru di wilayah geologi Indonesia.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 394
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati untuk mendukung perencanaan ruang laut di Indonesia. Relevan bagi upaya konservasi pesisir dan perlindungan ekosistem laut nasional.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 394
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini menganalisis ekologi politik kemunduran perikanan skala kecil di Indonesia melalui lensa 'defisherization'. Sangat penting untuk memahami dinamika kebijakan dan kesejahteraan nelayan tradisional kita.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 394
+  },
+  {
+   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
+   "wadah": "Emotion, Space and Society",
+   "doi": "10.1016/j.emospa.2026.101253",
+   "tanggal": "2027-2",
+   "alasan": "Riset ini mengeksplorasi emosi masa kanak-kanak perkotaan melalui percakapan tiga generasi di Yogyakarta. Relevan untuk memahami perubahan sosial, dinamika keluarga, dan ruang psikologis masyarakat perkotaan.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 394
+  },
+  {
+   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103912",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini mengevaluasi sistem panas bumi regional di Jawa Tengah dengan mengintegrasikan kedalaman titik curie magnetik dan struktur Moho gravitasi. Memberikan data krusial untuk pengembangan energi terbarukan.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 394
+  },
+  {
+   "judul": "Visual to Text Representation of Balinese Keris Warangka for Digital Cultural Heritage Preservation Using Fine-Tuning Qwen2.5-VL",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2275",
+   "tanggal": "2027-1-10",
+   "alasan": "Studi ini menggunakan kecerdasan buatan untuk representasi visual ke teks warangka keris Bali demi pelestarian warisan budaya digital. Relevan bagi upaya dokumentasi, perlindungan, dan promosi artefak tradisi nusantara.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 394
+  },
   {
    "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
    "wadah": "Value in Health Regional Issues",
@@ -55,60 +109,6 @@
    "alasan": "Penelitian ini mengembangkan sistem informasi berbasis web MusiRiverCare untuk edukasi lingkungan dan pelaporan dugaan pencemaran Sungai Musi. Relevan bagi publik dalam memantau dan menjaga kelestarian sungai di Indonesia.",
    "kategori": "LINGKUNGAN HIDUP",
    "sejak_edisi": 393
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Penelitian ini mengkaji hambatan pengembangan energi panas bumi di Indonesia melalui tinjauan kebijakan naratif berbasis cekungan sedimen. Topik ini sangat relevan bagi pembaca Indonesia untuk memahami strategi transisi energi nasional dan pemanfaatan potensi sumber daya terbarukan secara berkelanjutan.",
-   "kategori": "ENERGI & KEBIJAKAN",
-   "sejak_edisi": 392
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini meneliti teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Relevan bagi pembaca Indonesia untuk memahami dampak lingkungan serta tata kelola ruang laut di wilayah pesisir kepulauan.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 392
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat. Sangat relevan untuk pembaca Indonesia karena mengulas dinamika perlindungan ekosistem laut dan darat di salah satu kawasan biodiversitas terpenting di tanah air.",
-   "kategori": "KONSERVASI ALAM",
-   "sejak_edisi": 392
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Riset ini merancang dan menilai kinerja sistem es sluri berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu. Relevan bagi pembaca Indonesia guna mendukung modernisasi teknologi rantai pasok dingin bagi nelayan tradisional.",
-   "kategori": "PERIKANAN & KELAUTAN",
-   "sejak_edisi": 392
-  },
-  {
-   "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
-   "wadah": "Economics Letters",
-   "doi": "10.1016/j.econlet.2026.113376",
-   "tanggal": "2027-11",
-   "alasan": "Penelitian ini mengkaji hubungan antara pajak kendaraan dan pengurangan emisi dengan mengambil bukti empiris dari Indonesia. Topik ini sangat relevan bagi pembaca Indonesia di tengah upaya pemerintah menekan polusi udara perkotaan melalui regulasi sektor transportasi.",
-   "kategori": "KEBIJAKAN & EKONOMI",
-   "sejak_edisi": 390
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini melakukan peramalan spasial temporal terhadap kasus demam berdarah dengue di Indonesia menggunakan model GSTARX, GSTARIMAX, dan LSTM. Relevan bagi publik karena menawarkan pendekatan analitis untuk meningkatkan keselamatan dan mitigasi wabah penyakit.",
-   "kategori": "KESEHATAN MASYARAKAT",
-   "sejak_edisi": 390
   }
  ]
 }
