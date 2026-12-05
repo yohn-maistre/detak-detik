@@ -1,7 +1,61 @@
 {
- "diperbarui": "2026-12-04T18:13:51.065890+00:00",
+ "diperbarui": "2026-12-05T03:02:08.528040+00:00",
  "edisi": 395,
  "pilihan": [
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini menganalisis efektivitas biaya pengobatan HIV menggunakan Dolutegravir dan Efavirenz di fasilitas kesehatan primer Indonesia. Relevan bagi pembaca untuk memahami perbandingan efisiensi pengobatan medis yang diterapkan bagi pasien HIV di fasilitas kesehatan lokal.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 395
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini mengkaji opsi kebijakan jalur perawatan transisional yang akuntabel antara rumah sakit dan rumah setelah operasi patah tulang di Indonesia. Topik ini sangat relevan bagi pembaca untuk mengevaluasi peningkatan mutu pelayanan kesehatan pasca-bedah di tanah air.",
+   "kategori": "KESEHATAN MASYARAKAT",
+   "sejak_edisi": 395
+  },
+  {
+   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103912",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini mengevaluasi sistem geothermal regional di Jawa Tengah dengan mengintegrasikan kedalaman titik curie magnetik dan struktur Moho gravitasi. Temuan ini penting untuk memahami potensi dan pengembangan energi panas bumi yang melimpah di wilayah Indonesia.",
+   "kategori": "ENERGI & BUMI",
+   "sejak_edisi": 395
+  },
+  {
+   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
+   "wadah": "Geosystems and Geoenvironment",
+   "doi": "10.1016/j.geogeo.2026.100570",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian menyelidiki zona permeabel dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan bagi pembaca untuk mengetahui karakteristik geologi bawah permukaan yang mendukung eksplorasi energi di wilayah tersebut.",
+   "kategori": "ENERGI & BUMI",
+   "sejak_edisi": 395
+  },
+  {
+   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
+   "wadah": "Jurnal Ilmiah Multidisiplin",
+   "doi": "10.62282/juilmu.v4i1.90-104",
+   "tanggal": "2027-1-15",
+   "alasan": "Kajian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan mitigasi bencana bagi pelajar di pesisir Banten, Indonesia. Sangat relevan bagi pembaca yang tinggal di daerah rawan bencana untuk memperkuat kesiapsiagaan sejak usia dini.",
+   "kategori": "EDUKASI & BENCANA",
+   "sejak_edisi": 395
+  },
+  {
+   "judul": "Visual to Text Representation of Balinese Keris Warangka for Digital Cultural Heritage Preservation Using Fine-Tuning Qwen2.5-VL",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2275",
+   "tanggal": "2027-1-10",
+   "alasan": "Studi ini merepresentasikan warangka keris Bali ke dalam bentuk teks untuk pelestarian warisan budaya digital menggunakan teknologi fine-tuning Qwen2.5-VL. Relevan bagi pembaca untuk melihat pemanfaatan teknologi modern dalam menjaga kelestarian artefak tradisional nusantara.",
+   "kategori": "BUDAYA DIGITAL",
+   "sejak_edisi": 395
+  },
   {
    "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
    "wadah": "Economics Letters",
@@ -55,60 +109,6 @@
    "alasan": "Studi ini menilai kinerja sistem es bubur berbasis air laut untuk perikanan skala kecil di Indramayu. Sangat berguna bagi peningkatan teknologi rantai pasok dan kesejahteraan nelayan tradisional.",
    "kategori": "LAUT & PESISIR",
    "sejak_edisi": 395
-  },
-  {
-   "judul": "Factors associated with spermatozoa detection in child sexual assault cases according to age, menarcheal status, and vaginal pH: A case–control study in Indonesia",
-   "wadah": "Legal Medicine",
-   "doi": "10.1016/j.legalmed.2026.103069",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini menganalisis faktor-faktor yang berkaitan dengan deteksi spermatozoa pada kasus kekerasan seksual anak di Indonesia. Relevan bagi penegakan hukum medis dan perlindungan korban di fasilitas kesehatan.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2215",
-   "tanggal": "2027-1-10",
-   "alasan": "Studi ini memetakan distribusi penggunaan internet yang produktif di berbagai kabupaten dan kota di Indonesia. Relevan untuk mengevaluasi kesenjangan digital serta efektivitas infrastruktur telekomunikasi.",
-   "kategori": "TEKNOLOGI DIGITAL",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengkaji asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah. Temuan ini memberikan wawasan penting mengenai potensi sumber energi bersih baru di wilayah geologi Indonesia.",
-   "kategori": "ALAM & GEOLOGI",
-   "sejak_edisi": 394
-  },
-  {
-   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107326",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati untuk mendukung perencanaan ruang laut di Indonesia. Relevan bagi upaya konservasi pesisir dan perlindungan ekosistem laut nasional.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 394
-  },
-  {
-   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107325",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini menganalisis ekologi politik kemunduran perikanan skala kecil di Indonesia melalui lensa 'defisherization'. Sangat penting untuk memahami dinamika kebijakan dan kesejahteraan nelayan tradisional kita.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 394
-  },
-  {
-   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
-   "wadah": "Emotion, Space and Society",
-   "doi": "10.1016/j.emospa.2026.101253",
-   "tanggal": "2027-2",
-   "alasan": "Riset ini mengeksplorasi emosi masa kanak-kanak perkotaan melalui percakapan tiga generasi di Yogyakarta. Relevan untuk memahami perubahan sosial, dinamika keluarga, dan ruang psikologis masyarakat perkotaan.",
-   "kategori": "MASYARAKAT & BUDAYA",
-   "sejak_edisi": 394
   }
  ]
 }
