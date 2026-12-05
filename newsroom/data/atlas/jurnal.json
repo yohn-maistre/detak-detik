@@ -1,7 +1,43 @@
 {
- "diperbarui": "2026-12-05T03:02:08.528040+00:00",
- "edisi": 395,
+ "diperbarui": "2026-12-05T18:17:57.541097+00:00",
+ "edisi": 397,
  "pilihan": [
+  {
+   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
+   "wadah": "Geoscience Frontiers",
+   "doi": "10.1016/j.gsf.2026.102472",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini menyelidiki asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah. Studi geologi semacam ini sangat penting untuk memahami potensi sumber energi terbarukan alternatif di wilayah Indonesia ke depannya.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 397
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati untuk mendukung perencanaan tata ruang laut di Indonesia. Relevan bagi pembuat kebijakan kelautan dalam melindungi ekosistem pesisir nusantara dari ancaman global.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 397
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Kajian ini menelaah ekologi politik kemerosotan perikanan skala kecil di Indonesia melalui lensa 'defisherization'. Sangat penting bagi pembaca untuk memahami tantangan struktural yang dihadapi oleh para nelayan tradisional di berbagai wilayah perairan.",
+   "kategori": "MASYARAKAT & SOSIAL",
+   "sejak_edisi": 397
+  },
+  {
+   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
+   "wadah": "Emotion, Space and Society",
+   "doi": "10.1016/j.emospa.2026.101253",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini merekam emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta, Indonesia. Temuannya memberikan wawasan mendalam tentang bagaimana dinamika ruang perkotaan dan sosial dirasakan oleh lintas generasi warga lokal.",
+   "kategori": "MASYARAKAT & SOSIAL",
+   "sejak_edisi": 397
+  },
   {
    "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
    "wadah": "Value in Health Regional Issues",
@@ -72,42 +108,6 @@
    "tanggal": "2027-5",
    "alasan": "Studi ini meninjau hambatan dan narasi kebijakan pengembangan energi panas bumi berbasis cekungan sedimen di Indonesia. Sangat penting untuk transisi energi nasional dan pemanfaatan sumber daya terbarukan lokal.",
    "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini meneliti teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Relevan untuk memantau tata kelola ruang laut dan dampak lingkungan pesisir.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini meramalkan sebaran spasial dan temporal demam berdarah dengue di Indonesia menggunakan model statistik tingkat lanjut. Temuannya krusial bagi peningkatan sistem peringatan dini keselamatan publik.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat. Relevan bagi pembaca untuk memahami dinamika perlindungan ekosistem laut dan darat di kawasan timur.",
-   "kategori": "KONSERVASI ALAM",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini menilai kinerja sistem es bubur berbasis air laut untuk perikanan skala kecil di Indramayu. Sangat berguna bagi peningkatan teknologi rantai pasok dan kesejahteraan nelayan tradisional.",
-   "kategori": "LAUT & PESISIR",
    "sejak_edisi": 395
   }
  ]
