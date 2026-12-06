@@ -1,7 +1,43 @@
 {
- "diperbarui": "2026-12-05T18:17:57.541097+00:00",
- "edisi": 397,
+ "diperbarui": "2026-12-06T18:04:54.265938+00:00",
+ "edisi": 399,
  "pilihan": [
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini meneliti teritorialisasi laut melalui kontrol operasional yang terfragmentasi pada penambangan timah di perairan Pulau Bangka, Indonesia. Relevan bagi pembaca karena mengkaji dampak langsung ekstraksi sumber daya alam terhadap tata kelola wilayah laut pesisir kita.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 399
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini melakukan peramalan spatiotemporal demam berdarah dengue di Indonesia menggunakan berbagai model komputasi untuk meningkatkan keselamatan publik. Sangat relevan bagi masyarakat Indonesia mengingat ancaman penyakit DBD yang rutin terjadi di berbagai wilayah.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 399
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di wilayah Raja Ampat, Indonesia. Temuannya memberikan wawasan penting tentang efektivitas pengelolaan kawasan lindung dan perlindungan keanekaragaman hayati laut.",
+   "kategori": "KONSERVASI ALAM",
+   "sejak_edisi": 399
+  },
+  {
+   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
+   "wadah": "International Journal of Refrigeration",
+   "doi": "10.1016/j.ijrefrig.2026.107223",
+   "tanggal": "2027-2",
+   "alasan": "Riset ini merancang dan menilai kinerja sistem es slurry berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu, Indonesia. Sangat penting untuk memahami inovasi teknologi penyimpanan yang mendukung sektor perikanan nelayan lokal.",
+   "kategori": "PERIKANAN LOKAL",
+   "sejak_edisi": 399
+  },
   {
    "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
    "wadah": "Geoscience Frontiers",
@@ -72,42 +108,6 @@
    "tanggal": "2027-2",
    "alasan": "Penelitian menyelidiki zona permeabel dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan bagi pembaca untuk mengetahui karakteristik geologi bawah permukaan yang mendukung eksplorasi energi di wilayah tersebut.",
    "kategori": "ENERGI & BUMI",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
-   "wadah": "Jurnal Ilmiah Multidisiplin",
-   "doi": "10.62282/juilmu.v4i1.90-104",
-   "tanggal": "2027-1-15",
-   "alasan": "Kajian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan mitigasi bencana bagi pelajar di pesisir Banten, Indonesia. Sangat relevan bagi pembaca yang tinggal di daerah rawan bencana untuk memperkuat kesiapsiagaan sejak usia dini.",
-   "kategori": "EDUKASI & BENCANA",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Visual to Text Representation of Balinese Keris Warangka for Digital Cultural Heritage Preservation Using Fine-Tuning Qwen2.5-VL",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2275",
-   "tanggal": "2027-1-10",
-   "alasan": "Studi ini merepresentasikan warangka keris Bali ke dalam bentuk teks untuk pelestarian warisan budaya digital menggunakan teknologi fine-tuning Qwen2.5-VL. Relevan bagi pembaca untuk melihat pemanfaatan teknologi modern dalam menjaga kelestarian artefak tradisional nusantara.",
-   "kategori": "BUDAYA DIGITAL",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
-   "wadah": "Economics Letters",
-   "doi": "10.1016/j.econlet.2026.113376",
-   "tanggal": "2027-11",
-   "alasan": "Penelitian ini mengkaji efektivitas pajak kendaraan terhadap pengurangan emisi karbon di Indonesia. Relevan bagi pembaca untuk memahami kebijakan fiskal hijau dan dampaknya terhadap kualitas udara perkotaan.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 395
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Studi ini meninjau hambatan dan narasi kebijakan pengembangan energi panas bumi berbasis cekungan sedimen di Indonesia. Sangat penting untuk transisi energi nasional dan pemanfaatan sumber daya terbarukan lokal.",
-   "kategori": "ENERGI & LINGKUNGAN",
    "sejak_edisi": 395
   }
  ]
