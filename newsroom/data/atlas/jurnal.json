@@ -1,7 +1,52 @@
 {
- "diperbarui": "2026-12-07T02:46:26.047113+00:00",
- "edisi": 399,
+ "diperbarui": "2026-12-07T23:07:48.854540+00:00",
+ "edisi": 401,
  "pilihan": [
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini melakukan analisis biaya dan efektivitas pengobatan HIV menggunakan Dolutegravir versus Efavirenz di fasilitas kesehatan primer Indonesia. Penelitian ini sangat relevan bagi pembuat kebijakan kesehatan dan pembaca yang ingin memahami efisiensi anggaran pengobatan nasional.",
+   "kategori": "KESEHATAN & KEBIJAKAN",
+   "sejak_edisi": 401
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini mengevaluasi opsi kebijakan untuk jalur perawatan transisional yang akuntabel guna menghubungkan rumah sakit dan rumah pasca-operasi fraktur di Indonesia. Relevan bagi tenaga medis dan masyarakat untuk meningkatkan kualitas layanan pemulihan pasien patah tulang secara nasional.",
+   "kategori": "KESEHATAN & KEBIJAKAN",
+   "sejak_edisi": 401
+  },
+  {
+   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
+   "wadah": "Emotion, Space and Society",
+   "doi": "10.1016/j.emospa.2026.101253",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini mengeksplorasi emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta. Temuannya memberikan wawasan mendalam bagi pembaca mengenai dinamika perubahan sosial, memori kolektif, dan pengalaman hidup masyarakat urban di Indonesia lintas generasi.",
+   "kategori": "SOSIAL & MASYARAKAT",
+   "sejak_edisi": 401
+  },
+  {
+   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103912",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini mengintegrasikan kedalaman titik Curie magnetik dan struktur Moho gravitasi untuk mengevaluasi sistem geotermal regional di Jawa Tengah. Sangat penting untuk memahami potensi energi terbarukan bawah permukaan tanah vulkanik yang melimpah di wilayah tersebut.",
+   "kategori": "ALAM & ENERGI",
+   "sejak_edisi": 401
+  },
+  {
+   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
+   "wadah": "Geosystems and Geoenvironment",
+   "doi": "10.1016/j.geogeo.2026.100570",
+   "tanggal": "2027-2",
+   "alasan": "Riset ini menyelidiki zona yang berpotensi permeabel dalam sistem geotermal vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan untuk pengembangan eksplorasi energi panas bumi serta mitigasi bencana geologis di daerah Sumatra dan sekitarnya.",
+   "kategori": "ALAM & ENERGI",
+   "sejak_edisi": 401
+  },
   {
    "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
    "wadah": "Economics Letters",
@@ -64,51 +109,6 @@
    "alasan": "Penelitian ini melakukan peramalan spatiotemporal demam berdarah dengue di Indonesia menggunakan berbagai model komputasi untuk meningkatkan keselamatan publik. Sangat relevan bagi masyarakat Indonesia mengingat ancaman penyakit DBD yang rutin terjadi di berbagai wilayah.",
    "kategori": "KESEHATAN PUBLIK",
    "sejak_edisi": 399
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di wilayah Raja Ampat, Indonesia. Temuannya memberikan wawasan penting tentang efektivitas pengelolaan kawasan lindung dan perlindungan keanekaragaman hayati laut.",
-   "kategori": "KONSERVASI ALAM",
-   "sejak_edisi": 399
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Riset ini merancang dan menilai kinerja sistem es slurry berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu, Indonesia. Sangat penting untuk memahami inovasi teknologi penyimpanan yang mendukung sektor perikanan nelayan lokal.",
-   "kategori": "PERIKANAN LOKAL",
-   "sejak_edisi": 399
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini menyelidiki asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah. Studi geologi semacam ini sangat penting untuk memahami potensi sumber energi terbarukan alternatif di wilayah Indonesia ke depannya.",
-   "kategori": "ALAM & GEOLOGI",
-   "sejak_edisi": 397
-  },
-  {
-   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107326",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati untuk mendukung perencanaan tata ruang laut di Indonesia. Relevan bagi pembuat kebijakan kelautan dalam melindungi ekosistem pesisir nusantara dari ancaman global.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 397
-  },
-  {
-   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107325",
-   "tanggal": "2027-2",
-   "alasan": "Kajian ini menelaah ekologi politik kemerosotan perikanan skala kecil di Indonesia melalui lensa 'defisherization'. Sangat penting bagi pembaca untuk memahami tantangan struktural yang dihadapi oleh para nelayan tradisional di berbagai wilayah perairan.",
-   "kategori": "MASYARAKAT & SOSIAL",
-   "sejak_edisi": 397
   }
  ]
 }
