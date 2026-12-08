@@ -1,7 +1,70 @@
 {
- "diperbarui": "2026-12-08T07:15:38.345454+00:00",
- "edisi": 402,
+ "diperbarui": "2026-12-08T21:30:36.444593+00:00",
+ "edisi": 403,
  "pilihan": [
+  {
+   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
+   "wadah": "Unconventional Resources",
+   "doi": "10.1016/j.uncres.2026.100518",
+   "tanggal": "2027-5",
+   "alasan": "Studi ini meneliti hambatan pengembangan panas bumi berbasis cekungan sedimen di Indonesia melalui tinjauan kebijakan naratif. Relevan bagi pembaca untuk memahami transisi energi nasional dan strategi pemanfaatan potensi panas bumi di berbagai wilayah nusantara.",
+   "kategori": "ENERGI & LINGKUNGAN",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Temuannya sangat penting untuk memantau dampak tata kelola ruang laut terhadap ekosistem pesisir lokal.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Riset ini melakukan peramalan spatiotemporal demam berdarah di Indonesia menggunakan berbagai model spasial untuk keamanan publik. Relevan bagi pembaca untuk memahami pola penyebaran wabah penyakit dan merancang langkah mitigasi yang lebih tepat sasaran.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
+   "wadah": "Environmental Challenges",
+   "doi": "10.1016/j.envc.2026.101736",
+   "tanggal": "2027-3",
+   "alasan": "Kajian ini memodelkan dinamika spasial dan temporal deforestasi serta emisi karbon di Provinsi Riau, Indonesia. Sangat relevan untuk memantau kerusakan hutan regional serta mengevaluasi efektivitas kebijakan lingkungan dalam menekan emisi karbon.",
+   "kategori": "ENERGI & LINGKUNGAN",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "A village-scale entrepreneurial ecosystem index for sustainable tourism: Construction, weighting and validation with household data from Lake Toba, Indonesia",
+   "wadah": "Environmental and Sustainability Indicators",
+   "doi": "10.1016/j.indic.2026.101660",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini membangun dan memvalidasi indeks ekosistem kewirausahaan desa untuk pariwisata berkelanjutan menggunakan data rumah tangga di Danau Toba. Relevan untuk memandu pengembangan destinasi wisata lokal berbasis pemberdayaan masyarakat.",
+   "kategori": "PARIWISATA & DESA",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
+   "wadah": "Jurnal Ilmiah Multidisiplin",
+   "doi": "10.62282/juilmu.v4i1.90-104",
+   "tanggal": "2027-1-15",
+   "alasan": "Penelitian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan mitigasi bencana bagi pelajar di pesisir Banten. Sangat krusial bagi pembaca di wilayah rawan bencana untuk meningkatkan kesiapsiagaan masyarakat sejak usia dini.",
+   "kategori": "BENCANA & WILAYAH",
+   "sejak_edisi": 403
+  },
+  {
+   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2215",
+   "tanggal": "2027-1-10",
+   "alasan": "Studi ini menganalisis distribusi penggunaan internet produktif di berbagai kabupaten dan kota di seluruh wilayah Indonesia. Temuannya penting untuk memetakan kesenjangan digital dan mengoptimalkan pemanfaatan teknologi informasi bagi ekonomi daerah.",
+   "kategori": "MASYARAKAT DIGITAL",
+   "sejak_edisi": 403
+  },
   {
    "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
    "wadah": "Geoscience Frontiers",
@@ -46,69 +109,6 @@
    "alasan": "Tulisan ini menganalisis ekologi politik kemunduran perikanan skala kecil dan fenomena defisherization di Indonesia. Relevan untuk menyoroti tantangan struktural yang dihadapi nelayan tradisional dalam mempertahankan penghidupan mereka.",
    "kategori": "SOSIAL & NELAYAN",
    "sejak_edisi": 402
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini merancang sistem es slurry berbasis air laut untuk perikanan skala kecil di Indramayu. Inovasi teknologi ini sangat relevan untuk membantu nelayan lokal menjaga kualitas tangkapan ikan secara lebih efisien.",
-   "kategori": "TEKNOLOGI KELAUTAN",
-   "sejak_edisi": 402
-  },
-  {
-   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
-   "wadah": "Value in Health Regional Issues",
-   "doi": "10.1016/j.vhri.2026.101676",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini melakukan analisis biaya dan efektivitas pengobatan HIV menggunakan Dolutegravir versus Efavirenz di fasilitas kesehatan primer Indonesia. Penelitian ini sangat relevan bagi pembuat kebijakan kesehatan dan pembaca yang ingin memahami efisiensi anggaran pengobatan nasional.",
-   "kategori": "KESEHATAN & KEBIJAKAN",
-   "sejak_edisi": 401
-  },
-  {
-   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
-   "wadah": "Health Policy and Technology",
-   "doi": "10.1016/j.hlpt.2026.101356",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini mengevaluasi opsi kebijakan untuk jalur perawatan transisional yang akuntabel guna menghubungkan rumah sakit dan rumah pasca-operasi fraktur di Indonesia. Relevan bagi tenaga medis dan masyarakat untuk meningkatkan kualitas layanan pemulihan pasien patah tulang secara nasional.",
-   "kategori": "KESEHATAN & KEBIJAKAN",
-   "sejak_edisi": 401
-  },
-  {
-   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
-   "wadah": "Emotion, Space and Society",
-   "doi": "10.1016/j.emospa.2026.101253",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini mengeksplorasi emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta. Temuannya memberikan wawasan mendalam bagi pembaca mengenai dinamika perubahan sosial, memori kolektif, dan pengalaman hidup masyarakat urban di Indonesia lintas generasi.",
-   "kategori": "SOSIAL & MASYARAKAT",
-   "sejak_edisi": 401
-  },
-  {
-   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
-   "wadah": "Geothermics",
-   "doi": "10.1016/j.geothermics.2026.103912",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini mengintegrasikan kedalaman titik Curie magnetik dan struktur Moho gravitasi untuk mengevaluasi sistem geotermal regional di Jawa Tengah. Sangat penting untuk memahami potensi energi terbarukan bawah permukaan tanah vulkanik yang melimpah di wilayah tersebut.",
-   "kategori": "ALAM & ENERGI",
-   "sejak_edisi": 401
-  },
-  {
-   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
-   "wadah": "Geosystems and Geoenvironment",
-   "doi": "10.1016/j.geogeo.2026.100570",
-   "tanggal": "2027-2",
-   "alasan": "Riset ini menyelidiki zona yang berpotensi permeabel dalam sistem geotermal vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan untuk pengembangan eksplorasi energi panas bumi serta mitigasi bencana geologis di daerah Sumatra dan sekitarnya.",
-   "kategori": "ALAM & ENERGI",
-   "sejak_edisi": 401
-  },
-  {
-   "judul": "Vehicle taxation and emissions reduction: Evidence from Indonesia",
-   "wadah": "Economics Letters",
-   "doi": "10.1016/j.econlet.2026.113376",
-   "tanggal": "2027-11",
-   "alasan": "Studi ini meneliti dampak pajak kendaraan terhadap penurunan emisi gas rumah kaca di Indonesia. Hasil analisis ini sangat relevan bagi pembuat kebijakan dan pembaca umum yang ingin memahami efektivitas instrumen fiskal hijau di sektor transportasi darat nasional.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 399
   }
  ]
 }
