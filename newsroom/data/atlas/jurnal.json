@@ -1,7 +1,52 @@
 {
- "diperbarui": "2026-12-08T21:30:36.444593+00:00",
- "edisi": 403,
+ "diperbarui": "2026-12-09T06:01:19.643534+00:00",
+ "edisi": 404,
  "pilihan": [
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengevaluasi efektivitas biaya pengobatan HIV menggunakan Dolutegravir versus Efavirenz di fasilitas layanan kesehatan primer di Indonesia. Studi ini sangat relevan bagi pembaca untuk memahami efisiensi anggaran pengobatan antiretroviral nasional.",
+   "kategori": "KEBIJAKAN KESEHATAN",
+   "sejak_edisi": 404
+  },
+  {
+   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
+   "wadah": "Emotion, Space and Society",
+   "doi": "10.1016/j.emospa.2026.101253",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini meneliti emosi masa kanak-kanak perkotaan melalui percakapan tiga generasi di Yogyakarta. Relevan bagi pembaca Indonesia untuk memahami dinamika perubahan sosial, memori kolektif, dan kehidupan keluarga perkotaan lintas generasi.",
+   "kategori": "MASYARAKAT & RUANG",
+   "sejak_edisi": 404
+  },
+  {
+   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103912",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini mengintegrasikan kedalaman titik Curie magnetik dan struktur Moho gravitasi untuk mengevaluasi sistem panas bumi regional di Jawa Tengah. Temuannya penting bagi pengembangan energi terbarukan dan pemetaan potensi panas bumi lokal.",
+   "kategori": "BUMI & ENERGI",
+   "sejak_edisi": 404
+  },
+  {
+   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
+   "wadah": "Geosystems and Geoenvironment",
+   "doi": "10.1016/j.geogeo.2026.100570",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini menyelidiki zona permeabel dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan untuk mendukung eksplorasi energi panas bumi yang aman dan efisien di wilayah vulkanik Indonesia.",
+   "kategori": "BUMI & ENERGI",
+   "sejak_edisi": 404
+  },
+  {
+   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
+   "wadah": "International Journal of Refrigeration",
+   "doi": "10.1016/j.ijrefrig.2026.107223",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini mendesain dan menilai kinerja sistem bubur es berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu. Hasilnya krusial untuk meningkatkan rantai dingin dan mutu hasil tangkapan nelayan pesisir.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 404
+  },
   {
    "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
    "wadah": "Unconventional Resources",
@@ -64,51 +109,6 @@
    "alasan": "Studi ini menganalisis distribusi penggunaan internet produktif di berbagai kabupaten dan kota di seluruh wilayah Indonesia. Temuannya penting untuk memetakan kesenjangan digital dan mengoptimalkan pemanfaatan teknologi informasi bagi ekonomi daerah.",
    "kategori": "MASYARAKAT DIGITAL",
    "sejak_edisi": 403
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini menyelidiki asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah. Studi ini memberikan pemahaman mendalam tentang potensi sumber energi geologis baru yang penting bagi masa depan energi nasional kita.",
-   "kategori": "ALAM & GEOLOGI",
-   "sejak_edisi": 402
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Kajian ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat. Relevan bagi pembaca untuk memahami dinamika perlindungan ekosistem laut dan masyarakat lokal di kawasan timur Indonesia.",
-   "kategori": "KONSERVASI LAUT",
-   "sejak_edisi": 402
-  },
-  {
-   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107326",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati untuk mendukung perencanaan tata ruang laut. Temuannya krusial dalam merumuskan kebijakan mitigasi perubahan iklim pesisir perairan Indonesia.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 402
-  },
-  {
-   "judul": "Evaluation of various soil datasets for SWAT+ hydrological modeling of a tropical upstream catchment: Case study in Bengawan Solo, Indonesia",
-   "wadah": "Journal of Hydrology: Regional Studies",
-   "doi": "10.1016/j.ejrh.2026.104299",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini mengevaluasi berbagai dataset tanah untuk pemodelan hidrologi SWAT+ di hulu Sungai Bengawan Solo. Hasilnya sangat berguna bagi pengelolaan daerah aliran sungai dan mitigasi bencana banjir di Pulau Jawa.",
-   "kategori": "HIDROLOGI LINGKUNGAN",
-   "sejak_edisi": 402
-  },
-  {
-   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107325",
-   "tanggal": "2027-2",
-   "alasan": "Tulisan ini menganalisis ekologi politik kemunduran perikanan skala kecil dan fenomena defisherization di Indonesia. Relevan untuk menyoroti tantangan struktural yang dihadapi nelayan tradisional dalam mempertahankan penghidupan mereka.",
-   "kategori": "SOSIAL & NELAYAN",
-   "sejak_edisi": 402
   }
  ]
 }
