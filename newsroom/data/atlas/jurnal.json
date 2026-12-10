@@ -1,7 +1,52 @@
 {
- "diperbarui": "2026-12-09T06:01:19.643534+00:00",
- "edisi": 404,
+ "diperbarui": "2026-12-10T00:16:10.835094+00:00",
+ "edisi": 405,
  "pilihan": [
+  {
+   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
+   "wadah": "Geoscience Frontiers",
+   "doi": "10.1016/j.gsf.2026.102472",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah, Indonesia. Temuan ini sangat relevan bagi pemahaman potensi energi bersih di wilayah nusantara.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 405
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat, Indonesia. Relevan bagi pengambil kebijakan lingkungan dan perlindungan ekosistem laut lokal.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 405
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini menilai risiko iklim padang lamun dan kerentanan biodiversitas untuk mendukung perencanaan tata ruang laut di Indonesia. Sangat penting bagi mitigasi perubahan iklim pesisir.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 405
+  },
+  {
+   "judul": "Evaluation of various soil datasets for SWAT+ hydrological modeling of a tropical upstream catchment: Case study in Bengawan Solo, Indonesia",
+   "wadah": "Journal of Hydrology: Regional Studies",
+   "doi": "10.1016/j.ejrh.2026.104299",
+   "tanggal": "2027-2",
+   "alasan": "Riset ini mengevaluasi berbagai dataset tanah untuk pemodelan hidrologi di hulu DAS Bengawan Solo, Indonesia. Relevan untuk manajemen sumber daya air dan mitigasi banjir di daerah tropis.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 405
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini membahas ekologi politik kemunduran perikanan skala kecil di Indonesia melalui lensa defisherization. Sangat krusial bagi masa depan nelayan tradisional dan kebijakan perikanan nasional.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 405
+  },
   {
    "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
    "wadah": "Value in Health Regional Issues",
@@ -63,51 +108,6 @@
    "tanggal": "2027-3",
    "alasan": "Penelitian ini mengkaji teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Temuannya sangat penting untuk memantau dampak tata kelola ruang laut terhadap ekosistem pesisir lokal.",
    "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini melakukan peramalan spatiotemporal demam berdarah di Indonesia menggunakan berbagai model spasial untuk keamanan publik. Relevan bagi pembaca untuk memahami pola penyebaran wabah penyakit dan merancang langkah mitigasi yang lebih tepat sasaran.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
-   "wadah": "Environmental Challenges",
-   "doi": "10.1016/j.envc.2026.101736",
-   "tanggal": "2027-3",
-   "alasan": "Kajian ini memodelkan dinamika spasial dan temporal deforestasi serta emisi karbon di Provinsi Riau, Indonesia. Sangat relevan untuk memantau kerusakan hutan regional serta mengevaluasi efektivitas kebijakan lingkungan dalam menekan emisi karbon.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "A village-scale entrepreneurial ecosystem index for sustainable tourism: Construction, weighting and validation with household data from Lake Toba, Indonesia",
-   "wadah": "Environmental and Sustainability Indicators",
-   "doi": "10.1016/j.indic.2026.101660",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini membangun dan memvalidasi indeks ekosistem kewirausahaan desa untuk pariwisata berkelanjutan menggunakan data rumah tangga di Danau Toba. Relevan untuk memandu pengembangan destinasi wisata lokal berbasis pemberdayaan masyarakat.",
-   "kategori": "PARIWISATA & DESA",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
-   "wadah": "Jurnal Ilmiah Multidisiplin",
-   "doi": "10.62282/juilmu.v4i1.90-104",
-   "tanggal": "2027-1-15",
-   "alasan": "Penelitian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan mitigasi bencana bagi pelajar di pesisir Banten. Sangat krusial bagi pembaca di wilayah rawan bencana untuk meningkatkan kesiapsiagaan masyarakat sejak usia dini.",
-   "kategori": "BENCANA & WILAYAH",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
-   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
-   "doi": "10.63447/jimik.v8i1.2215",
-   "tanggal": "2027-1-10",
-   "alasan": "Studi ini menganalisis distribusi penggunaan internet produktif di berbagai kabupaten dan kota di seluruh wilayah Indonesia. Temuannya penting untuk memetakan kesenjangan digital dan mengoptimalkan pemanfaatan teknologi informasi bagi ekonomi daerah.",
-   "kategori": "MASYARAKAT DIGITAL",
    "sejak_edisi": 403
   }
  ]
