@@ -1,7 +1,70 @@
 {
- "diperbarui": "2026-12-10T00:16:10.835094+00:00",
- "edisi": 405,
+ "diperbarui": "2026-12-10T09:53:33.916036+00:00",
+ "edisi": 406,
  "pilihan": [
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini memodelkan peramalan spasial-temporal demam berdarah di Indonesia menggunakan berbagai model komputasi lanjutan. Hasil penelitian memberikan wawasan penting untuk peningkatan mitigasi keselamatan publik di tingkat nasional.",
+   "kategori": "KESEHATAN & BENCANA",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
+   "wadah": "Environmental Challenges",
+   "doi": "10.1016/j.envc.2026.101736",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini memodelkan dinamika deforestasi dan kehilangan karbon secara spasial serta temporal di Provinsi Riau, Indonesia. Topik ini sangat relevan untuk memantau perubahan lingkungan dan kebijakan mitigasi iklim daerah.",
+   "kategori": "ALAM & LINGKUNGAN",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "Problematic internet use and bullying perpetration and victimization among junior high school adolescents in Indonesia: A cross-sectional study",
+   "wadah": "Archives of Psychiatric Nursing",
+   "doi": "10.1016/j.apnu.2026.152282",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini meneliti masalah penggunaan internet yang bermasalah serta perundungan pada remaja SMP di Indonesia melalui pendekatan lintas seksi. Temuannya membantu pemahaman publik mengenai kesejahteraan mental generasi muda lokal.",
+   "kategori": "SOSIAL & MASYARAKAT",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "A village-scale entrepreneurial ecosystem index for sustainable tourism: Construction, weighting and validation with household data from Lake Toba, Indonesia",
+   "wadah": "Environmental and Sustainability Indicators",
+   "doi": "10.1016/j.indic.2026.101660",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini membangun dan memvalidasi indeks ekosistem kewirausahaan desa untuk pariwisata berkelanjutan menggunakan data rumah tangga dari Danau Toba. Hasilnya menawarkan acuan strategis bagi pengembangan destinasi wisata prioritas.",
+   "kategori": "PARIWISATA & EKONOMI",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini mengkaji opsi kebijakan untuk jalur perawatan transisional yang akuntabel antara rumah sakit dan rumah setelah bedah fraktur di Indonesia. Topik ini krusial untuk meningkatkan mutu layanan medis pascaoperasi bagi pasien.",
+   "kategori": "KEBIJAKAN KESEHATAN",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
+   "wadah": "Jurnal Ilmiah Multidisiplin",
+   "doi": "10.62282/juilmu.v4i1.90-104",
+   "tanggal": "2027-1-15",
+   "alasan": "Penelitian ini membahas integrasi sistem peringatan dini ke dalam pendidikan bencana bagi para pelajar di kawasan pesisir Banten, Indonesia. Pendekatan ini relevan untuk memperkuat kesiapsiagaan masyarakat menghadapi risiko bencana.",
+   "kategori": "PENDIDIKAN & BENCANA",
+   "sejak_edisi": 406
+  },
+  {
+   "judul": "Distribusi Penggunaan Internet Produktif di Wilayah Kabupaten/Kota Indonesia",
+   "wadah": "Jurnal Indonesia : Manajemen Informatika dan Komunikasi",
+   "doi": "10.63447/jimik.v8i1.2215",
+   "tanggal": "2027-1-10",
+   "alasan": "Studi ini memetakan distribusi penggunaan internet produktif di berbagai wilayah kabupaten dan kota di Indonesia. Analisis tersebut memberikan gambaran nyata mengenai pemerataan adopsi teknologi informasi di tingkat daerah.",
+   "kategori": "INFRASTRUKTUR DIGITAL",
+   "sejak_edisi": 406
+  },
   {
    "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
    "wadah": "Geoscience Frontiers",
@@ -46,69 +109,6 @@
    "alasan": "Studi ini membahas ekologi politik kemunduran perikanan skala kecil di Indonesia melalui lensa defisherization. Sangat krusial bagi masa depan nelayan tradisional dan kebijakan perikanan nasional.",
    "kategori": "LAUT & PESISIR",
    "sejak_edisi": 405
-  },
-  {
-   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
-   "wadah": "Value in Health Regional Issues",
-   "doi": "10.1016/j.vhri.2026.101676",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengevaluasi efektivitas biaya pengobatan HIV menggunakan Dolutegravir versus Efavirenz di fasilitas layanan kesehatan primer di Indonesia. Studi ini sangat relevan bagi pembaca untuk memahami efisiensi anggaran pengobatan antiretroviral nasional.",
-   "kategori": "KEBIJAKAN KESEHATAN",
-   "sejak_edisi": 404
-  },
-  {
-   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
-   "wadah": "Emotion, Space and Society",
-   "doi": "10.1016/j.emospa.2026.101253",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini meneliti emosi masa kanak-kanak perkotaan melalui percakapan tiga generasi di Yogyakarta. Relevan bagi pembaca Indonesia untuk memahami dinamika perubahan sosial, memori kolektif, dan kehidupan keluarga perkotaan lintas generasi.",
-   "kategori": "MASYARAKAT & RUANG",
-   "sejak_edisi": 404
-  },
-  {
-   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
-   "wadah": "Geothermics",
-   "doi": "10.1016/j.geothermics.2026.103912",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini mengintegrasikan kedalaman titik Curie magnetik dan struktur Moho gravitasi untuk mengevaluasi sistem panas bumi regional di Jawa Tengah. Temuannya penting bagi pengembangan energi terbarukan dan pemetaan potensi panas bumi lokal.",
-   "kategori": "BUMI & ENERGI",
-   "sejak_edisi": 404
-  },
-  {
-   "judul": "Investigating potentially permeable zones in volcanic geothermal system in Solok Selatan regency, Indonesia: A role of inherited structures",
-   "wadah": "Geosystems and Geoenvironment",
-   "doi": "10.1016/j.geogeo.2026.100570",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini menyelidiki zona permeabel dalam sistem panas bumi vulkanik di Kabupaten Solok Selatan dengan peran struktur warisan. Relevan untuk mendukung eksplorasi energi panas bumi yang aman dan efisien di wilayah vulkanik Indonesia.",
-   "kategori": "BUMI & ENERGI",
-   "sejak_edisi": 404
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini mendesain dan menilai kinerja sistem bubur es berbasis air laut untuk perikanan skala kecil tropis dengan studi kasus di Indramayu. Hasilnya krusial untuk meningkatkan rantai dingin dan mutu hasil tangkapan nelayan pesisir.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 404
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Studi ini meneliti hambatan pengembangan panas bumi berbasis cekungan sedimen di Indonesia melalui tinjauan kebijakan naratif. Relevan bagi pembaca untuk memahami transisi energi nasional dan strategi pemanfaatan potensi panas bumi di berbagai wilayah nusantara.",
-   "kategori": "ENERGI & LINGKUNGAN",
-   "sejak_edisi": 403
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengkaji teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Temuannya sangat penting untuk memantau dampak tata kelola ruang laut terhadap ekosistem pesisir lokal.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 403
   }
  ]
 }
