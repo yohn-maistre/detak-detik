@@ -4,8 +4,99 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-04T18:12:59+00:00",
+ "diambil": "2026-12-11T11:01:04+00:00",
  "acara": [
+  {
+   "id": "0825cd64482d",
+   "url": "https://setkab.go.id/presiden-prabowo-luncurkan-perlinsos-digital-perkuat-penyaluran-bansos-tepat-sasaran/",
+   "judul": "Presiden Prabowo Luncurkan Perlinsos Digital, Perkuat Penyaluran Bansos Tepat Sasaran",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-10",
+   "tanggal_terbit": "2026-12-10",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "167d3165bc0d",
+   "url": "https://setkab.go.id/perkuat-hilirisasi-dan-rantai-pasok-global-presiden-prabowo-resmikan-pabrik-baterai-kendaraan-listrik-dan-awali-pembangunan-smelter-hpal/",
+   "judul": "Perkuat Hilirisasi dan Rantai Pasok Global, Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik dan Awali Pembangunan Smelter HPAL",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-09",
+   "tanggal_terbit": "2026-12-09",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "infrastruktur",
+    "luar-negeri",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": "32",
+   "prov_nama": "Jawa Barat"
+  },
+  {
+   "id": "824dc9ce8f11",
+   "url": "https://setkab.go.id/presiden-prabowo-hadiri-wisuda-438-sarjana-ukri-apresiasi-perjuangan-orang-tua/",
+   "judul": "Presiden Prabowo Hadiri Wisuda 438 Sarjana UKRI, Apresiasi Perjuangan Orang Tua",
+   "aktor": "PRESIDEN",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-06",
+   "tanggal_terbit": "2026-12-06",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "cba2522de987",
+   "url": "https://setkab.go.id/presiden-prabowo-bertemu-presiden-sierra-leone-di-bali-bahas-penguatan-kerja-sama-strategis/",
+   "judul": "Presiden Prabowo Bertemu Presiden Sierra Leone di Bali, Bahas Penguatan Kerja Sama Strategis",
+   "aktor": "PRESIDEN",
+   "jenis": "MENERIMA",
+   "tanggal_acara": "2026-12-05",
+   "tanggal_terbit": "2026-12-05",
+   "audiens": null,
+   "topik": [
+    "luar-negeri",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "96c555d07990",
+   "url": "https://setkab.go.id/presiden-prabowo-turun-tangan-langsung-memastikan-persoalan-sampah-berjalan-nyata-di-berbagai-daerah-di-indonesia/",
+   "judul": "Presiden Prabowo Turun Tangan Langsung Memastikan Persoalan Sampah Berjalan Nyata di Berbagai Daerah di Indonesia",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-05",
+   "tanggal_terbit": "2026-12-05",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pangan",
+    "infrastruktur",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "264b970d96c0",
    "url": "https://wapresri.go.id/perkuat-strategi-komunikasi-bpmi-setwapres-gelar-webinar-beyond-the-headlines/",
@@ -16,6 +107,24 @@
    "tanggal_terbit": "2026-12-04",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "eb1ed0fe4134",
+   "url": "https://setkab.go.id/bali-jadi-gerbang-dunia-presiden-prabowo-paparkan-capaian-indonesia-di-new-asia-forum-2026/",
+   "judul": "Bali Jadi Gerbang Dunia, Presiden Prabowo Paparkan Capaian Indonesia di New Asia Forum 2026",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-03",
+   "tanggal_terbit": "2026-12-03",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "energi-sda"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,

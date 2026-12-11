@@ -1,7 +1,79 @@
 {
- "diperbarui": "2026-12-11T02:48:24.956358+00:00",
- "edisi": 407,
+ "diperbarui": "2026-12-11T11:02:06.286240+00:00",
+ "edisi": 408,
  "pilihan": [
+  {
+   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
+   "wadah": "Geoscience Frontiers",
+   "doi": "10.1016/j.gsf.2026.102472",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji asal-usul hidrogen alami di Semenanjung Banggai, Sulawesi Tengah, menggunakan analisis geosciences. Studi semacam ini penting untuk memahami potensi sumber energi bersih baru yang terpendam di dalam bumi Indonesia.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat, Papua. Relevan bagi pembaca untuk memahami dinamika perlindungan ekosistem laut dan pesisir di kawasan timur Indonesia.",
+   "kategori": "BAHARI & KONSERVASI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Connecting Hospital and Home After Fracture Surgery in Indonesia: Policy Options for an Accountable Transitional-Care Pathway",
+   "wadah": "Health Policy and Technology",
+   "doi": "10.1016/j.hlpt.2026.101356",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini membahas opsi kebijakan untuk jalur perawatan transisional yang akuntabel antara rumah sakit dan rumah pasca-operasi fraktur di Indonesia. Relevan bagi tenaga medis dan pembuat kebijakan untuk meningkatkan layanan pasien.",
+   "kategori": "KEBIJAKAN KESEHATAN",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107326",
+   "tanggal": "2027-2",
+   "alasan": "Penelitian ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati guna mendukung perencanaan tata ruang laut di Indonesia. Sangat penting untuk perumusan strategi mitigasi perubahan iklim di wilayah kepulauan.",
+   "kategori": "BAHARI & KONSERVASI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Evaluation of various soil datasets for SWAT+ hydrological modeling of a tropical upstream catchment: Case study in Bengawan Solo, Indonesia",
+   "wadah": "Journal of Hydrology: Regional Studies",
+   "doi": "10.1016/j.ejrh.2026.104299",
+   "tanggal": "2027-2",
+   "alasan": "Kajian ini mengevaluasi berbagai dataset tanah untuk pemodelan hidrologi SWAT+ di daerah tangkapan air hulu Bengawan Solo. Hasilnya berguna bagi pengelolaan sumber daya air dan mitigasi banjir di daerah aliran sungai lokal.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
+   "wadah": "Marine Policy",
+   "doi": "10.1016/j.marpol.2026.107325",
+   "tanggal": "2027-2",
+   "alasan": "Studi ini meneliti ekologi politik dari kemunduran perikanan skala kecil di Indonesia melalui sudut pandang defisherization. Relevan untuk memahami tantangan sosio-ekologis nelayan tradisional serta keberlanjutan sektor perikanan nasional.",
+   "kategori": "BAHARI & KONSERVASI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103912",
+   "tanggal": "2027-2",
+   "alasan": "Makalah ini mengintegrasikan kedalaman titik Curie magnetik dan struktur Moho gravitasi untuk mengevaluasi sistem panas bumi regional di Jawa Tengah. Temuan ini mendukung pengembangan potensi energi terbarukan geothermal di wilayah tersebut.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 408
+  },
+  {
+   "judul": "Knowledge Meets Readiness: Integrating an Early Warning System into Disaster Education for Students in Coastal Banten, Indonesia",
+   "wadah": "Jurnal Ilmiah Multidisiplin",
+   "doi": "10.62282/juilmu.v4i1.90-104",
+   "tanggal": "2027-1-15",
+   "alasan": "Penelitian ini mengintegrasikan sistem peringatan dini ke dalam pendidikan kebencanaan bagi pelajar di wilayah pesisir Banten. Relevan bagi masyarakat sipil untuk meningkatkan kesiapsiagaan menghadapi potensi bencana alam di daerah rawan.",
+   "kategori": "MASYARAKAT & EDUKASI",
+   "sejak_edisi": 408
+  },
   {
    "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
    "wadah": "Unconventional Resources",
@@ -37,78 +109,6 @@
    "alasan": "Artikel ini mengkaji tantangan implementasi CT-scan postmortem pada kasus keracunan metanol di fasilitas kesehatan terbatas di Indonesia. Relevan untuk peningkatan standar prosedur forensik dan penanganan kasus keracunan di rumah sakit lokal.",
    "kategori": "KESEHATAN MASYARAKAT",
    "sejak_edisi": 407
-  },
-  {
-   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
-   "wadah": "Results in Engineering",
-   "doi": "10.1016/j.rineng.2026.114520",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini memetakan multi-bencana banjir dan tsunami menggunakan proses hierarki analitik di Bandara Internasional Yogyakarta. Sangat relevan bagi pembaca untuk memahami mitigasi risiko infrastruktur vital di kawasan rawan bencana.",
-   "kategori": "BENCANA & INFRASTRUKTUR",
-   "sejak_edisi": 407
-  },
-  {
-   "judul": "The emotions of urban childhoods: Three generations in conversation in Yogyakarta, Indonesia",
-   "wadah": "Emotion, Space and Society",
-   "doi": "10.1016/j.emospa.2026.101253",
-   "tanggal": "2027-2",
-   "alasan": "Penelitian ini mengeksplorasi emosi masa kecil perkotaan melalui percakapan tiga generasi di Yogyakarta, Indonesia. Relevan bagi pembaca yang tertarik memahami dinamika perubahan sosial, ruang kota, dan pengalaman hidup keluarga Indonesia.",
-   "kategori": "SOSIAL & BUDAYA",
-   "sejak_edisi": 407
-  },
-  {
-   "judul": "Bottom flow characteristics and bottom sediment mobility at the tidal channel of the Ambon Bay sill of eastern Indonesia under the influence of recently-built bridge structures",
-   "wadah": "Continental Shelf Research",
-   "doi": "10.1016/j.csr.2026.105857",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini meneliti karakteristik arus dasar dan mobilitas sedimen di Teluk Ambon akibat pembangunan struktur jembatan baru. Relevan untuk memahami dampak infrastruktur terhadap oseanografi fisik dan ekosistem perairan laut Indonesia.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 407
-  },
-  {
-   "judul": "Design and model-based performance assessment of a seawater-based ice slurry system for tropical small-scale fisheries: The Indramayu, Indonesia Case",
-   "wadah": "International Journal of Refrigeration",
-   "doi": "10.1016/j.ijrefrig.2026.107223",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini merancang sistem es slur berbasis air laut untuk perikanan skala kecil di Indramayu, Jawa Barat. Relevan bagi pembaca untuk melihat inovasi teknologi pendinginan guna mendukung rantai pasok dan kesejahteraan nelayan lokal.",
-   "kategori": "PERIKANAN & KELAUTAN",
-   "sejak_edisi": 407
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini memodelkan peramalan spasial-temporal demam berdarah di Indonesia menggunakan berbagai model komputasi lanjutan. Hasil penelitian memberikan wawasan penting untuk peningkatan mitigasi keselamatan publik di tingkat nasional.",
-   "kategori": "KESEHATAN & BENCANA",
-   "sejak_edisi": 406
-  },
-  {
-   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
-   "wadah": "Environmental Challenges",
-   "doi": "10.1016/j.envc.2026.101736",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini memodelkan dinamika deforestasi dan kehilangan karbon secara spasial serta temporal di Provinsi Riau, Indonesia. Topik ini sangat relevan untuk memantau perubahan lingkungan dan kebijakan mitigasi iklim daerah.",
-   "kategori": "ALAM & LINGKUNGAN",
-   "sejak_edisi": 406
-  },
-  {
-   "judul": "Problematic internet use and bullying perpetration and victimization among junior high school adolescents in Indonesia: A cross-sectional study",
-   "wadah": "Archives of Psychiatric Nursing",
-   "doi": "10.1016/j.apnu.2026.152282",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini meneliti masalah penggunaan internet yang bermasalah serta perundungan pada remaja SMP di Indonesia melalui pendekatan lintas seksi. Temuannya membantu pemahaman publik mengenai kesejahteraan mental generasi muda lokal.",
-   "kategori": "SOSIAL & MASYARAKAT",
-   "sejak_edisi": 406
-  },
-  {
-   "judul": "A village-scale entrepreneurial ecosystem index for sustainable tourism: Construction, weighting and validation with household data from Lake Toba, Indonesia",
-   "wadah": "Environmental and Sustainability Indicators",
-   "doi": "10.1016/j.indic.2026.101660",
-   "tanggal": "2027-2",
-   "alasan": "Studi ini membangun dan memvalidasi indeks ekosistem kewirausahaan desa untuk pariwisata berkelanjutan menggunakan data rumah tangga dari Danau Toba. Hasilnya menawarkan acuan strategis bagi pengembangan destinasi wisata prioritas.",
-   "kategori": "PARIWISATA & EKONOMI",
-   "sejak_edisi": 406
   }
  ]
 }
