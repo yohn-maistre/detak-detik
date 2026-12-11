@@ -9,8 +9,39 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-10T10:06:20+00:00",
+ "diambil": "2026-12-11T03:11:18+00:00",
  "baris": [
+  {
+   "id": "1764a63fe68d",
+   "url": "https://www.kemhan.go.id/2026/12/11/perkuat-tata-kelola-dan-akuntabilitas-keuangan-negara-dalam-rakornas-pnbp-2026.html",
+   "judul": "Perkuat Tata Kelola dan Akuntabilitas Keuangan Negara dalam Rakornas PNBP 2026",
+   "ringkas": "Jakarta – lnspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) RI, Letjen TNI Rui F.G.P. Duarte, menghadiri Rapat Koordinasi Nasional (Rakornas) Penerimaan...",
+   "tanggal": "2026-12-11",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "5a1b4707c299",
+   "url": "https://www.kemhan.go.id/2026/12/11/tiga-satuan-kerja-kemhan-raih-predikat-wbk-tahun-2026.html",
+   "judul": "Tiga Satuan Kerja Kemhan Raih Predikat WBK Tahun 2026",
+   "ringkas": "Jakarta – Direktorat Kerja Sama Internasional Pertahanan Ditjen Strahan Kemhan, Direktorat Perencanaan Program dan Anggaran Ditjen Renhan Kemhan, serta Pusat...",
+   "tanggal": "2026-12-11",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1b8a020ce9b3",
+   "url": "https://pks.id/content/jelang-pemilihan-wapres-legislator-pks-sebaiknya-musyawarah-mufakat-namun-siap-jika-harus-voting",
+   "judul": "Jelang Pemilihan Wapres, Legislator PKS: Sebaiknya Musyawarah Mufakat, Namun Siap Jika Harus Voting",
+   "ringkas": "Anggota Majelis Permusyawaratan Rakyat (MPR) RI dari Fraksi Partai Keadilan Sejahtera (PKS), Habib Aboe Bakar Alhabsyi, mengonfirmasi telah menerima undangan resmi untuk menghadiri Sidang Paripurna MPR RI dengan agenda pemilihan Wakil Presiden pendamping Presiden Prabowo Subianto",
+   "tanggal": "2026-12-11",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
   {
    "id": "9fa387c567f9",
    "url": "https://www.kemhan.go.id/2026/12/10/menhan-ri-dan-qatar-perkuat-kerja-sama-pertahanan-buka-peluang-pendidikan-bagi-prajurit-tni.html",
@@ -46,6 +77,66 @@
    "url": "https://www.kemhan.go.id/2026/12/10/menhan-sjafrie-kunjungi-peleng-di-belarus-dorong-penguatan-teknologi-dan-kemandirian-industri-pertahanan.html",
    "judul": "Menhan Sjafrie Kunjungi Peleng di Belarus, Dorong Penguatan Teknologi dan Kemandirian Industri Pertahanan",
    "ringkas": "Minsk, Belarus – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin melaksanakan kunjungan kerja ke Peleng, perusahaan teknologi strategis Belarus...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "0cf0d5fcb271",
+   "url": "https://www.kemhan.go.id/2026/12/11/wamenhan-i-terima-kunjungan-duta-besar-tiongkok-perkuat-komunikasi-dan-kerja-sama-bilateral.html",
+   "judul": "Wamenhan I Terima Kunjungan Duta Besar Tiongkok, Perkuat Komunikasi dan Kerja Sama Bilateral",
+   "ringkas": "Jakarta – Wamenhan I RI menerima kunjungan Duta Besar Republik Rakyat Tiongkok untuk Indonesia, H.E. Wang Lutong, di Ruang Tamu...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "dee5bb9bf5cc",
+   "url": "https://www.kemhan.go.id/2026/12/11/plt-sekjen-kemhan-resmi-buka-rapat-evaluasi-nasional-pembinaan-kesadaran-bela-negara-tahun-2026.html",
+   "judul": "Plt. Sekjen Kemhan Resmi Buka Rapat Evaluasi Nasional Pembinaan Kesadaran Bela Negara Tahun 2026",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema secara resmi membuka Rapat Evaluasi...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "26bae3ae4142",
+   "url": "https://www.kemhan.go.id/2026/12/11/plt-sekjen-kemhan-tinjau-rencana-pembangunan-makorem-051-wijayakarta-di-cijantung.html",
+   "judul": "Plt. Sekjen Kemhan Tinjau Rencana Pembangunan Makorem 051/Wijayakarta di Cijantung",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema meninjau rencana pembangunan Makorem 051/Wijayakarta...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "f64c8e15f849",
+   "url": "https://www.kemhan.go.id/2026/12/10/plt-sekjen-kemhan-tinjau-pelaksanaan-diklat-bela-negara-sppi-kdkmp-di-rindam-jaya.html",
+   "judul": "Plt. Sekjen Kemhan Tinjau Pelaksanaan Diklat Bela Negara SPPI KDKMP di Rindam Jaya",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema meninjau pelaksanaan Pendidikan dan Latihan...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "d6ec9f99ec1b",
+   "url": "https://www.kemhan.go.id/2026/12/10/kapuskod-baloghan-kemhan-tutup-pertandingan-tenis-beregu-dalam-rangka-hari-bela-negara-tahun-2026.html",
+   "judul": "Kapuskod Baloghan Kemhan Tutup Pertandingan Tenis Beregu dalam Rangka Hari Bela Negara Tahun 2026",
+   "ringkas": "Jakarta – Kepala Pusat Kodifikasi (Kapuskod) Badan Logistik Pertahanan (Baloghan) Kementerian Pertahanan RI, Laksamana Pertama TNI Andriawan Sitindaon, secara resmi...",
+   "tanggal": "2026-12-10",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "fca2537016b1",
+   "url": "https://www.kemhan.go.id/2026/12/10/kemhan-ri-raih-penghargaan-parahita-ekapraya-2026-kategori-madya.html",
+   "judul": "Kemhan RI Raih Penghargaan Parahita Ekapraya 2026 Kategori Madya",
+   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) meraih Penghargaan Parahita Ekapraya (PPE) Tahun 2026 kategori Madya untuk kementerian/lembaga. Penghargaan...",
    "tanggal": "2026-12-10",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
@@ -94,6 +185,16 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
+  },
+  {
+   "id": "48c53bc01dea",
+   "url": "https://tniad.mil.id/tni-ad-raih-be-award-2026-sebagai-mitra-kolaborasi-terbaik-dari-bssn/",
+   "judul": "TNI AD Raih Be Award 2026 sebagai Mitra Kolaborasi Terbaik dari BSSN",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menerima penghargaan Be Award 2026 dari Badan Siber dan Sandi Negara (BSSN) dalam kategori Mitra Kolaborasi Terbaik. Penghargaan ini merupakan bentuk apresiasi atas kontribusi...",
+   "tanggal": "2026-12-10",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "f561128c7a3d",
@@ -2371,17 +2472,6 @@
    "partai": "pks"
   },
   {
-   "id": "fb31f4403ac7",
-   "url": "https://pks.id/content/skdp-pks-ntb-momentum-penguatan-ideologi-eksistensi-dan-pemenangan-partai-yang-melayani-dan-berdampak",
-   "judul": "SKDP PKS NTB: Momentum Penguatan Ideologi, Eksistensi dan Pemenangan Partai yang Melayani dan Berdampak",
-   "ringkas": "Kegiatan ini diikuti jajaran Dewan Pimpinan Tingkat Wilayah (DPTW) PKS NTB, Dewan Pimpinan Tingkat Daerah (DPTD) se-Nusa Tenggara Barat, serta Anggota Pelopor PKS NTB.",
-   "tanggal": "2026-11-28",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
    "id": "1ce7f6fd25f4",
    "url": "https://www.kemhan.go.id/2026/11/27/kemhan-ri-gelar-dicm-ke-13-indonesia-turkiye-perkuat-kerja-sama-industri-pertahanan-kedua-negara.html",
    "judul": "Kemhan RI Gelar DICM ke-13 Indonesia–Türkiye, Perkuat Kerja Sama Industri Pertahanan Kedua Negara",
@@ -2632,26 +2722,6 @@
    "cabang": "aparat"
   },
   {
-   "id": "fc3adbf0b2e9",
-   "url": "https://www.kemhan.go.id/2026/11/21/menhan-ri-terima-dubes-republik-federal-jerman-perkuat-kemitraan-strategis-di-bidang-pertahanan.html",
-   "judul": "Menhan RI Terima Dubes Republik Federal Jerman, Perkuat Kemitraan Strategis di Bidang Pertahanan",
-   "ringkas": "Jakarta – Menteri Pertahanan RI Sjafrie Sjamsoeddin menerima kunjungan kehormatan Duta Besar Republik Federal Jerman untuk Indonesia, H.E. Ralf Beste,...",
-   "tanggal": "2026-11-21",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "e5a3f9fd3d80",
-   "url": "https://www.kemhan.go.id/2026/11/21/wamenhan-ri-jenderal-tni-richard-bersama-satgas-pkh-tertibkan-dua-perusahaan-pelanggar-pemanfaatan-kawasan-hutan-di-riau.html",
-   "judul": "Wamenhan RI Jenderal TNI Richard Bersama Satgas PKH Tertibkan Dua Perusahaan Pelanggar Pemanfaatan Kawasan Hutan di Riau",
-   "ringkas": "Riau – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon,...",
-   "tanggal": "2026-11-21",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "34d4f97189bc",
    "url": "https://tniad.mil.id/dua-perwira-tni-ad-ukir-prestasi-gemilang-di-joint-and-combined-warfighting-school-amerika-serikat/",
    "judul": "Dua Perwira TNI AD Ukir Prestasi Gemilang di Joint and Combined Warfighting School Amerika Serikat",
@@ -2659,66 +2729,6 @@
    "tanggal": "2026-11-21",
    "kanal": "tniad",
    "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "0c8ca7c65bbf",
-   "url": "https://www.kemhan.go.id/2026/11/20/misa-hari-pahlawan-2026-umat-katolik-kemhan-tni-dan-polri-teguhkan-integritas-dan-semangat-pengabdian.html",
-   "judul": "Misa Hari Pahlawan 2026, Umat Katolik Kemhan, TNI, dan Polri Teguhkan Integritas dan Semangat Pengabdian",
-   "ringkas": "Jakarta – Umat Katolik di Kemhan, TNI, dan Polri menggelar Misa Peringatan Hari Pahlawan 2026 di Gereja Ratu Rosari, Jagakarsa,...",
-   "tanggal": "2026-11-20",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "7b6b0499536f",
-   "url": "https://www.kemhan.go.id/2026/11/20/buka-diklat-sppi-kdkmp-batch-2-ta-2026-kemhan-siapkan-sdm-unggul-untuk-perkuat-ekonomi-kerakyatan.html",
-   "judul": "Buka Diklat SPPI-KDKMP Batch 2 TA 2026, Kemhan Siapkan SDM Unggul untuk Perkuat Ekonomi Kerakyatan",
-   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) menggelar Upacara Pembukaan Pendidikan dan Pelatihan Sarjana Penggerak Pembangunan Indonesia (SPPI) Koperasi...",
-   "tanggal": "2026-11-20",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "e6d9d9792f41",
-   "url": "https://www.kemhan.go.id/2026/11/20/menhan-sjafrie-apresiasi-semangat-juang-prajurit-muda-btp-29-mekongga-dan-yonif-tp-869-taawu.html",
-   "judul": "Menhan Sjafrie Apresiasi Semangat Juang Prajurit Muda BTP 29/Mekongga dan Yonif TP 869/Taawu",
-   "ringkas": "Kolaka, Sulteng – Menteri Pertahanan RI Sjafrie Sjamsoeddin melaksanakan kunjungan kerja ke Brigif TP 29/Mekongga dan Yonif TP 869/Taawu sekaligus...",
-   "tanggal": "2026-11-20",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "fb2a5859960b",
-   "url": "https://www.kemhan.go.id/2026/11/19/wamenhan-richard-hadiri-diklatnassus-bpp-hipmi-bahas-ketahanan-ekonomi-sebagai-pilar-ketahanan-nasional.html",
-   "judul": "Wamenhan Richard Hadiri Diklatnassus BPP HIPMI, Bahas Ketahanan Ekonomi sebagai Pilar Ketahanan Nasional",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Strategi, Doktrin, dan Pembangunan Kekuatan, Jenderal TNI Richard T.H. Tampubolon...",
-   "tanggal": "2026-11-19",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "aa978d97a760",
-   "url": "https://www.kemhan.go.id/2026/11/19/kemhan-susun-instrumen-adaptasi-karier-prajurit-untuk-perkuat-manajemen-talenta-kemhan.html",
-   "judul": "Kemhan Susun Instrumen Adaptasi Karier Prajurit untuk Perkuat Manajemen Talenta Kemhan",
-   "ringkas": "Jakarta – Kementerian Pertahanan melalui Badan Pengembangan Sumber Daya Manusia Pertahanan (BPSDM Han) Kemhan menyelenggarakan Sarasehan Penyusunan Instrumen Awal Adaptasi...",
-   "tanggal": "2026-11-19",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "96325f5b19e2",
-   "url": "https://www.kemhan.go.id/2026/11/19/penasihat-dwp-kemhan-dorong-wanita-tni-tangguh-beretika-dan-terampil.html",
-   "judul": "Penasihat DWP Kemhan Dorong Wanita TNI Tangguh, Beretika, dan Terampil",
-   "ringkas": "Jakarta – Penasihat Dharma Wanita Persatuan Kementerian Pertahanan (DWP Kemhan), Ibu Etty Sjafrie Sjamsoeddin memberikan pengarahan kepada Wanita TNI Kemhan...",
-   "tanggal": "2026-11-19",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
    "cabang": "aparat"
   },
   {
@@ -3640,16 +3650,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "1011946ac42b",
-   "url": "https://tniad.mil.id/334899-2/",
-   "judul": "Tinjau Jembatan Gantung Garuda di OKU, Kasad: TNI Harus Jadi Solusi Kesulitan Rakyat!",
-   "ringkas": "OKU, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Maruli Simanjuntak, M.Sc., menegaskan bahwa TNI harus hadir dan menjadi solusi atas kesulitan yang dihadapi masyarakat. Pesan tersebut disampaikan saat...",
-   "tanggal": "2026-08-29",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "118bf2462bbb",
