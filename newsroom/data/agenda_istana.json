@@ -4,14 +4,29 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-12T02:40:47+00:00",
+ "diambil": "2026-12-12T11:19:39+00:00",
  "acara": [
+  {
+   "id": "91de5acfb9d9",
+   "url": "https://wapresri.go.id/papua-jadi-prioritas-wapres-amran-siap-kunjungi-wamena/",
+   "judul": "Papua Jadi Prioritas, Wapres Amran Siap Kunjungi Wamena",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-12",
+   "tanggal_terbit": "2026-12-12",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "6598697acf08",
    "url": "https://wapresri.go.id/lepas-keberangkatan-presiden-ke-ktt-g20/",
-   "judul": "Lepas Keberangkatan Presiden ke KTT G20",
-   "aktor": "PRESIDEN",
-   "jenis": "LAINNYA",
+   "judul": "Usai Sidang Kabinet Paripurna, Wapres Amran Lepas Keberangkatan Presiden ke KTT G20",
+   "aktor": "WAPRES",
+   "jenis": "SIDANG KABINET",
    "tanggal_acara": "2026-12-11",
    "tanggal_terbit": "2026-12-11",
    "audiens": null,

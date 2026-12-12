@@ -1,0 +1,121 @@
+{
+ "edisi": 410,
+ "terbit": "2026-12-12T11:19:07.085789+00:00",
+ "sesi": "petang",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-410-01",
+   "judul": "Amran Sulaiman dilantik menjadi wakil presiden yang baru, seperti apa tantangannya mengurus Papua?",
+   "skor": 45
+  },
+  {
+   "id": "klp-410-02",
+   "judul": "Dittipidnarkoba Bareskrim Polri Turut Amankan Seorang WNA Jejaring Bandar Faturahman alias Bad Boy",
+   "skor": 25
+  },
+  {
+   "id": "klp-410-03",
+   "judul": "Demo Hari HAM di Jakarta hingga Papua – 'Kami bukan piknik, kami mau didengar'",
+   "skor": 16
+  },
+  {
+   "id": "klp-410-04",
+   "judul": "Dukung Pengamanan Nataru, Senkom Mitra Polri Jatim Siapkan Anggota hingga Tingkat Desa",
+   "skor": 16
+  },
+  {
+   "id": "klp-410-05",
+   "judul": "Detik-Detik Terakhir Punch, Petugas Berbisik Menyemangati agar Monyet Viral Itu Terus Bertahan",
+   "skor": 14
+  },
+  {
+   "id": "klp-410-06",
+   "judul": "Mantan Ketua MA Muhammad Syarifuddin Meninggal Dunia, Jenazah Disemayamkan di Gedung MA",
+   "skor": 14
+  },
+  {
+   "id": "klp-410-07",
+   "judul": "Prediksi Skor Borussia Monchengladbach vs Eintracht Frankfurt: Misi Berat Kevin Diks Hadang Tim Tamu",
+   "skor": 12
+  },
+  {
+   "id": "klp-410-08",
+   "judul": "Tersandung Kasus UU ITE, Ini Alasan Polisi Tangguhkan Penahanan Bos Pertamina Hulu Energi",
+   "skor": 12
+  },
+  {
+   "id": "klp-410-09",
+   "judul": "Bakom RI Tegaskan Peran Negara Jaga Mekanisme Pasar Bekerja Adil & Sehat",
+   "skor": 11
+  },
+  {
+   "id": "klp-410-10",
+   "judul": "Jumat Keliling, Kapolres Kepulauan Seribu Ingatkan Bahaya Hoaks, Judol hingga Narkoba",
+   "skor": 10
+  },
+  {
+   "id": "klp-410-11",
+   "judul": "MPA Ungkap Tren Streaming di Indonesia, Jumlah Pelanggan Bakal Tembus 30 Juta",
+   "skor": 9
+  },
+  {
+   "id": "klp-410-12",
+   "judul": "Prabowo Sebut Kasus Keracunan MBG Turun Drastis Usai Listyo Sigit Ditangkap",
+   "skor": 9
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}
