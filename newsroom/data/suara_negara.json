@@ -9,7 +9,7 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-14T01:41:37+00:00",
+ "diambil": "2026-12-14T09:47:57+00:00",
  "baris": [
   {
    "id": "4aed78b96732",
@@ -32,26 +32,157 @@
    "cabang": "aparat"
   },
   {
-   "id": "2298802c7e5f",
-   "url": "https://pks.id/content/tiga-pilar-platform-pks-membangun-masyarakat-berdaya-ekonomi-berkeadilan-dan-politik-berkeadaban",
-   "judul": "Tiga Pilar Platform PKS: Membangun Masyarakat Berdaya, Ekonomi Berkeadilan, dan Politik Berkeadaban",
-   "ringkas": "\"Platform partai bukan sekadar dokumen yang memuat visi dan agenda kebijakan, melainkan arah perjuangan yang harus dipahami, diinternalisasi, dan diwujudkan dalam kerja nyata. Kekuatan partai tidak hanya diukur dari capaian elektoral, tetapi juga dari kualitas gagasan, konsistens",
-   "tanggal": "2026-12-13",
+   "id": "7c11057efebe",
+   "url": "https://www.kemhan.go.id/2026/12/14/jelajah-malam-dan-api-semangat-cinta-tanah-air-perkuat-kesiapsiagaan-dan-integritas-awak-media.html",
+   "judul": "Jelajah Malam dan Api Semangat Cinta Tanah Air, Perkuat Kesiapsiagaan dan Integritas Awak Media",
+   "ringkas": "Bogor – Rangkaian Pembekalan Awak Media tentang Prosedur Kedaruratan Media Nasional hari kedua ditutup dengan kegiatan Jelajah Malam dan Api...",
+   "tanggal": "2026-12-14",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "48b13668e667",
+   "url": "https://pks.id/content/legislator-pks-minta-presiden-segera-tunjuk-mentan-definitif-demi-jaga-swasembada-dan-kesejahteraan-petani",
+   "judul": "Legislator PKS Minta Presiden Segera Tunjuk Mentan Definitif Demi Jaga Swasembada dan Kesejahteraan Petani",
+   "ringkas": "Anggota Komisi IV DPR RI Fraksi PKS, Riyono, mendorong Presiden Prabowo Subianto segera menunjuk Menteri Pertanian (Mentan) definitif menyusul dilantiknya Andi Amran Sulaiman sebagai Wakil Presiden RI. Ia menekankan pentingnya menjaga keberlanjutan program strategis pertanian, me",
+   "tanggal": "2026-12-14",
    "kanal": "pks",
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
   },
   {
-   "id": "8873db980116",
-   "url": "https://pks.id/content/skdp-pks-jakarta-timur-memahami-ruh-ad-art-mengokohkan-ideologi-dan-arah-perjuangan-pks",
-   "judul": "SKDP PKS Jakarta Timur: Memahami Ruh AD ART, Mengokohkan Ideologi dan Arah Perjuangan PKS",
-   "ringkas": "“AD ART jangan hanya dibaca sebagai kumpulan pasal dan ketentuan organisasi. Di dalamnya terdapat ruh perjuangan, identitas, nilai, dan arah pengabdian partai. Memahami AD ART berarti memahami jati diri PKS, menjaga konsistensi perjuangan, serta memastikan seluruh aktivitas organ",
-   "tanggal": "2026-12-13",
+   "id": "9b3eb53f0092",
+   "url": "https://pks.id/content/legislator-pks-apresiasi-operasi-gabungan-tangkap-bandar-narkoba-maboy-sinergi-aparat-harus-terus-diperkuat",
+   "judul": "Legislator PKS Apresiasi Operasi Gabungan Tangkap Bandar Narkoba Maboy, Sinergi Aparat Harus Terus Diperkuat",
+   "ringkas": "Anggota Komisi III DPR RI Fraksi PKS, Adang Daradjatun, mengapresiasi keberhasilan operasi gabungan yang dilakukan Bareskrim Polri bersama Badan Narkotika Nasional (BNN), Direktorat Jenderal Bea dan Cukai, serta Kementerian Imigrasi dan Pemasyarakatan dalam menangkap Faturrahman ",
+   "tanggal": "2026-12-14",
    "kanal": "pks",
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
+  },
+  {
+   "id": "273bf482a80f",
+   "url": "https://pks.id/content/perijove-terdeteksi-di-malaysia-pks-minta-indonesia-perkuat-kewaspadaan-covid-19",
+   "judul": "Perijove Terdeteksi di Malaysia, PKS Minta Indonesia Perkuat Kewaspadaan COVID-19",
+   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani, meminta pemerintah memperkuat kewaspadaan dan pengawasan terhadap perkembangan subvarian baru COVID-19 PJ.2.1 atau Perijove. Hal ini menyusul konfirmasi Kementerian Kesehatan Malaysia mengenai temuan subvarian tersebut di negaranya.",
+   "tanggal": "2026-12-14",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "e85baf7e3473",
+   "url": "https://gerindra.id/2026/12/14/dpd-gerindra-aceh-turun-langsung-bantu-korban-banjir-dan-longsor-di-bener-meriah/",
+   "judul": "DPD Gerindra Aceh Turun Langsung Bantu Korban Banjir dan Longsor di Bener Meriah",
+   "ringkas": "Ketua DPD Partai Gerindra Aceh sekaligus Wakil Gubernur Aceh, H. Fadhlullah (Dek Fadh), bersama Kapolda Aceh Irjen Pol. Ruddi Setiawan turun langsung meninjau kondisi masyarakat terdampak banjir bandang dan tanah longsor di Kabupaten Bener Meriah, Selasa (8/12/2026). Dalam kunjun",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "e2b4123e80a1",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-percepat-transformasi-bumn-targetkan-hanya-70-perusahaan-tersisa-pada-agustus-2027/",
+   "judul": "Presiden Prabowo Percepat Transformasi BUMN, Targetkan Hanya 70 Perusahaan Tersisa pada Agustus 2027",
+   "ringkas": "Presiden Republik Indonesia, Prabowo Subianto, menegaskan komitmen pemerintah untuk mempercepat transformasi Badan Usaha Milik Negara (BUMN) melalui perampingan jumlah perusahaan. Selain itu, pemerintah juga akan memperluas keterlibatan sektor swasta dalam pembangunan nasional. “",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "05a3c0d88c2b",
+   "url": "https://gerindra.id/2026/12/14/tekan-pemborosan-dan-korupsi-presiden-prabowo-siapkan-sistem-pengadaan-berbasis-digital-dan-ai/",
+   "judul": "Tekan Pemborosan dan Korupsi, Presiden Prabowo Siapkan Sistem Pengadaan Berbasis Digital dan AI",
+   "ringkas": "Presiden Prabowo Subianto menegaskan komitmen pemerintah untuk mewujudkan tata kelola pemerintahan yang bersih, transparan, dan efisien melalui pemanfaatan teknologi digital dan kecerdasan buatan (artificial intelligence/AI). Salah satu langkah yang tengah disiapkan adalah pemben",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "1a239bc0d57c",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-kantongi-komitmen-investasi-di-atas-usd300-miliar-hilirisasi-dipercepat-jadi-10-tahun/",
+   "judul": "Presiden Prabowo Kantongi Komitmen Investasi di Atas USD300 Miliar, Hilirisasi Dipercepat Jadi 10 Tahun",
+   "ringkas": "Presiden Prabowo Subianto mengungkapkan bahwa Indonesia telah mengantongi komitmen investasi lebih dari USD300 miliar atau setara Rp5.500 triliun melalui sejumlah forum internasional. Capaian tersebut membuka peluang bagi pemerintah untuk mempercepat pelaksanaan program hilirisas",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "8713ec959e66",
+   "url": "https://gerindra.id/2026/12/14/perdagangan-indonesia-as-tumbuh-20-persen-presiden-prabowo-apresiasi-kemitraan-ekonomi-kedua-negara/",
+   "judul": "Perdagangan Indonesia-AS Tumbuh 20 Persen, Presiden Prabowo Apresiasi Kemitraan Ekonomi Kedua Negara.",
+   "ringkas": "Presiden Republik Indonesia, Prabowo Subianto, mengapresiasi perkembangan positif hubungan perdagangan dan kerja sama ekonomi antara Indonesia dan Amerika Serikat (AS). Hal tersebut disampaikan Kepala Negara saat menghadiri Indonesia-US CEO Forum 2026 di Miami, Florida, AS, Mingg",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "c158390d71ec",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-saksikan-tujuh-kesepakatan-bisnis-ri-as-senilai-rp6256-triliun/",
+   "judul": "Presiden Prabowo Saksikan Tujuh Kesepakatan Bisnis RI-AS Senilai Rp62,56 Triliun",
+   "ringkas": "Indonesia dan Amerika Serikat (AS) memperkuat kemitraan ekonomi bilateral melalui tujuh kesepakatan kerja sama strategis senilai USD3,4 miliar atau sekitar Rp62,56 triliun. Kesepakatan tersebut mencakup sejumlah sektor prioritas, mulai dari energi, pengembangan sumber daya manusi",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "a134c5b28d4a",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-tiba-di-amerika-serikat-bawa-kepentingan-indonesia-ke-ktt-g20/",
+   "judul": "Presiden Prabowo Tiba di Amerika Serikat, Bawa Kepentingan Indonesia ke KTT G20",
+   "ringkas": "Presiden Republik Indonesia, Prabowo Subianto, bersama rombongan terbatas tiba di Miami International Airport, Miami, Florida, Amerika Serikat, Sabtu (12/12/2026). Kedatangan Presiden dalam rangka menghadiri Konferensi Tingkat Tinggi (KTT) G20 yang dijadwalkan berlangsung pada 14",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "9d2cdd7a5c6c",
+   "url": "https://gerindra.id/2026/12/14/usai-pimpin-sidang-kabinet-presiden-prabowo-bertolak-ke-as-hadiri-ktt-g20/",
+   "judul": "Usai Pimpin Sidang Kabinet, Presiden Prabowo Bertolak ke AS Hadiri KTT G20",
+   "ringkas": "Presiden Prabowo Subianto bertolak menuju Miami, Florida, Amerika Serikat, pada Jumat (11/12/2026) untuk menghadiri Konferensi Tingkat Tinggi (KTT) G20. Presiden bersama rombongan terbatas lepas landas dari Pangkalan TNI AU Halim Perdanakusuma, Jakarta. Keberangkatan tersebut dil",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "38fa52c7b3be",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-paparkan-capaian-dua-tahun-pemerintahan-swasembada-pangan-hingga-54-juta-lapangan-kerja/",
+   "judul": "Presiden Prabowo Paparkan Capaian Dua Tahun Pemerintahan, Swasembada Pangan hingga 5,4 Juta Lapangan Kerja",
+   "ringkas": "Presiden Prabowo Subianto memaparkan sejumlah capaian dua tahun pemerintahan Kabinet Merah Putih dalam Sidang Kabinet Paripurna di Istana Negara, Jakarta, Jumat (11/12/2026). Di sektor pangan, Presiden menyebut Indonesia berhasil mencapai swasembada delapan komoditas pangan, lebi",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "77ee3a286128",
+   "url": "https://gerindra.id/2026/12/14/presiden-prabowo-paparkan-capaian-ekonomi-investasi-rp1-539-triliun-dividen-bumn-rp260-triliun/",
+   "judul": "Presiden Prabowo Paparkan Capaian Ekonomi: Investasi Rp1.539 Triliun, Dividen BUMN Rp260 Triliun",
+   "ringkas": "Presiden Prabowo Subianto memaparkan sejumlah capaian ekonomi nasional dan perkembangan program strategis pemerintah dalam Sidang Kabinet Paripurna di Istana Negara, Jakarta, Jumat (11/12/2026). Presiden menyebut perekonomian Indonesia tetap terjaga di tengah berbagai tantangan g",
+   "tanggal": "2026-12-14",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
   },
   {
    "id": "97146fe8d1ce",
@@ -94,6 +225,28 @@
    "cabang": "aparat"
   },
   {
+   "id": "2298802c7e5f",
+   "url": "https://pks.id/content/tiga-pilar-platform-pks-membangun-masyarakat-berdaya-ekonomi-berkeadilan-dan-politik-berkeadaban",
+   "judul": "Tiga Pilar Platform PKS: Membangun Masyarakat Berdaya, Ekonomi Berkeadilan, dan Politik Berkeadaban",
+   "ringkas": "\"Platform partai bukan sekadar dokumen yang memuat visi dan agenda kebijakan, melainkan arah perjuangan yang harus dipahami, diinternalisasi, dan diwujudkan dalam kerja nyata. Kekuatan partai tidak hanya diukur dari capaian elektoral, tetapi juga dari kualitas gagasan, konsistens",
+   "tanggal": "2026-12-13",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "8873db980116",
+   "url": "https://pks.id/content/skdp-pks-jakarta-timur-memahami-ruh-ad-art-mengokohkan-ideologi-dan-arah-perjuangan-pks",
+   "judul": "SKDP PKS Jakarta Timur: Memahami Ruh AD ART, Mengokohkan Ideologi dan Arah Perjuangan PKS",
+   "ringkas": "“AD ART jangan hanya dibaca sebagai kumpulan pasal dan ketentuan organisasi. Di dalamnya terdapat ruh perjuangan, identitas, nilai, dan arah pengabdian partai. Memahami AD ART berarti memahami jati diri PKS, menjaga konsistensi perjuangan, serta memastikan seluruh aktivitas organ",
+   "tanggal": "2026-12-13",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
    "id": "23bb9d9bc75c",
    "url": "https://tniad.mil.id/yonif-tp-942-mengawal-negeri/",
    "judul": "Yonif TP 942 Mengawal Negeri",
@@ -102,17 +255,6 @@
    "kanal": "tniad",
    "lembaga": "TNI AD",
    "cabang": "aparat"
-  },
-  {
-   "id": "c44d7be1b4bb",
-   "url": "https://pks.id/content/membaca-arah-platform-sosial-budaya-pks",
-   "judul": "Membaca Arah Platform Sosial Budaya PKS",
-   "ringkas": null,
-   "tanggal": "2026-12-12",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
   },
   {
    "id": "ce2c99d2b855",
@@ -165,26 +307,15 @@
    "cabang": "aparat"
   },
   {
-   "id": "992a05509b80",
-   "url": "https://gerindra.id/2026/12/12/wujudkan-perintah-prabowo-layanan-kemanusiaan-dpp-partai-gerindra-rutin-hadirkan-pengobatan-gratis-bagi-warga/",
-   "judul": "Wujudkan Perintah Prabowo, Layanan Kemanusiaan DPP Partai Gerindra Rutin Hadirkan Pengobatan Gratis bagi Warga",
-   "ringkas": "Sebagai bentuk nyata implementasi arahan Ketua Umum Partai Gerindra, Prabowo Subianto, tim Layanan Kemanusiaan DPP Partai Gerindra terus memperkuat komitmennya dalam melayani masyarakat melalui aksi sosial rutin berupa pengobatan gratis dan pembagian paket bantuan sembako Kegiata",
+   "id": "c44d7be1b4bb",
+   "url": "https://pks.id/content/membaca-arah-platform-sosial-budaya-pks",
+   "judul": "Membaca Arah Platform Sosial Budaya PKS",
+   "ringkas": null,
    "tanggal": "2026-12-12",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
+   "kanal": "pks",
+   "lembaga": "PKS",
    "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "21813c58bdaf",
-   "url": "https://gerindra.id/2026/12/12/andre-rosiade-sigap-bantu-warga-terdampak-banjir-dan-longsor-di-kota-padang/",
-   "judul": "Andre Rosiade Sigap Bantu Warga Terdampak Banjir dan Longsor di Kota Padang",
-   "ringkas": "Bencana tanah longsor yang melanda Kelurahan Seberang Palinggam, Kecamatan Padang Selatan, Kota Padang, Sumatera Barat (Sumbar), mendapat perhatian Wakil Ketua Komisi VI DPR RI, Andre Rosiade. Merespons musibah tersebut, Andre langsung menginstruksikan timnya turun ke lokasi untu",
-   "tanggal": "2026-12-12",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
+   "partai": "pks"
   },
   {
    "id": "c693d1950871",
@@ -207,15 +338,26 @@
    "cabang": "aparat"
   },
   {
-   "id": "1b8a020ce9b3",
-   "url": "https://pks.id/content/jelang-pemilihan-wapres-legislator-pks-sebaiknya-musyawarah-mufakat-namun-siap-jika-harus-voting",
-   "judul": "Jelang Pemilihan Wapres, Legislator PKS: Sebaiknya Musyawarah Mufakat, Namun Siap Jika Harus Voting",
-   "ringkas": "Anggota Majelis Permusyawaratan Rakyat (MPR) RI dari Fraksi Partai Keadilan Sejahtera (PKS), Habib Aboe Bakar Alhabsyi, mengonfirmasi telah menerima undangan resmi untuk menghadiri Sidang Paripurna MPR RI dengan agenda pemilihan Wakil Presiden pendamping Presiden Prabowo Subianto",
-   "tanggal": "2026-12-11",
-   "kanal": "pks",
-   "lembaga": "PKS",
+   "id": "992a05509b80",
+   "url": "https://gerindra.id/2026/12/12/wujudkan-perintah-prabowo-layanan-kemanusiaan-dpp-partai-gerindra-rutin-hadirkan-pengobatan-gratis-bagi-warga/",
+   "judul": "Wujudkan Perintah Prabowo, Layanan Kemanusiaan DPP Partai Gerindra Rutin Hadirkan Pengobatan Gratis bagi Warga",
+   "ringkas": "Sebagai bentuk nyata implementasi arahan Ketua Umum Partai Gerindra, Prabowo Subianto, tim Layanan Kemanusiaan DPP Partai Gerindra terus memperkuat komitmennya dalam melayani masyarakat melalui aksi sosial rutin berupa pengobatan gratis dan pembagian paket bantuan sembako Kegiata",
+   "tanggal": "2026-12-12",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
    "cabang": "partai",
-   "partai": "pks"
+   "partai": "gerindra"
+  },
+  {
+   "id": "21813c58bdaf",
+   "url": "https://gerindra.id/2026/12/12/andre-rosiade-sigap-bantu-warga-terdampak-banjir-dan-longsor-di-kota-padang/",
+   "judul": "Andre Rosiade Sigap Bantu Warga Terdampak Banjir dan Longsor di Kota Padang",
+   "ringkas": "Bencana tanah longsor yang melanda Kelurahan Seberang Palinggam, Kecamatan Padang Selatan, Kota Padang, Sumatera Barat (Sumbar), mendapat perhatian Wakil Ketua Komisi VI DPR RI, Andre Rosiade. Merespons musibah tersebut, Andre langsung menginstruksikan timnya turun ke lokasi untu",
+   "tanggal": "2026-12-12",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
   },
   {
    "id": "1764a63fe68d",
@@ -255,6 +397,37 @@
    "tanggal": "2026-12-11",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1b8a020ce9b3",
+   "url": "https://pks.id/content/jelang-pemilihan-wapres-legislator-pks-sebaiknya-musyawarah-mufakat-namun-siap-jika-harus-voting",
+   "judul": "Jelang Pemilihan Wapres, Legislator PKS: Sebaiknya Musyawarah Mufakat, Namun Siap Jika Harus Voting",
+   "ringkas": "Anggota Majelis Permusyawaratan Rakyat (MPR) RI dari Fraksi Partai Keadilan Sejahtera (PKS), Habib Aboe Bakar Alhabsyi, mengonfirmasi telah menerima undangan resmi untuk menghadiri Sidang Paripurna MPR RI dengan agenda pemilihan Wakil Presiden pendamping Presiden Prabowo Subianto",
+   "tanggal": "2026-12-11",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "d8e89ec3f1f1",
+   "url": "https://tniad.mil.id/kasad-lepas-adri-xlviii-tni-ad-percepat-operasionalisasi-941-kdkmp-di-kalimantan/",
+   "judul": "Kasad Lepas ADRI XLVIII, TNI AD Percepat Operasionalisasi 941 KDKMP di Kalimantan",
+   "ringkas": "Jakarta, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melepas keberangkatan Kapal ADRI XLVIII yang membawa perlengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP) menuju sejumlah wilayah di Kalimantan....",
+   "tanggal": "2026-12-11",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "d55bf1ef6440",
+   "url": "https://tniad.mil.id/yonif-tp-895-kujur-cakti-hadir-untuk-rakyat/",
+   "judul": "Yonif TP 895 Kujur Cakti Hadir untuk Rakyat",
+   "ringkas": null,
+   "tanggal": "2026-12-11",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -368,26 +541,6 @@
    "partai": "gerindra"
   },
   {
-   "id": "d8e89ec3f1f1",
-   "url": "https://tniad.mil.id/kasad-lepas-adri-xlviii-tni-ad-percepat-operasionalisasi-941-kdkmp-di-kalimantan/",
-   "judul": "Kasad Lepas ADRI XLVIII, TNI AD Percepat Operasionalisasi 941 KDKMP di Kalimantan",
-   "ringkas": "Jakarta, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melepas keberangkatan Kapal ADRI XLVIII yang membawa perlengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP) menuju sejumlah wilayah di Kalimantan....",
-   "tanggal": "2026-12-11",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "d55bf1ef6440",
-   "url": "https://tniad.mil.id/yonif-tp-895-kujur-cakti-hadir-untuk-rakyat/",
-   "judul": "Yonif TP 895 Kujur Cakti Hadir untuk Rakyat",
-   "ringkas": null,
-   "tanggal": "2026-12-11",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "ecafb73c9c3f",
    "url": "https://kontras.org/catatan-hari-ham-2026-distopia-ham-jejak-impunitas-dan-normalisasi-kekerasan-negara/",
    "judul": "Catatan Hari HAM 2026 “Distopia HAM: Jejak Impunitas dan Normalisasi Kekerasan Negara”",
@@ -396,50 +549,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "1becf0df9e38",
-   "url": "https://pks.id/content/legislator-pks-1154-formasi-cpns-guru-snt-buka-peluang-peningkatan-status-guru-pppk",
-   "judul": "Legislator PKS: 1.154 Formasi CPNS Guru SNT Buka Peluang Peningkatan Status Guru PPPK",
-   "ringkas": "Wakil Ketua Komisi X DPR RI Fraksi PKS dan Ketua DPP PKS Bidang Pendidikan dan Kesehatan Kurniasih Mufidayati menyambut baik langkah Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) yang membuka 1.154 formasi Calon Pegawai Negeri Sipil (CPNS) guru untuk Sekolah Nasional",
-   "tanggal": "2026-12-10",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "df13a7a21001",
-   "url": "https://pks.id/content/pks-dukung-penghapusan-pajak-buku-jadikan-investasi-peningkatan-literasi-nasiona",
-   "judul": "PKS Dukung Penghapusan Pajak Buku, Jadikan Investasi Peningkatan Literasi Nasiona",
-   "ringkas": "Ketua DPP PKS Bidang Pendidikan dan Kesehatan sekligus Wakil Ketua Komisi X DPR RI Fraksi PKS dan Ketua DPP PKS Bidang Pendidikan dan Kesehatan Kurniasih Mufidayati mendukung usulan penghapusan beban pajak buku dan pajak royalti penulis yang mengemuka dalam pembahasan Rancangan U",
-   "tanggal": "2026-12-10",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "9feb753072a0",
-   "url": "https://pks.id/content/ipm-2026-mengukur-kemajuan-memastikan-kualitas-manusia-indonesia",
-   "judul": "IPM 2026: Mengukur Kemajuan, Memastikan Kualitas Manusia Indonesia",
-   "ringkas": null,
-   "tanggal": "2026-12-10",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "d1b2582ad11f",
-   "url": "https://pks.id/content/legislator-pks-apresiasi-kinerja-barantin-2026-minta-penyerapan-anggaran-dikebut-dan-perlindungan-perbatasan-diperkuat",
-   "judul": "Legislator PKS Apresiasi Kinerja Barantin 2026, Minta Penyerapan Anggaran Dikebut dan Perlindungan Perbatasan Diperkuat",
-   "ringkas": "Ketua Kelompok Fraksi (Kapoksi) PKS Komisi IV DPR RI, Riyono, mengapresiasi kinerja Badan Karantina Indonesia (Barantin) sepanjang 2026. Apresiasi ini disampaikan usai Rapat Dengar Pendapat (RDP) Komisi IV dengan Barantin di Kompleks Parlemen, Senayan, Rabu (9/12/2026). Rapat ter",
-   "tanggal": "2026-12-10",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
   },
   {
    "id": "9fa387c567f9",
@@ -542,6 +651,50 @@
    "cabang": "aparat"
   },
   {
+   "id": "1becf0df9e38",
+   "url": "https://pks.id/content/legislator-pks-1154-formasi-cpns-guru-snt-buka-peluang-peningkatan-status-guru-pppk",
+   "judul": "Legislator PKS: 1.154 Formasi CPNS Guru SNT Buka Peluang Peningkatan Status Guru PPPK",
+   "ringkas": "Wakil Ketua Komisi X DPR RI Fraksi PKS dan Ketua DPP PKS Bidang Pendidikan dan Kesehatan Kurniasih Mufidayati menyambut baik langkah Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) yang membuka 1.154 formasi Calon Pegawai Negeri Sipil (CPNS) guru untuk Sekolah Nasional",
+   "tanggal": "2026-12-10",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "df13a7a21001",
+   "url": "https://pks.id/content/pks-dukung-penghapusan-pajak-buku-jadikan-investasi-peningkatan-literasi-nasiona",
+   "judul": "PKS Dukung Penghapusan Pajak Buku, Jadikan Investasi Peningkatan Literasi Nasiona",
+   "ringkas": "Ketua DPP PKS Bidang Pendidikan dan Kesehatan sekligus Wakil Ketua Komisi X DPR RI Fraksi PKS dan Ketua DPP PKS Bidang Pendidikan dan Kesehatan Kurniasih Mufidayati mendukung usulan penghapusan beban pajak buku dan pajak royalti penulis yang mengemuka dalam pembahasan Rancangan U",
+   "tanggal": "2026-12-10",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "9feb753072a0",
+   "url": "https://pks.id/content/ipm-2026-mengukur-kemajuan-memastikan-kualitas-manusia-indonesia",
+   "judul": "IPM 2026: Mengukur Kemajuan, Memastikan Kualitas Manusia Indonesia",
+   "ringkas": null,
+   "tanggal": "2026-12-10",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "d1b2582ad11f",
+   "url": "https://pks.id/content/legislator-pks-apresiasi-kinerja-barantin-2026-minta-penyerapan-anggaran-dikebut-dan-perlindungan-perbatasan-diperkuat",
+   "judul": "Legislator PKS Apresiasi Kinerja Barantin 2026, Minta Penyerapan Anggaran Dikebut dan Perlindungan Perbatasan Diperkuat",
+   "ringkas": "Ketua Kelompok Fraksi (Kapoksi) PKS Komisi IV DPR RI, Riyono, mengapresiasi kinerja Badan Karantina Indonesia (Barantin) sepanjang 2026. Apresiasi ini disampaikan usai Rapat Dengar Pendapat (RDP) Komisi IV dengan Barantin di Kompleks Parlemen, Senayan, Rabu (9/12/2026). Rapat ter",
+   "tanggal": "2026-12-10",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
    "id": "48c53bc01dea",
    "url": "https://tniad.mil.id/tni-ad-raih-be-award-2026-sebagai-mitra-kolaborasi-terbaik-dari-bssn/",
    "judul": "TNI AD Raih Be Award 2026 sebagai Mitra Kolaborasi Terbaik dari BSSN",
@@ -549,6 +702,86 @@
    "tanggal": "2026-12-10",
    "kanal": "tniad",
    "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "f561128c7a3d",
+   "url": "https://www.kemhan.go.id/2026/12/09/kemhan-ri-dukung-penyaluran-260-ton-daging-kurban-puluhan-ribu-santri-dan-masyarakat-terima-manfaat.html",
+   "judul": "Kemhan RI Dukung Penyaluran 260 Ton Daging Kurban, Puluhan Ribu Santri dan Masyarakat Terima Manfaat",
+   "ringkas": "Bogor – Kementerian Pertahanan Republik Indonesia (Kemhan RI) bekerja sama dengan DUHA International Qurban Organization dan Yayasan SERVER Indonesia, menyalurkan...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "5fcdbc59e44f",
+   "url": "https://www.kemhan.go.id/2026/12/09/plt-sekjen-kemhan-terima-kunjungan-bank-mandiri-bahas-penyiapan-komponen-cadangan-bagi-insan-perbankan.html",
+   "judul": "Plt. Sekjen Kemhan Terima Kunjungan Bank Mandiri, Bahas Penyiapan Komponen Cadangan bagi Insan Perbankan",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema menerima kunjungan jajaran Bank Mandiri...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "88993e6b88cc",
+   "url": "https://www.kemhan.go.id/2026/12/09/kawal-pemulihan-aset-negara-irjen-kemhan-hadiri-penyerahan-barang-rampasan-negara-untuk-pt-asabri.html",
+   "judul": "Kawal Pemulihan Aset Negara, Irjen Kemhan Hadiri Penyerahan Barang Rampasan Negara untuk PT ASABRI",
+   "ringkas": "Jakarta — Inspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte dalam kapasitasnya sebagai Komisaris Utama PT ASABRI...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "664ffe073bfb",
+   "url": "https://www.kemhan.go.id/2026/12/09/perkuat-kualitas-pertahanan-plt-sekjen-kemhan-tekankan-integritas-dan-pola-pikir-eksploratif-personel-bacadnas.html",
+   "judul": "Perkuat Kualitas Pertahanan, Plt. Sekjen Kemhan Tekankan Integritas dan Pola Pikir Eksploratif Personel Bacadnas",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada personel Bacadnas...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "6e054207a620",
+   "url": "https://www.kemhan.go.id/2026/12/09/kemhan-dukung-penguatan-inovasi-dan-kolaborasi-teknologi-melalui-apicta-2026.html",
+   "judul": "Kemhan Dukung Penguatan Inovasi dan Kolaborasi Teknologi melalui APICTA 2026",
+   "ringkas": "Jakarta – Asisten Khusus Menhan Bidang Keamanan Siber, Sylvia Efi Widyantari Sumarlin, mewakili Menteri Pertahanan Republik Indonesia (Menhan RI) menghadiri...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "89592a7686c2",
+   "url": "https://www.kemhan.go.id/2026/12/09/karo-infohan-kemhan-hadiri-launching-indonesia-project-management-conference-exhibition-2027.html",
+   "judul": "Karo Infohan Kemhan Hadiri Launching Indonesia Project Management Conference & Exhibition 2027",
+   "ringkas": "Jakarta – Kepala Biro Informasi Pertahanan Sekretariat Jenderal Kementerian Pertahanan (Karo Infohan Setjen Kemhan) Brigjen TNI Rico Ricardo Sirait mewakili...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "7c0b93e8e1c5",
+   "url": "https://www.kemhan.go.id/2026/12/09/hadirkan-wisata-edukasi-sejarah-di-kota-makassar-kemhan-buka-lorong-sejarah-jenderal-tni-purn-m-jusuf.html",
+   "judul": "Hadirkan Wisata Edukasi Sejarah di Kota Makassar, Kemhan Buka Lorong Sejarah Jenderal TNI (Purn.) M. Jusuf",
+   "ringkas": "Makassar- Kementerian Pertahanan membuka kegiatan Wisata Edukasi Lorong Sejarah Jenderal TNI (Purn.) M. Jusuf sebagai upaya memperkenalkan nilai-nilai sejarah, mengenang...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "b10ebab9ef8e",
+   "url": "https://www.kemhan.go.id/2026/12/09/plt-sekjen-kemhan-tekankan-integritas-dan-profesionalisme-dalam-pengelolaan-logistik-pertahanan.html",
+   "judul": "Plt. Sekjen Kemhan Tekankan Integritas dan Profesionalisme dalam Pengelolaan Logistik Pertahanan",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada jajaran Badan...",
+   "tanggal": "2026-12-09",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
    "cabang": "aparat"
   },
   {
@@ -684,86 +917,6 @@
    "partai": "pks"
   },
   {
-   "id": "f561128c7a3d",
-   "url": "https://www.kemhan.go.id/2026/12/09/kemhan-ri-dukung-penyaluran-260-ton-daging-kurban-puluhan-ribu-santri-dan-masyarakat-terima-manfaat.html",
-   "judul": "Kemhan RI Dukung Penyaluran 260 Ton Daging Kurban, Puluhan Ribu Santri dan Masyarakat Terima Manfaat",
-   "ringkas": "Bogor – Kementerian Pertahanan Republik Indonesia (Kemhan RI) bekerja sama dengan DUHA International Qurban Organization dan Yayasan SERVER Indonesia, menyalurkan...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "5fcdbc59e44f",
-   "url": "https://www.kemhan.go.id/2026/12/09/plt-sekjen-kemhan-terima-kunjungan-bank-mandiri-bahas-penyiapan-komponen-cadangan-bagi-insan-perbankan.html",
-   "judul": "Plt. Sekjen Kemhan Terima Kunjungan Bank Mandiri, Bahas Penyiapan Komponen Cadangan bagi Insan Perbankan",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema menerima kunjungan jajaran Bank Mandiri...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "88993e6b88cc",
-   "url": "https://www.kemhan.go.id/2026/12/09/kawal-pemulihan-aset-negara-irjen-kemhan-hadiri-penyerahan-barang-rampasan-negara-untuk-pt-asabri.html",
-   "judul": "Kawal Pemulihan Aset Negara, Irjen Kemhan Hadiri Penyerahan Barang Rampasan Negara untuk PT ASABRI",
-   "ringkas": "Jakarta — Inspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte dalam kapasitasnya sebagai Komisaris Utama PT ASABRI...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "664ffe073bfb",
-   "url": "https://www.kemhan.go.id/2026/12/09/perkuat-kualitas-pertahanan-plt-sekjen-kemhan-tekankan-integritas-dan-pola-pikir-eksploratif-personel-bacadnas.html",
-   "judul": "Perkuat Kualitas Pertahanan, Plt. Sekjen Kemhan Tekankan Integritas dan Pola Pikir Eksploratif Personel Bacadnas",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada personel Bacadnas...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "6e054207a620",
-   "url": "https://www.kemhan.go.id/2026/12/09/kemhan-dukung-penguatan-inovasi-dan-kolaborasi-teknologi-melalui-apicta-2026.html",
-   "judul": "Kemhan Dukung Penguatan Inovasi dan Kolaborasi Teknologi melalui APICTA 2026",
-   "ringkas": "Jakarta – Asisten Khusus Menhan Bidang Keamanan Siber, Sylvia Efi Widyantari Sumarlin, mewakili Menteri Pertahanan Republik Indonesia (Menhan RI) menghadiri...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "89592a7686c2",
-   "url": "https://www.kemhan.go.id/2026/12/09/karo-infohan-kemhan-hadiri-launching-indonesia-project-management-conference-exhibition-2027.html",
-   "judul": "Karo Infohan Kemhan Hadiri Launching Indonesia Project Management Conference & Exhibition 2027",
-   "ringkas": "Jakarta – Kepala Biro Informasi Pertahanan Sekretariat Jenderal Kementerian Pertahanan (Karo Infohan Setjen Kemhan) Brigjen TNI Rico Ricardo Sirait mewakili...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "7c0b93e8e1c5",
-   "url": "https://www.kemhan.go.id/2026/12/09/hadirkan-wisata-edukasi-sejarah-di-kota-makassar-kemhan-buka-lorong-sejarah-jenderal-tni-purn-m-jusuf.html",
-   "judul": "Hadirkan Wisata Edukasi Sejarah di Kota Makassar, Kemhan Buka Lorong Sejarah Jenderal TNI (Purn.) M. Jusuf",
-   "ringkas": "Makassar- Kementerian Pertahanan membuka kegiatan Wisata Edukasi Lorong Sejarah Jenderal TNI (Purn.) M. Jusuf sebagai upaya memperkenalkan nilai-nilai sejarah, mengenang...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "b10ebab9ef8e",
-   "url": "https://www.kemhan.go.id/2026/12/09/plt-sekjen-kemhan-tekankan-integritas-dan-profesionalisme-dalam-pengelolaan-logistik-pertahanan.html",
-   "judul": "Plt. Sekjen Kemhan Tekankan Integritas dan Profesionalisme dalam Pengelolaan Logistik Pertahanan",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada jajaran Badan...",
-   "tanggal": "2026-12-09",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "0e07171c5999",
    "url": "https://gerindra.id/2026/12/09/sugiat-santoso-minta-djkn-perjelas-urgensi-penyusunan-ruu-perlelangan/",
    "judul": "Sugiat Santoso Minta DJKN Perjelas Urgensi Penyusunan RUU Perlelangan",
@@ -862,17 +1015,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "1385fbd2682a",
-   "url": "https://pks.id/content/menimbang-cawapres-pks-cermati-pergeseran-lingkungan-strategis-nasional",
-   "judul": "Menimbang Cawapres: PKS Cermati Pergeseran Lingkungan Strategis Nasional",
-   "ringkas": "“Kita perlu menimbang cawapres bukan semata-mata dari sisi kapasitas dan rekam jejak masing-masing figur, tetapi juga dalam konteks kebutuhan objektif bangsa. Apalagi situasi politik nasional mengalami perubahan yang cukup mendasar pasca terungkapnya kasus penyadapan terhadap Pre",
-   "tanggal": "2026-12-08",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
    "id": "0674ae17e2fa",
    "url": "https://www.kemhan.go.id/2026/12/08/plt-sekjen-kemhan-tekankan-integritas-dan-peningkatan-kinerja-personel-baharwathan-kemhan.html",
    "judul": "Plt. Sekjen Kemhan Tekankan Integritas dan Peningkatan Kinerja Personel Baharwathan Kemhan",
@@ -890,6 +1032,27 @@
    "tanggal": "2026-12-08",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1385fbd2682a",
+   "url": "https://pks.id/content/menimbang-cawapres-pks-cermati-pergeseran-lingkungan-strategis-nasional",
+   "judul": "Menimbang Cawapres: PKS Cermati Pergeseran Lingkungan Strategis Nasional",
+   "ringkas": "“Kita perlu menimbang cawapres bukan semata-mata dari sisi kapasitas dan rekam jejak masing-masing figur, tetapi juga dalam konteks kebutuhan objektif bangsa. Apalagi situasi politik nasional mengalami perubahan yang cukup mendasar pasca terungkapnya kasus penyadapan terhadap Pre",
+   "tanggal": "2026-12-08",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "089bc6856dcc",
+   "url": "https://tniad.mil.id/dorong-pembinaan-masyarakat-berlandaskan-pancasila-tni-ad-kembali-gelar-kasad-award-kampung-pancasila-2026/",
+   "judul": "Dorong Pembinaan Masyarakat Berlandaskan Pancasila, TNI AD Kembali Gelar Kasad Award Kampung Pancasila 2026",
+   "ringkas": "JAKARTA, tniad.mil.id – TNI Angkatan Darat terus mendorong pembinaan masyarakat yang berlandaskan nilai-nilai Pancasila melalui program Kampung Pancasila di berbagai daerah. Untuk mengapresiasi sekaligus memacu keberhasilan pembinaan tersebut, TNI AD...",
+   "tanggal": "2026-12-08",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -1023,16 +1186,6 @@
    "lembaga": "Partai Gerindra",
    "cabang": "partai",
    "partai": "gerindra"
-  },
-  {
-   "id": "089bc6856dcc",
-   "url": "https://tniad.mil.id/dorong-pembinaan-masyarakat-berlandaskan-pancasila-tni-ad-kembali-gelar-kasad-award-kampung-pancasila-2026/",
-   "judul": "Dorong Pembinaan Masyarakat Berlandaskan Pancasila, TNI AD Kembali Gelar Kasad Award Kampung Pancasila 2026",
-   "ringkas": "JAKARTA, tniad.mil.id – TNI Angkatan Darat terus mendorong pembinaan masyarakat yang berlandaskan nilai-nilai Pancasila melalui program Kampung Pancasila di berbagai daerah. Untuk mengapresiasi sekaligus memacu keberhasilan pembinaan tersebut, TNI AD...",
-   "tanggal": "2026-12-08",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "b20d1dc48b9b",
@@ -1455,6 +1608,26 @@
    "cabang": "legislatif"
   },
   {
+   "id": "0f39cbf1bf7f",
+   "url": "https://www.kemhan.go.id/2026/12/07/indonesia-australia-dan-papua-nugini-perkuat-kemitraan-pertahanan-lewat-trilateral-dmm-2026.html",
+   "judul": "Indonesia, Australia, dan Papua Nugini Perkuat Kemitraan Pertahanan Lewat Trilateral DMM 2026",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin memimpin The 2nd Trilateral Defence Ministers’ Meeting (DMM) 2026 bersama...",
+   "tanggal": "2026-12-07",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "262e6480a151",
+   "url": "https://www.kemhan.go.id/2026/12/07/plt-sekjen-kemhan-buka-pertandingan-tenis-lapangan-dalam-rangka-hari-bela-negara-2026.html",
+   "judul": "Plt. Sekjen Kemhan Buka Pertandingan Tenis Lapangan dalam Rangka Hari Bela Negara 2026",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema membuka pertandingan tenis lapangan dalam...",
+   "tanggal": "2026-12-07",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "c9d043cb3b89",
    "url": "https://pks.id/content/pks-dukung-percepatan-psel-membangun-ekonomi-sirkular-untuk-indonesia-berkelanjutan",
    "judul": "PKS Dukung Percepatan PSEL: Membangun Ekonomi Sirkular untuk Indonesia Berkelanjutan",
@@ -1530,26 +1703,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "0f39cbf1bf7f",
-   "url": "https://www.kemhan.go.id/2026/12/07/indonesia-australia-dan-papua-nugini-perkuat-kemitraan-pertahanan-lewat-trilateral-dmm-2026.html",
-   "judul": "Indonesia, Australia, dan Papua Nugini Perkuat Kemitraan Pertahanan Lewat Trilateral DMM 2026",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin memimpin The 2nd Trilateral Defence Ministers’ Meeting (DMM) 2026 bersama...",
-   "tanggal": "2026-12-07",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "262e6480a151",
-   "url": "https://www.kemhan.go.id/2026/12/07/plt-sekjen-kemhan-buka-pertandingan-tenis-lapangan-dalam-rangka-hari-bela-negara-2026.html",
-   "judul": "Plt. Sekjen Kemhan Buka Pertandingan Tenis Lapangan dalam Rangka Hari Bela Negara 2026",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema membuka pertandingan tenis lapangan dalam...",
-   "tanggal": "2026-12-07",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
   },
   {
    "id": "81a612b7e962",
@@ -1907,6 +2060,36 @@
    "cabang": "legislatif"
   },
   {
+   "id": "52a0e59ec0d2",
+   "url": "https://www.kemhan.go.id/2026/12/05/bersaing-dengan-13-negara-kadet-unhan-ri-raih-dua-penghargaan-di-siif-2026-seoul.html",
+   "judul": "Bersaing dengan 13 Negara, Kadet Unhan RI Raih Dua Penghargaan di SIIF 2026, Seoul",
+   "ringkas": "Seoul, Korea Selatan — Kadet Mahasiswa Fakultas Teknik dan Teknologi Pertahanan (FTTP) Universitas Pertahanan Republik Indonesia (Unhan RI) yang tergabung...",
+   "tanggal": "2026-12-05",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "79c8236320cb",
+   "url": "https://www.kemhan.go.id/2026/12/05/menhan-ri-tutup-munas-xi-fkppi-lantik-pengurus-pusat-periode-2026-2031.html",
+   "judul": "Menhan RI Tutup Munas XI FKPPI, Lantik Pengurus Pusat Periode 2026–2031",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin secara resmi menutup Musyawarah Nasional (Munas) XI Keluarga Besar Forum...",
+   "tanggal": "2026-12-05",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "bc8b79546e25",
+   "url": "https://www.kemhan.go.id/2026/12/05/kemhan-peringati-hari-disabilitas-internasional-2026-teguhkan-kepedulian-dan-kesempatan-setara-bagi-semua.html",
+   "judul": "Kemhan Peringati Hari Disabilitas Internasional 2026, Teguhkan Kepedulian dan Kesempatan Setara bagi Semua",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letnan Jenderal TNI Gabriel Lema menghadiri Peringatan Hari Disabilitas...",
+   "tanggal": "2026-12-05",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "90e1f4b5e477",
    "url": "https://pks.id/content/majelis-syura-pks-wapres-terpilih-harus-mampu-memperkuat-kepemimpinan-presiden-prabowo",
    "judul": "Majelis Syura PKS: Wapres Terpilih Harus Mampu Memperkuat Kepemimpinan Presiden Prabowo",
@@ -1940,31 +2123,11 @@
    "partai": "pks"
   },
   {
-   "id": "52a0e59ec0d2",
-   "url": "https://www.kemhan.go.id/2026/12/05/bersaing-dengan-13-negara-kadet-unhan-ri-raih-dua-penghargaan-di-siif-2026-seoul.html",
-   "judul": "Bersaing dengan 13 Negara, Kadet Unhan RI Raih Dua Penghargaan di SIIF 2026, Seoul",
-   "ringkas": "Seoul, Korea Selatan — Kadet Mahasiswa Fakultas Teknik dan Teknologi Pertahanan (FTTP) Universitas Pertahanan Republik Indonesia (Unhan RI) yang tergabung...",
-   "tanggal": "2026-12-05",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "79c8236320cb",
-   "url": "https://www.kemhan.go.id/2026/12/05/menhan-ri-tutup-munas-xi-fkppi-lantik-pengurus-pusat-periode-2026-2031.html",
-   "judul": "Menhan RI Tutup Munas XI FKPPI, Lantik Pengurus Pusat Periode 2026–2031",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin secara resmi menutup Musyawarah Nasional (Munas) XI Keluarga Besar Forum...",
-   "tanggal": "2026-12-05",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "bc8b79546e25",
-   "url": "https://www.kemhan.go.id/2026/12/05/kemhan-peringati-hari-disabilitas-internasional-2026-teguhkan-kepedulian-dan-kesempatan-setara-bagi-semua.html",
-   "judul": "Kemhan Peringati Hari Disabilitas Internasional 2026, Teguhkan Kepedulian dan Kesempatan Setara bagi Semua",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letnan Jenderal TNI Gabriel Lema menghadiri Peringatan Hari Disabilitas...",
-   "tanggal": "2026-12-05",
+   "id": "00fa79b91e0f",
+   "url": "https://www.kemhan.go.id/2026/12/04/kemhan-gelar-dicc-perdana-indonesia-prancis-perkuat-kemitraan-strategis-industri-pertahanan.html",
+   "judul": "Kemhan Gelar DICC Perdana Indonesia–Prancis, Perkuat Kemitraan Strategis Industri Pertahanan",
+   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan pertemuan perdana Defence Industry Cooperation Committee...",
+   "tanggal": "2026-12-04",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
    "cabang": "aparat"
@@ -1981,13 +2144,23 @@
    "partai": "pks"
   },
   {
-   "id": "00fa79b91e0f",
-   "url": "https://www.kemhan.go.id/2026/12/04/kemhan-gelar-dicc-perdana-indonesia-prancis-perkuat-kemitraan-strategis-industri-pertahanan.html",
-   "judul": "Kemhan Gelar DICC Perdana Indonesia–Prancis, Perkuat Kemitraan Strategis Industri Pertahanan",
-   "ringkas": "Jakarta – Kementerian Pertahanan Republik Indonesia (Kemhan RI) melalui Direktorat Jenderal Potensi Pertahanan menyelenggarakan pertemuan perdana Defence Industry Cooperation Committee...",
+   "id": "81e43f7454cb",
+   "url": "https://tniad.mil.id/gelar-rapat-paripurna-tmmd-ke-47-tni-ad-matangkan-arah-program-2027/",
+   "judul": "Gelar Rapat Paripurna TMMD ke-47, TNI AD Matangkan Arah Program 2027",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menggelar Rapat Paripurna TNI Manunggal Membangun Desa (TMMD) ke-47 di Aula A.H. Nasution, Markas Besar Angkatan Darat, Jumat (4/12/2026), untuk mengevaluasi pelaksanaan program TMMD...",
    "tanggal": "2026-12-04",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "9891fe2bce80",
+   "url": "https://tniad.mil.id/bantu-percepatan-operasionalisasi-kdkmp-tni-ad-berangkatkan-adri-liii-angkut-2-600-ton-perlengkapan/",
+   "judul": "Bantu Percepatan Operasionalisasi KDKMP, TNI AD Berangkatkan ADRI LIII Angkut 2.600 Ton Perlengkapan",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat memberangkatkan Kapal ADRI LIII dari Dermaga Pelabuhan Tanjung Priok, Jakarta Utara, Jumat (4/12/2026), yang mengangkut sekitar 2.600 ton perlengkapan untuk membantu percepatan operasionalisasi Koperasi...",
+   "tanggal": "2026-12-04",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -2068,81 +2241,6 @@
    "partai": "gerindra"
   },
   {
-   "id": "bc6f4d152287",
-   "url": "https://gerindra.id/2026/12/04/atasi-darurat-sampah-presiden-prabowo-percepat-pembangunan-psel-di-sejumlah-daerah/",
-   "judul": "Atasi Darurat Sampah, Presiden Prabowo Percepat Pembangunan PSEL di Sejumlah Daerah",
-   "ringkas": "Presiden Prabowo Subianto menginstruksikan percepatan pembangunan proyek Pengolahan Sampah menjadi Energi Listrik (PSEL) sebagai upaya mengatasi persoalan penumpukan sampah di berbagai daerah. Arahan tersebut disampaikan Kepala Negara dalam rapat terbatas di sela-sela pelaksanaan",
-   "tanggal": "2026-12-04",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "b2e203b96564",
-   "url": "https://gerindra.id/2026/12/04/fraksi-gerindra-dprd-tasikmalaya-salurkan-100-paket-sembako-untuk-penyintas-bencana-di-bojonggambir/",
-   "judul": "Fraksi Gerindra DPRD Tasikmalaya Salurkan 100 Paket Sembako untuk Penyintas Bencana di Bojonggambir",
-   "ringkas": "Kepedulian terhadap warga terdampak bencana hidrometeorologi di Kabupaten Tasikmalaya ditunjukkan Fraksi Partai Gerindra DPRD Kabupaten Tasikmalaya melalui penyaluran 100 paket sembako. Bantuan tersebut disalurkan kepada para penyintas bencana di Kecamatan Bojonggambir, Kamis (3/",
-   "tanggal": "2026-12-04",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "d350d3ee4954",
-   "url": "https://gerindra.id/2026/12/04/rahayu-saraswati-kecam-kekerasan-di-kendari-desak-pelaku-ditangkap-dan-diusut-tuntas/",
-   "judul": "Rahayu Saraswati Kecam Kekerasan di Kendari, Desak Pelaku Ditangkap dan Diusut Tuntas",
-   "ringkas": "Ketua Umum Pengurus Pusat Tunas Indonesia Raya (PP TIDAR), Rahayu Saraswati Djojohadikusumo, mengecam kericuhan yang berujung pada pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara (Sultra). Ia mendesak aparat kepolisian segera menangkap seluruh pelaku yang terlibat",
-   "tanggal": "2026-12-04",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "d697d0adf10e",
-   "url": "https://gerindra.id/2026/12/04/jelang-nataru-andi-iwan-soroti-kesiapan-jalan-dan-percepatan-tol-palembang-betung/",
-   "judul": "Jelang Nataru, Andi Iwan Soroti Kesiapan Jalan dan Percepatan Tol Palembang–Betung",
-   "ringkas": "Wakil Ketua Komisi V DPR RI, Andi Iwan Darmawan Aras, meminta Kementerian Pekerjaan Umum (PU) mempercepat penyelesaian preservasi jalan menjelang Natal dan Tahun Baru (Nataru) 2026/2027. Ia juga mendorong percepatan pemanfaatan Tol Palembang–Betung serta penanganan kendaraan Over",
-   "tanggal": "2026-12-04",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "574689966044",
-   "url": "https://gerindra.id/2026/12/04/abdul-wachid-komisi-viii-dpr-gandeng-baznas-bantu-lulusan-yang-terkendala-biaya-ijazah/",
-   "judul": "Abdul Wachid: Komisi VIII DPR Gandeng Baznas Bantu Lulusan yang Terkendala Biaya Ijazah",
-   "ringkas": "Komisi VIII DPR RI tengah memperjuangkan perluasan penerima bantuan Kartu Indonesia Pintar (KIP) Kuliah agar tidak hanya menyasar mahasiswa baru, tetapi juga mahasiswa yang sedang menjalani perkuliahan (ongoing) hingga menyelesaikan studinya. Selain itu, Komisi VIII mendorong ket",
-   "tanggal": "2026-12-04",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "81e43f7454cb",
-   "url": "https://tniad.mil.id/gelar-rapat-paripurna-tmmd-ke-47-tni-ad-matangkan-arah-program-2027/",
-   "judul": "Gelar Rapat Paripurna TMMD ke-47, TNI AD Matangkan Arah Program 2027",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menggelar Rapat Paripurna TNI Manunggal Membangun Desa (TMMD) ke-47 di Aula A.H. Nasution, Markas Besar Angkatan Darat, Jumat (4/12/2026), untuk mengevaluasi pelaksanaan program TMMD...",
-   "tanggal": "2026-12-04",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "9891fe2bce80",
-   "url": "https://tniad.mil.id/bantu-percepatan-operasionalisasi-kdkmp-tni-ad-berangkatkan-adri-liii-angkut-2-600-ton-perlengkapan/",
-   "judul": "Bantu Percepatan Operasionalisasi KDKMP, TNI AD Berangkatkan ADRI LIII Angkut 2.600 Ton Perlengkapan",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat memberangkatkan Kapal ADRI LIII dari Dermaga Pelabuhan Tanjung Priok, Jakarta Utara, Jumat (4/12/2026), yang mengangkut sekitar 2.600 ton perlengkapan untuk membantu percepatan operasionalisasi Koperasi...",
-   "tanggal": "2026-12-04",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "4b060fe3104d",
    "url": "https://kontras.org/kekerasan-di-kendari-dan-papua-negara-harus-memutus-spiral-kekerasan-usut-tuntas-rasisme-melindungi-warga-sipil-dan-menghentikan-sekuritisasi/",
    "judul": "KEKERASAN DI KENDARI DAN PAPUA: NEGARA HARUS MEMUTUS SPIRAL KEKERASAN, USUT TUNTAS RASISME, MELINDUNGI WARGA SIPIL, DAN MENGHENTIKAN SEKURITISASI",
@@ -2151,6 +2249,76 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
+  },
+  {
+   "id": "b88372184583",
+   "url": "https://www.kemhan.go.id/2026/12/03/sinergi-pusat-dan-daerah-di-wamena-menhan-bersama-panglima-tni-kapolri-ka-bin-dan-kasad-rangkul-tokoh-adat-perkuat-persaudaraan-dan-percepat-pemulihan.html",
+   "judul": "Sinergi Pusat dan Daerah di Wamena: Menhan Bersama Panglima TNI, Kapolri, Ka BIN, dan Kasad Rangkul Tokoh Adat Perkuat Persaudaraan dan Percepat Pemulihan",
+   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala Badan Intelijen Negara (Ka BIN),...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "4e0e658915c1",
+   "url": "https://www.kemhan.go.id/2026/12/03/menhan-ri-terima-kunjungan-secretary-of-defence-industries-turkiye-perkuat-kemitraan-strategis-pertahanan.html",
+   "judul": "Menhan RI Terima Kunjungan Secretary of Defence Industries Türkiye, Perkuat Kemitraan Strategis Pertahanan",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menerima kunjungan Secretary of Defence Industries of the Republic of...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1bcca18c252d",
+   "url": "https://www.kemhan.go.id/2026/12/03/pemerintah-bergerak-cepat-tangani-situasi-wamena-menhan-sjafrie-pimpin-peninjauan-bersama.html",
+   "judul": "Pemerintah Bergerak Cepat Tangani Situasi Wamena, Menhan Sjafrie Pimpin Peninjauan Bersama",
+   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala BIN, Kepala Staf Angkatan Darat...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "7bb5d81c9ee4",
+   "url": "https://www.kemhan.go.id/2026/12/03/irjen-kemhan-hadiri-new-asia-forum-2026-di-bali.html",
+   "judul": "Irjen Kemhan Hadiri New Asia Forum 2026 di Bali",
+   "ringkas": "Bali – lnspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte, hadir mewakili Menteri Pertahanan dalam forum internasional...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "c6617e5c3728",
+   "url": "https://www.kemhan.go.id/2026/12/03/kemhan-ri-jerman-perkuat-kerja-sama-pertahanan-melalui-lecture-and-discussion-strategic-perspectives-and-defence-cooperation.html",
+   "judul": "Kemhan RI-Jerman Perkuat Kerja Sama Pertahanan melalui Lecture and Discussion “Strategic Perspectives and Defence Cooperation”",
+   "ringkas": "Jakarta – Usai melaksanakan courtesy call, Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "89927002600a",
+   "url": "https://www.kemhan.go.id/2026/12/03/wamenhan-marsekal-tni-yusuf-terima-kunjungan-wakil-menhan-jerman-perkuat-kerja-sama-pertahanan-bilateral.html",
+   "judul": "Wamenhan Marsekal TNI Yusuf Terima Kunjungan Wakil Menhan Jerman, Perkuat Kerja Sama Pertahanan Bilateral",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, mewakili...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "6705ff34e826",
+   "url": "https://www.kemhan.go.id/2026/12/03/wamenhan-ri-terima-sekretaris-kemhan-sri-lanka-bahas-pengembangan-kerja-sama-pertahanan.html",
+   "judul": "Wamenhan RI Terima Sekretaris Kemhan Sri Lanka, Bahas Pengembangan Kerja Sama Pertahanan",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan RI Jenderal TNI Richard T.H. Tampubolon menerima kunjungan kehormatan Sekretaris Kementerian Pertahanan (Kemhan) Sri Lanka,...",
+   "tanggal": "2026-12-03",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
   },
   {
    "id": "317407dc2a92",
@@ -2230,131 +2398,6 @@
    "partai": "pks"
   },
   {
-   "id": "b88372184583",
-   "url": "https://www.kemhan.go.id/2026/12/03/sinergi-pusat-dan-daerah-di-wamena-menhan-bersama-panglima-tni-kapolri-ka-bin-dan-kasad-rangkul-tokoh-adat-perkuat-persaudaraan-dan-percepat-pemulihan.html",
-   "judul": "Sinergi Pusat dan Daerah di Wamena: Menhan Bersama Panglima TNI, Kapolri, Ka BIN, dan Kasad Rangkul Tokoh Adat Perkuat Persaudaraan dan Percepat Pemulihan",
-   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala Badan Intelijen Negara (Ka BIN),...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "4e0e658915c1",
-   "url": "https://www.kemhan.go.id/2026/12/03/menhan-ri-terima-kunjungan-secretary-of-defence-industries-turkiye-perkuat-kemitraan-strategis-pertahanan.html",
-   "judul": "Menhan RI Terima Kunjungan Secretary of Defence Industries Türkiye, Perkuat Kemitraan Strategis Pertahanan",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menerima kunjungan Secretary of Defence Industries of the Republic of...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "1bcca18c252d",
-   "url": "https://www.kemhan.go.id/2026/12/03/pemerintah-bergerak-cepat-tangani-situasi-wamena-menhan-sjafrie-pimpin-peninjauan-bersama.html",
-   "judul": "Pemerintah Bergerak Cepat Tangani Situasi Wamena, Menhan Sjafrie Pimpin Peninjauan Bersama",
-   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala BIN, Kepala Staf Angkatan Darat...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "7bb5d81c9ee4",
-   "url": "https://www.kemhan.go.id/2026/12/03/irjen-kemhan-hadiri-new-asia-forum-2026-di-bali.html",
-   "judul": "Irjen Kemhan Hadiri New Asia Forum 2026 di Bali",
-   "ringkas": "Bali – lnspektur Jenderal Kementerian Pertahanan (Irjen Kemhan) Letjen TNI Rui F.G.P. Duarte, hadir mewakili Menteri Pertahanan dalam forum internasional...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "c6617e5c3728",
-   "url": "https://www.kemhan.go.id/2026/12/03/kemhan-ri-jerman-perkuat-kerja-sama-pertahanan-melalui-lecture-and-discussion-strategic-perspectives-and-defence-cooperation.html",
-   "judul": "Kemhan RI-Jerman Perkuat Kerja Sama Pertahanan melalui Lecture and Discussion “Strategic Perspectives and Defence Cooperation”",
-   "ringkas": "Jakarta – Usai melaksanakan courtesy call, Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "89927002600a",
-   "url": "https://www.kemhan.go.id/2026/12/03/wamenhan-marsekal-tni-yusuf-terima-kunjungan-wakil-menhan-jerman-perkuat-kerja-sama-pertahanan-bilateral.html",
-   "judul": "Wamenhan Marsekal TNI Yusuf Terima Kunjungan Wakil Menhan Jerman, Perkuat Kerja Sama Pertahanan Bilateral",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, mewakili...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "6705ff34e826",
-   "url": "https://www.kemhan.go.id/2026/12/03/wamenhan-ri-terima-sekretaris-kemhan-sri-lanka-bahas-pengembangan-kerja-sama-pertahanan.html",
-   "judul": "Wamenhan RI Terima Sekretaris Kemhan Sri Lanka, Bahas Pengembangan Kerja Sama Pertahanan",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan RI Jenderal TNI Richard T.H. Tampubolon menerima kunjungan kehormatan Sekretaris Kementerian Pertahanan (Kemhan) Sri Lanka,...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "f06fad11d730",
-   "url": "https://gerindra.id/2026/12/03/sugiat-santoso-orangtua-harus-bertanggung-jawab-hukum-atas-tumbuh-kembang-anak/",
-   "judul": "Sugiat Santoso: Orangtua Harus Bertanggung Jawab Hukum atas Tumbuh Kembang Anak",
-   "ringkas": "Pemenuhan hak anak melalui pengasuhan yang layak, mulai dari jaminan kesehatan, gizi, pendidikan, hingga pembentukan karakter, perlu diperkuat dengan tanggung jawab hukum orangtua. Langkah ini dinilai penting agar kewajiban keluarga dalam memastikan tumbuh kembang anak tidak seka",
-   "tanggal": "2026-12-03",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "f0ff6cf3df97",
-   "url": "https://gerindra.id/2026/12/03/dukung-stabilitas-rupiah-kamrussamad-minta-bi-perhatikan-sektor-riil/",
-   "judul": "Dukung Stabilitas Rupiah, Kamrussamad Minta BI Perhatikan Sektor Riil",
-   "ringkas": "Anggota Komisi XI DPR RI, Kamrussamad, menyoroti dampak suku bunga acuan Bank Indonesia (BI Rate) sebesar 6 persen terhadap sektor riil. Meski kebijakan tersebut diharapkan mampu menjaga stabilitas nilai tukar rupiah, tingginya suku bunga juga berpotensi meningkatkan biaya pinjam",
-   "tanggal": "2026-12-03",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "51e8977a459d",
-   "url": "https://gerindra.id/2026/12/03/sugiat-santoso-dorong-percepatan-penyelesaian-status-kewarganegaraan-anak-ganda/",
-   "judul": "Sugiat Santoso Dorong Percepatan Penyelesaian Status Kewarganegaraan Anak Ganda",
-   "ringkas": "Wakil Ketua Komisi XIII DPR RI, Sugiat Santoso, mendesak pemerintah segera menyelesaikan persoalan administrasi status kewarganegaraan Anak Berkewarganegaraan Ganda (ABG) yang berpotensi menjadi tanpa kewarganegaraan (stateless). Untuk mempercepat penyelesaian persoalan tersebut,",
-   "tanggal": "2026-12-03",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "59744bd94a2c",
-   "url": "https://gerindra.id/2026/12/03/berantas-pembalakan-liar-endang-setyawati-minta-sanksi-korporasi-diperberat/",
-   "judul": "Berantas Pembalakan Liar, Endang Setyawati Minta Sanksi Korporasi Diperberat",
-   "ringkas": "Anggota Komisi IV DPR RI, Endang Setyawati Thohari, mendorong revisi Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan untuk memperkuat penegakan hukum terhadap praktik pembalakan liar (illegal logging) yang dinilai semakin marak. Penguatan regulasi diperlukan agar pelaku kejah",
-   "tanggal": "2026-12-03",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "7b5bdc481975",
-   "url": "https://gerindra.id/2026/12/03/wardatul-asriah-tinjau-rsu-prima-medika-pastikan-kesiapan-layanan-jamkestama/",
-   "judul": "Wardatul Asriah Tinjau RSU Prima Medika, Pastikan Kesiapan Layanan Jamkestama",
-   "ringkas": "Badan Urusan Rumah Tangga (BURT) DPR RI meninjau kesiapan fasilitas dan kualitas pelayanan kesehatan Rumah Sakit Umum (RSU) Prima Medika, Denpasar, Bali, Rabu (2/12/2026). Kunjungan ini merupakan bagian dari upaya BURT memastikan kesiapan fasilitas kesehatan dalam mendukung pelak",
-   "tanggal": "2026-12-03",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
    "id": "140f0e457855",
    "url": "https://kontras.org/dari-kendari-mimika-sorong-makassar-yogyakarta-sampai-jakarta-hentikan-kekerasan-rasial-terhadap-bangsa-papua-usut-tuntas-penyerangan-asrama-mahasiswa-papua-di-kendari-sulawesi-tenggara/",
    "judul": "Dari Kendari, Mimika, Sorong, Makassar, Yogyakarta, sampai Jakarta  Hentikan Kekerasan Rasial terhadap Bangsa Papua: Usut Tuntas Penyerangan Asrama Mahasiswa Papua di Kendari, Sulawesi Tenggara",
@@ -2427,6 +2470,46 @@
    "tanggal": "2026-12-02",
    "kanal": "tniad",
    "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "390d2359ffb3",
+   "url": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-535-nararya-kirana-di-lumajang-menhan-sjafrie-jadikan-satuan-model-percontohan-penanggulangan-bencana.html",
+   "judul": "Tinjau Yonif TP 535/Nararya Kirana di Lumajang, Menhan Sjafrie Jadikan Satuan Model Percontohan Penanggulangan Bencana",
+   "ringkas": "Lumajang, Jawa Timur – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mengunjungi Marshalling Area Batalyon Infanteri Teritorial Pembangunan (Yonif...",
+   "tanggal": "2026-12-01",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "41caf67c0831",
+   "url": "https://www.kemhan.go.id/2026/12/01/kementerian-pertahanan-sampaikan-duka-cita-mendalam-atas-meninggalnya-peserta-diklat-sppi-kdkmp-di-sidoarjo.html",
+   "judul": "Kementerian Pertahanan Sampaikan Duka Cita Mendalam atas Meninggalnya Peserta Diklat SPPI KDKMP di Sidoarjo",
+   "ringkas": "SIARAN PERS NOMOR: SP/18/XII/2026/ROINFOHAN Sidoarjo, Jawa Timur – Kementerian Pertahanan Republik Indonesia (Kemhan RI)menyampaikan rasa duka cita yang mendalam atas...",
+   "tanggal": "2026-12-01",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "fee52fa6d144",
+   "url": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-542-arya-tadah-di-mojokerto-menhan-tegaskan-prajurit-wajib-jadi-benteng-rakyat-dan-negara.html",
+   "judul": "Tinjau Yonif TP 542/Arya Tadah di Mojokerto, Menhan Tegaskan Prajurit Wajib Jadi Benteng Rakyat dan Negara",
+   "ringkas": "Mojokerto, Jawa Timur – Rangkaian kunjungan kerja Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin ke Provinsi Jawa Timur berlanjut...",
+   "tanggal": "2026-12-01",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "b6c9d28734e8",
+   "url": "https://www.kemhan.go.id/2026/12/01/wamenhan-marsekal-tni-yusuf-jauhari-beri-arahan-dalam-apel-komandan-satuan-tni-al-2026.html",
+   "judul": "Wamenhan Marsekal TNI Yusuf Jauhari Beri Arahan dalam Apel Komandan Satuan TNI AL 2026",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, memberikan...",
+   "tanggal": "2026-12-01",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
    "cabang": "aparat"
   },
   {
@@ -2507,46 +2590,6 @@
    "partai": "pks"
   },
   {
-   "id": "390d2359ffb3",
-   "url": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-535-nararya-kirana-di-lumajang-menhan-sjafrie-jadikan-satuan-model-percontohan-penanggulangan-bencana.html",
-   "judul": "Tinjau Yonif TP 535/Nararya Kirana di Lumajang, Menhan Sjafrie Jadikan Satuan Model Percontohan Penanggulangan Bencana",
-   "ringkas": "Lumajang, Jawa Timur – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mengunjungi Marshalling Area Batalyon Infanteri Teritorial Pembangunan (Yonif...",
-   "tanggal": "2026-12-01",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "41caf67c0831",
-   "url": "https://www.kemhan.go.id/2026/12/01/kementerian-pertahanan-sampaikan-duka-cita-mendalam-atas-meninggalnya-peserta-diklat-sppi-kdkmp-di-sidoarjo.html",
-   "judul": "Kementerian Pertahanan Sampaikan Duka Cita Mendalam atas Meninggalnya Peserta Diklat SPPI KDKMP di Sidoarjo",
-   "ringkas": "SIARAN PERS NOMOR: SP/18/XII/2026/ROINFOHAN Sidoarjo, Jawa Timur – Kementerian Pertahanan Republik Indonesia (Kemhan RI)menyampaikan rasa duka cita yang mendalam atas...",
-   "tanggal": "2026-12-01",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "fee52fa6d144",
-   "url": "https://www.kemhan.go.id/2026/12/01/tinjau-yonif-tp-542-arya-tadah-di-mojokerto-menhan-tegaskan-prajurit-wajib-jadi-benteng-rakyat-dan-negara.html",
-   "judul": "Tinjau Yonif TP 542/Arya Tadah di Mojokerto, Menhan Tegaskan Prajurit Wajib Jadi Benteng Rakyat dan Negara",
-   "ringkas": "Mojokerto, Jawa Timur – Rangkaian kunjungan kerja Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin ke Provinsi Jawa Timur berlanjut...",
-   "tanggal": "2026-12-01",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "b6c9d28734e8",
-   "url": "https://www.kemhan.go.id/2026/12/01/wamenhan-marsekal-tni-yusuf-jauhari-beri-arahan-dalam-apel-komandan-satuan-tni-al-2026.html",
-   "judul": "Wamenhan Marsekal TNI Yusuf Jauhari Beri Arahan dalam Apel Komandan Satuan TNI AL 2026",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan Republik Indonesia (Wamenhan RI) Bidang Logistik, Industri Pertahanan, dan Teknologi, Marsekal TNI Yusuf Jauhari, memberikan...",
-   "tanggal": "2026-12-01",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "3e999d406e58",
    "url": "https://kontras.org/paniai-kembali-berdarah-putusan-kasasi-tak-menghentikan-kekerasan-masyarakat-sipil-kembali-menjadi-korban-konflik-bersenjata/",
    "judul": "Paniai Kembali Berdarah: Putusan Kasasi Tak Menghentikan Kekerasan, Masyarakat Sipil Kembali Menjadi Korban Konflik Bersenjata",
@@ -2555,61 +2598,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "57a82299de5f",
-   "url": "https://pks.id/content/mengawal-transformasi-ketenagakerjaan-nasional",
-   "judul": "Mengawal Transformasi Ketenagakerjaan Nasional",
-   "ringkas": null,
-   "tanggal": "2026-11-30",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "7201ace0f8a4",
-   "url": "https://pks.id/content/siswi-sman-7-malang-meninggal-diduga-dikeroyok-legislator-pks-minta-pencegahan-kekerasan-pelajar-diperkuat",
-   "judul": "Siswi SMAN 7 Malang Meninggal Diduga Dikeroyok, Legislator PKS Minta Pencegahan Kekerasan Pelajar Diperkuat",
-   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani Aher menyampaikan keprihatinan atas meninggalnya Silva Nur Intania Putri (17), siswi kelas XII SMAN 7 Kota Malang, yang diduga menjadi korban pengeroyokan oleh sejumlah remaja perempuan pada Rabu (25/11/2026) malam.",
-   "tanggal": "2026-11-30",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "8f3800fcba14",
-   "url": "https://pks.id/content/dua-tahun-berturut-turut-pks-terima-penghargaan-terbaik-indeks-integritas-partai-politik-iipp-2026",
-   "judul": "Dua Tahun Berturut-turut, PKS Terima Penghargaan Terbaik Indeks Integritas Partai Politik (IIPP) 2026",
-   "ringkas": "Partai Keadilan Sejahtera (PKS) menerima penghargaan terbaik capaian Indeks Integritas Partai Politik (IIPP) 2026 dalam penghargaan tersebut PKS menempati posisi teratas, disusul Partai Demokrat di peringkat kedua dan Partai Amanat Nasional (PAN) di peringkat ketiga.",
-   "tanggal": "2026-11-30",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "a6d15a2123d6",
-   "url": "https://pks.id/content/ketua-dpp-pks-kuliah-gratis-harus-berbasis-kajian-dan-berdampak-pada-peningkatan-apk-pendidikan-tinggi",
-   "judul": "Ketua DPP PKS: Kuliah Gratis Harus Berbasis Kajian dan Berdampak pada Peningkatan APK Pendidikan Tinggi",
-   "ringkas": "Ketua DPP PKS Bidang Pendidikan dan Kesehatan dan Wakil Ketua Komisi X DPR RI Kurniasih Mufidayati mengapresiasi langkah Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) yang telah menyiapkan tiga skenario penerapan kebijakan kuliah gratis di perguruan tinggi",
-   "tanggal": "2026-11-30",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "51143e7e6734",
-   "url": "https://pks.id/content/siswi-malang-meninggal-diduga-mengalami-kekerasan-ketua-dpp-pks-dorong-penguatan-pendidikan-karakter-di-keluarga-dan-sekolah",
-   "judul": "Siswi Malang Meninggal Diduga Mengalami Kekerasan, Ketua DPP PKS Dorong Penguatan Pendidikan Karakter di Keluarga dan Sekolah",
-   "ringkas": "Wakil Ketua Komisi X DPR RI Fraksi PKS sekaligus Ketua DPP PKS Bidang Pendidikan dan Kesehatan Kurniasih Mufidayati menyampaikan duka cita mendalam atas meninggalnya siswi SMAN 7 Kota Malang yang diduga mengalami kekerasan teman sebaya.",
-   "tanggal": "2026-11-30",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
   },
   {
    "id": "c7830616a2a4",
@@ -2650,6 +2638,28 @@
    "kanal": "kemhan",
    "lembaga": "Kemhan",
    "cabang": "aparat"
+  },
+  {
+   "id": "57a82299de5f",
+   "url": "https://pks.id/content/mengawal-transformasi-ketenagakerjaan-nasional",
+   "judul": "Mengawal Transformasi Ketenagakerjaan Nasional",
+   "ringkas": null,
+   "tanggal": "2026-11-30",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "7201ace0f8a4",
+   "url": "https://pks.id/content/siswi-sman-7-malang-meninggal-diduga-dikeroyok-legislator-pks-minta-pencegahan-kekerasan-pelajar-diperkuat",
+   "judul": "Siswi SMAN 7 Malang Meninggal Diduga Dikeroyok, Legislator PKS Minta Pencegahan Kekerasan Pelajar Diperkuat",
+   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani Aher menyampaikan keprihatinan atas meninggalnya Silva Nur Intania Putri (17), siswi kelas XII SMAN 7 Kota Malang, yang diduga menjadi korban pengeroyokan oleh sejumlah remaja perempuan pada Rabu (25/11/2026) malam.",
+   "tanggal": "2026-11-30",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
    "id": "dd30f6df4d42",
@@ -2699,16 +2709,6 @@
    "tanggal": "2026-11-27",
    "kanal": "tniad",
    "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "fc81ca52f088",
-   "url": "https://www.kemhan.go.id/2026/11/26/menhan-sjafrie-hadiri-pemusnahan-barang-bukti-narkoba-dan-pengungkapan-penipuan-daring-jaringan-internasional.html",
-   "judul": "Menhan Sjafrie Hadiri Pemusnahan Barang Bukti Narkoba dan Pengungkapan Penipuan Daring Jaringan Internasional",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri kegiatan Pemusnahan Barang Bukti Narkoba Sebanyak 601,7 Ton dan...",
-   "tanggal": "2026-11-26",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
    "cabang": "aparat"
   },
   {
