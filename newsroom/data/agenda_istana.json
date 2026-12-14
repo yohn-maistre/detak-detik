@@ -4,8 +4,72 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-14T01:41:27+00:00",
+ "diambil": "2026-12-14T09:37:30+00:00",
  "acara": [
+  {
+   "id": "c3fc300d8aa2",
+   "url": "https://wapresri.go.id/wapres-amran-serahkan-alat-pertanian-petani-wamena-kembali-ke-kebun/",
+   "judul": "Wapres Amran Serahkan Alat Pertanian, Petani Wamena Kembali ke Kebun",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "9e239f906a8b",
+   "url": "https://wapresri.go.id/wapres-amran-kunjungi-wamena-pastikan-percepatan-pemulihan-dan-kesejahteraan-rakyat/",
+   "judul": "Wapres Amran Kunjungi Wamena Pastikan Percepatan Pemulihan dan Kesejahteraan Rakyat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e99a5119925a",
+   "url": "https://wapresri.go.id/tepati-komitmen-usai-dilantik-wapres-amran-kunjungi-papua-dan-pastikan-kebutuhan-pengungsi-terpenuhi/",
+   "judul": "Tepati Komitmen Usai Dilantik, Wapres Amran Kunjungi Papua dan Pastikan Kebutuhan Pengungsi Terpenuhi",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "dc0d90eed0dc",
+   "url": "https://wapresri.go.id/jelang-terbang-ke-wamena-wapres-amran-serahkan-bantuan-kepada-mahasiswa-papua-di-makassar/",
+   "judul": "Jelang Terbang ke Wamena, Wapres Amran Serahkan Bantuan kepada Mahasiswa Papua di Makassar",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": "Mahasiswa Papua",
+   "topik": [
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "91de5acfb9d9",
    "url": "https://wapresri.go.id/papua-jadi-prioritas-wapres-amran-siap-kunjungi-wamena/",
@@ -76,6 +140,42 @@
    "tanggal_terbit": "2026-12-11",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "8637134c80a6",
+   "url": "https://setkab.go.id/gelar-sidang-kabinet-perdana-bersama-wapres-baru-presiden-prabowo-sistem-konstitusi-kita-berjalan-dengan-tertib/",
+   "judul": "Gelar Sidang Kabinet Perdana Bersama Wapres Baru, Presiden Prabowo: Sistem Konstitusi Kita Berjalan dengan Tertib",
+   "aktor": "WAPRES",
+   "jenis": "SIDANG KABINET",
+   "tanggal_acara": "2026-12-11",
+   "tanggal_terbit": "2026-12-11",
+   "audiens": null,
+   "topik": [
+    "pangan",
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "540bb7d560c8",
+   "url": "https://setkab.go.id/presiden-prabowo-hadiri-pelantikan-andi-amran-sulaiman-sebagai-wakil-presiden-ri-untuk-sisa-masa-jabatan-2024-2029/",
+   "judul": "Presiden Prabowo Hadiri Pelantikan Andi Amran Sulaiman sebagai Wakil Presiden RI untuk Sisa Masa Jabatan 2024–2029",
+   "aktor": "WAPRES",
+   "jenis": "PELANTIKAN",
+   "tanggal_acara": "2026-12-11",
+   "tanggal_terbit": "2026-12-11",
+   "audiens": null,
+   "topik": [
+    "hukum",
+    "infrastruktur"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,
