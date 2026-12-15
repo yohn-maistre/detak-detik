@@ -4,7 +4,7 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-15T07:28:55+00:00",
+ "diambil": "2026-12-15T15:34:14+00:00",
  "acara": [
   {
    "id": "d04e9eacd62c",
@@ -25,6 +25,71 @@
    "id": "5ea937c08229",
    "url": "https://wapresri.go.id/minta-maaf-dan-apresiasi-jajaran-kementan-wapres-sebut-sebagai-jihad-untuk-negara/",
    "judul": "Minta Maaf dan Apresiasi Jajaran Kementan, Wapres Sebut sebagai Jihad untuk Negara",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "4a3d9d44365d",
+   "url": "https://setkab.go.id/presiden-prabowo-hadiri-ktt-g20-miami-bawa-kepentingan-indonesia-ke-panggung-ekonomi-global/",
+   "judul": "Presiden Prabowo Hadiri KTT G20 Miami, Bawa Kepentingan Indonesia ke Panggung Ekonomi Global",
+   "aktor": "PRESIDEN",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "luar-negeri"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "291d455e5104",
+   "url": "https://wapresri.go.id/pamit-dari-kementan-wapres-sampaikan-permohonan-maaf-kepada-awak-media/",
+   "judul": "Pamit dari Kementan, Wapres Sampaikan Permohonan Maaf kepada Awak Media",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": "Awak Media",
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "7ab764b0f5ec",
+   "url": "https://wapresri.go.id/pastikan-seluruh-sektor-pemerintahan-tetap-berjalan-wapres-tegaskan-komitmen-tindak-lanjuti-arahan-presiden/",
+   "judul": "Pastikan Seluruh Sektor Pemerintahan Tetap Berjalan, Wapres Tegaskan Komitmen Tindak Lanjuti Arahan Presiden",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "eb61816043ce",
+   "url": "https://wapresri.go.id/wapres-amran-yakin-putra-putri-terbaik-bangsa-siap-lanjutkan-kepemimpinan-di-kementan/",
+   "judul": "Wapres Amran Yakin Putra-Putri Terbaik Bangsa Siap Lanjutkan Kepemimpinan di Kementan",
    "aktor": "WAPRES",
    "jenis": "LAINNYA",
    "tanggal_acara": "2026-12-15",
