@@ -1,0 +1,121 @@
+{
+ "edisi": 416,
+ "terbit": "2026-12-15T06:53:00.405347+00:00",
+ "sesi": "petang",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-416-01",
+   "judul": "Di Depan Donald Trump dan Pemimpin Negara G20, Presiden Prabowo Kobarkan Semangat Perdamaian Palestina",
+   "skor": 35
+  },
+  {
+   "id": "klp-416-02",
+   "judul": "Ramalan Zodiak Aquarius dan Pisces 15 Desember 2026: Mulai dari Cinta, Karir, Kesehatan dan Keuangan",
+   "skor": 25
+  },
+  {
+   "id": "klp-416-03",
+   "judul": "Peran Aktor Adly Fairuz dalam Jaringan Bandar Narkoba Faturahman ‘Bad Boy’, Upayakan Penghapusan DPO",
+   "skor": 19
+  },
+  {
+   "id": "klp-416-04",
+   "judul": "Fakta Baru Kasus Pengeroyokan Silva, Salah Satu Tersangka Ngaku Sempat Dikeroyok 15 Orang",
+   "skor": 18
+  },
+  {
+   "id": "klp-416-05",
+   "judul": "Libur Nataru 2026/2027, Bisa Menginap di Rest Area Tol Batang-Semarang Tanpa Keluar Tol",
+   "skor": 16
+  },
+  {
+   "id": "klp-416-06",
+   "judul": "Presiden Prabowo Paparkan Reformasi Indonesia ke Investor AS: Berantas Korupsi hingga Pangkas BUMN",
+   "skor": 16
+  },
+  {
+   "id": "klp-416-07",
+   "judul": "Resmi Melantai di BEI, Saham ANDA Banjir Peminat hingga Oversubscribed 130,48 Kali",
+   "skor": 15
+  },
+  {
+   "id": "klp-416-08",
+   "judul": "Penting! Info dari BGN soal Syarat Bantuan Pemerintah 2027 bagi Yayasan & Mitra SPPG",
+   "skor": 15
+  },
+  {
+   "id": "klp-416-09",
+   "judul": "Wakili Pemerintah, Mendagri Tito Setuju RUU Pemerintahan Aceh Dibawa ke Sidang Paripurna",
+   "skor": 13
+  },
+  {
+   "id": "klp-416-10",
+   "judul": "Kasus Pemukulan Pemain Persebaya Berlanjut! 3 Pemain Persib Resmi Lapor Bareskrim Polri",
+   "skor": 12
+  },
+  {
+   "id": "klp-416-11",
+   "judul": "Bank Indonesia Catat Utang Luar Negeri Tembus 461 Miliar Dolar AS, ULN Pemerintah Meningkat",
+   "skor": 12
+  },
+  {
+   "id": "klp-416-12",
+   "judul": "Israel Kembali Serang Lebanon, Aksi Militer Pertama di Era Perdana Menteri Gadi Eisenkot",
+   "skor": 12
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}

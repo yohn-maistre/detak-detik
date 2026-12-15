@@ -4,8 +4,23 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-14T09:37:30+00:00",
+ "diambil": "2026-12-15T06:53:28+00:00",
  "acara": [
+  {
+   "id": "d04e9eacd62c",
+   "url": "https://wapresri.go.id/rapat-bersama-jajaran-kementan-pukul-05-00-wib-wapres-amran-tindak-lanjuti-kunjungan-kerja-di-wamena/",
+   "judul": "Rapat Bersama Jajaran Kementan Pukul 05.00 WIB, Wapres Amran Tindak Lanjuti Kunjungan Kerja di Wamena",
+   "aktor": "WAPRES",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "c3fc300d8aa2",
    "url": "https://wapresri.go.id/wapres-amran-serahkan-alat-pertanian-petani-wamena-kembali-ke-kebun/",
@@ -65,6 +80,70 @@
    "topik": [
     "pendidikan"
    ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "902a6b4570ad",
+   "url": "https://wapresri.go.id/hut-ke-50-kkss-wapres-amran-ajak-16-juta-anggota-jadi-obor-kebaikan-bagi-bangsa/",
+   "judul": "HUT ke-50 KKSS, Wapres Amran Ajak 16 Juta Anggota Jadi Obor Kebaikan bagi Bangsa",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "4a0bcbd59642",
+   "url": "https://wapresri.go.id/wapres-amran-tolak-rompi-anti-peluru-nyawanya-tidak-lebih-mulia-dari-nyawa-rakyat/",
+   "judul": "Wapres Amran Tolak Rompi Anti Peluru, Nyawanya Tidak Lebih Mulia dari Nyawa Rakyat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "6ddb756bed39",
+   "url": "https://wapresri.go.id/temui-pengungsi-di-wamena-wapres-pastikan-pemulihan-berjalan-menyeluruh/",
+   "judul": "Temui Pengungsi di Wamena, Wapres Pastikan Pemulihan Berjalan Menyeluruh",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "640397ca3795",
+   "url": "https://wapresri.go.id/wapres-amran-kunjungi-wamena-sampaikan-salam-presiden-untuk-papua/",
+   "judul": "Wapres Amran Kunjungi Wamena, Sampaikan Salam Presiden untuk Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-14",
+   "tanggal_terbit": "2026-12-14",
+   "audiens": null,
+   "topik": [],
    "venue": null,
    "kota": null,
    "prov": null,
