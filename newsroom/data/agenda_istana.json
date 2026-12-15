@@ -4,7 +4,7 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-15T06:53:28+00:00",
+ "diambil": "2026-12-15T07:28:55+00:00",
  "acara": [
   {
    "id": "d04e9eacd62c",
@@ -12,6 +12,21 @@
    "judul": "Rapat Bersama Jajaran Kementan Pukul 05.00 WIB, Wapres Amran Tindak Lanjuti Kunjungan Kerja di Wamena",
    "aktor": "WAPRES",
    "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "5ea937c08229",
+   "url": "https://wapresri.go.id/minta-maaf-dan-apresiasi-jajaran-kementan-wapres-sebut-sebagai-jihad-untuk-negara/",
+   "judul": "Minta Maaf dan Apresiasi Jajaran Kementan, Wapres Sebut sebagai Jihad untuk Negara",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
    "tanggal_acara": "2026-12-15",
    "tanggal_terbit": "2026-12-15",
    "audiens": null,
