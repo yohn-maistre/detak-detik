@@ -4,8 +4,57 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-16T04:28:06+00:00",
+ "diambil": "2026-12-16T09:34:41+00:00",
  "acara": [
+  {
+   "id": "cd913edc80a6",
+   "url": "https://setkab.go.id/bersatu-di-tengah-ketidakpastian-global-presiden-prabowo-dan-para-pemimpin-mikta-perkuat-komitmen-multilateralisme/",
+   "judul": "Bersatu di Tengah Ketidakpastian Global, Presiden Prabowo dan Para Pemimpin MIKTA Perkuat Komitmen Multilateralisme",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-16",
+   "tanggal_terbit": "2026-12-16",
+   "audiens": null,
+   "topik": [
+    "pangan",
+    "luar-negeri",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "d3c797a5a685",
+   "url": "https://wapresri.go.id/wapres-amran-ajak-pegawai-setwapres-bangun-budaya-kerja-berkarakter-dan-berorientasi-hasil/",
+   "judul": "Wapres Amran Ajak Pegawai Setwapres Bangun Budaya Kerja Berkarakter dan Berorientasi Hasil",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-16",
+   "tanggal_terbit": "2026-12-16",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "6a8eaa59318a",
+   "url": "https://wapresri.go.id/awali-kerja-pukul-05-00-wib-wapres-amran-perkuat-koordinasi-dengan-jajaran-setwapres/",
+   "judul": "Awali Kerja Pukul 05.00 WIB, Wapres Amran Perkuat Koordinasi dengan Jajaran Setwapres",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-16",
+   "tanggal_terbit": "2026-12-16",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "d04e9eacd62c",
    "url": "https://wapresri.go.id/rapat-bersama-jajaran-kementan-pukul-05-00-wib-wapres-amran-tindak-lanjuti-kunjungan-kerja-di-wamena/",
