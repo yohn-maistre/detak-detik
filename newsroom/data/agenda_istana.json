@@ -4,7 +4,7 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-15T15:34:14+00:00",
+ "diambil": "2026-12-16T04:28:06+00:00",
  "acara": [
   {
    "id": "d04e9eacd62c",
@@ -96,6 +96,23 @@
    "tanggal_terbit": "2026-12-15",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "996131dc3fce",
+   "url": "https://setkab.go.id/kenakan-beskap-dan-wastra-nusantara-presiden-prabowo-bawa-identitas-indonesia-ke-jamuan-makan-malam-pemimpin-dunia-di-g20/",
+   "judul": "Kenakan Beskap dan Wastra Nusantara, Presiden Prabowo Bawa Identitas Indonesia ke Jamuan Makan Malam Pemimpin Dunia di G20",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-15",
+   "tanggal_terbit": "2026-12-15",
+   "audiens": null,
+   "topik": [
+    "luar-negeri"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,
