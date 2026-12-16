@@ -9,8 +9,41 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-15T15:53:31+00:00",
+ "diambil": "2026-12-16T04:42:56+00:00",
  "baris": [
+  {
+   "id": "449f9795acf2",
+   "url": "https://pks.id/content/sekjen-pks-minta-bsu-segera-sampai-ke-pekerja-agar-daya-beli-membaik",
+   "judul": "Sekjen PKS Minta BSU Segera Sampai ke Pekerja agar Daya Beli Membaik",
+   "ringkas": "Anggota Komisi XI DPR RI dari Fraksi Partai Keadilan Sejahtera (PKS), Muhammad Kholid, mendukung Bantuan Subsidi Upah (BSU) dan meminta pemerintah segera menuntaskan penyalurannya kepada 12,27 juta pekerja yang berhak. Setiap penerima mendapat Rp600 ribu yang dibayarkan sekaligus",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "885b70eda1c6",
+   "url": "https://gerindra.id/2026/12/16/marlyn-maisarah-bantu-korban-banjir-parung-panjang-dan-dorong-normalisasi-kali-cibunar/",
+   "judul": "Marlyn Maisarah Bantu Korban Banjir Parung Panjang dan Dorong Normalisasi Kali Cibunar",
+   "ringkas": "Kepedulian terhadap warga terdampak banjir di Kecamatan Parung Panjang, Kabupaten Bogor, Minggu (13/12/2026), ditunjukkan Anggota Komisi V DPR RI Fraksi Partai Gerindra, Marlyn Maisarah. Melalui timnya, Marlyn menyampaikan keprihatinan sekaligus menyalurkan bantuan sembako untuk ",
+   "tanggal": "2026-12-16",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "a699b4b5210e",
+   "url": "https://gerindra.id/2026/12/16/presiden-prabowo-salurkan-1-020-ton-beras-dan-13-ribu-paket-sembako-untuk-warga-jayawijaya/",
+   "judul": "Presiden Prabowo Salurkan 1.020 Ton Beras dan 13 Ribu Paket Sembako untuk Warga Jayawijaya",
+   "ringkas": "Pemerintah pusat menyalurkan bantuan pangan dalam jumlah besar untuk masyarakat Kabupaten Jayawijaya, Papua Pegunungan. Sebanyak 1.020 ton beras dan 13 ribu paket sembako bantuan Presiden Republik Indonesia, Prabowo Subianto, tiba di Kantor Bupati Jayawijaya, Senin (14/12/2026). ",
+   "tanggal": "2026-12-16",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
   {
    "id": "75edb48afdd8",
    "url": "https://www.kemhan.go.id/2026/12/15/lanjutkan-kunker-di-kalbar-menhan-tinjau-yonif-tp-882-hulubalang-di-kubu-raya-tekankan-pengabdian-untuk-rakyat-dan-kesetiaan-mutlak-pada-negara.html",
@@ -2096,28 +2129,6 @@
    "partai": "gerindra"
   },
   {
-   "id": "5b45bfa3d021",
-   "url": "https://gerindra.id/2026/12/08/ruby-chairani-ruu-statistik-jadi-kunci-atasi-perbedaan-data-antarinstansi/",
-   "judul": "Ruby Chairani: RUU Statistik Jadi Kunci Atasi Perbedaan Data Antarinstansi",
-   "ringkas": "Anggota Komisi X DPR RI, Ruby Chairani Syiffadia, menilai pembaruan regulasi statistik menjadi langkah penting untuk mengatasi perbedaan data antarinstansi yang selama ini kerap menyulitkan pengambilan kebijakan. Melalui Rancangan Undang-Undang (RUU) tentang Statistik, pemerintah",
-   "tanggal": "2026-12-08",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "ec99ed15b658",
-   "url": "https://gerindra.id/2026/12/08/cegah-peredaran-produk-berbahaya-putih-sari-minta-kapasitas-pengawasan-bbpom-diperkuat/",
-   "judul": "Cegah Peredaran Produk Berbahaya, Putih Sari Minta Kapasitas Pengawasan BBPOM Diperkuat",
-   "ringkas": "Wakil Ketua Komisi IX DPR RI, Putih Sari, menyoroti keterbatasan anggaran yang dihadapi Balai Besar Pengawas Obat dan Makanan (BBPOM) Serang dalam menjalankan fungsi pengawasan obat dan makanan. Menurutnya, dukungan anggaran serta sarana dan prasarana perlu diperkuat agar cakupan",
-   "tanggal": "2026-12-08",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
    "id": "089bc6856dcc",
    "url": "https://tniad.mil.id/dorong-pembinaan-masyarakat-berlandaskan-pancasila-tni-ad-kembali-gelar-kasad-award-kampung-pancasila-2026/",
    "judul": "Dorong Pembinaan Masyarakat Berlandaskan Pancasila, TNI AD Kembali Gelar Kasad Award Kampung Pancasila 2026",
@@ -2704,17 +2715,6 @@
    "url": "https://pks.id/content/hnw-dukung-percepatan-revisi-uu-perlindungan-anak-dengan-pemberatan-sanksi-bagi-pelaku",
    "judul": "HNW Dukung Percepatan Revisi UU Perlindungan Anak dengan Pemberatan Sanksi bagi Pelaku",
    "ringkas": "Anggota Komisi VIII DPR RI, yang antara lain bermitra dengan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA), Hidayat Nur Wahid (HNW), mendukung percepatan revisi UU Perlindungan Anak, bahkan UU Sistem Peradilan Pidana Anak (SPPA), menyusul berulangnya kasus ",
-   "tanggal": "2026-12-01",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "52342797874b",
-   "url": "https://pks.id/content/tragedi-malang-saatnya-mengembalikan-ruh-pendidikan-indonesia",
-   "judul": "Tragedi Malang, Saatnya Mengembalikan Ruh Pendidikan Indonesia",
-   "ringkas": null,
    "tanggal": "2026-12-01",
    "kanal": "pks",
    "lembaga": "PKS",
