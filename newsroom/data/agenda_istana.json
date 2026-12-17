@@ -4,8 +4,112 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-16T19:33:15+00:00",
+ "diambil": "2026-12-17T15:56:20+00:00",
  "acara": [
+  {
+   "id": "ddd435b4e73a",
+   "url": "https://setkab.go.id/momen-kehangatan-presiden-prabowo-dengan-sejumlah-pemimpin-dunia-di-ktt-g20-miami/",
+   "judul": "Momen Kehangatan Presiden Prabowo dengan Sejumlah Pemimpin Dunia di KTT G20 Miami",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [
+    "luar-negeri"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "d0a55c62f402",
+   "url": "https://wapresri.go.id/ucapkan-selamat-kepada-wapres-amran-ketua-npc-yakin-persahabatan-kedua-negara-semakin-kuat/",
+   "judul": "Ucapkan Selamat Kepada Wapres Amran, Ketua NPC Yakin Persahabatan Kedua Negara Semakin Kuat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "0fbd725d44f7",
+   "url": "https://wapresri.go.id/bangun-kemitraan-ekonomi-indonesia-tiongkok-yang-saling-menguntungkan-wapres-amran-utamakan-kesejahteraan-masyarakat/",
+   "judul": "Bangun Kemitraan Ekonomi Indonesia-Tiongkok yang Saling Menguntungkan, Wapres Amran Utamakan Kesejahteraan Masyarakat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "luar-negeri"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "a1566cd156d5",
+   "url": "https://wapresri.go.id/bahas-kemitraan-investasi-dengan-tiongkok-wapres-amran-dorong-perdagangan-bilateral-semakin-berimbang-dan-bernilai-tambah/",
+   "judul": "Bahas Kemitraan Investasi dengan Tiongkok, Wapres Amran Dorong Perdagangan Bilateral Semakin Berimbang dan Bernilai Tambah",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "luar-negeri"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "83de953ba977",
+   "url": "https://wapresri.go.id/ketahanan-pangan-dan-hilirisasi-pertanian-jadi-prioritas-wapres-amran-perluas-kerja-sama-dengan-tiongkok/",
+   "judul": "Ketahanan Pangan dan Hilirisasi Pertanian Jadi Prioritas, Wapres Amran Perluas Kerja Sama dengan Tiongkok",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [
+    "pangan",
+    "luar-negeri",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "ee316bb9d405",
+   "url": "https://wapresri.go.id/terima-kunjungan-kehormatan-ketua-npc-tiongkok-wapres-amran-tekankan-percepatan-ratifikasi-perjanjian-bilateral/",
+   "judul": "Terima Kunjungan Kehormatan Ketua NPC Tiongkok, Wapres Amran Tekankan Percepatan Ratifikasi Perjanjian Bilateral",
+   "aktor": "WAPRES",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-17",
+   "tanggal_terbit": "2026-12-17",
+   "audiens": null,
+   "topik": [
+    "luar-negeri"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "cd913edc80a6",
    "url": "https://setkab.go.id/bersatu-di-tengah-ketidakpastian-global-presiden-prabowo-dan-para-pemimpin-mikta-perkuat-komitmen-multilateralisme/",
