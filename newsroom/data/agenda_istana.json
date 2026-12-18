@@ -4,8 +4,102 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-17T15:56:20+00:00",
+ "diambil": "2026-12-18T15:53:37+00:00",
  "acara": [
+  {
+   "id": "abb714c4e8ce",
+   "url": "https://wapresri.go.id/sambut-kepulangan-presiden-dari-ktt-g20-wapres-amran-laporkan-perkembangan-penanganan-papua/",
+   "judul": "Sambut Kepulangan Presiden dari KTT G20, Wapres Amran Laporkan Perkembangan Penanganan Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "d7aaf4c96cb8",
+   "url": "https://wapresri.go.id/pastikan-janji-pemerintah-terlaksana-wapres-amran-sebut-bantuan-pangan-dan-alsintan-telah-tiba-di-papua/",
+   "judul": "Pastikan Janji Pemerintah Terlaksana, Wapres Amran Sebut Bantuan Pangan dan Alsintan Telah Tiba di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "ca6ea5e2f378",
+   "url": "https://wapresri.go.id/perkuat-kolaborasi-wapres-dorong-papua-aman-damai-dan-sejahtera/",
+   "judul": "Perkuat Kolaborasi, Wapres Dorong Papua Aman, Damai, dan Sejahtera",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "cfa21ddc6e72",
+   "url": "https://wapresri.go.id/wapres-dorong-pengembangan-potensi-lokal-papua-untuk-perluas-lapangan-kerja/",
+   "judul": "Wapres Dorong Pengembangan Potensi Lokal Papua untuk Perluas Lapangan Kerja",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "84f0121e317c",
+   "url": "https://wapresri.go.id/wapres-amran-seribu-program-tanpa-aksi-nyata-tak-akan-selesaikan-masalah-papua/",
+   "judul": "Wapres Amran: Seribu Program Tanpa Aksi Nyata, Tak Akan Selesaikan Masalah Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "83b68d9642cf",
+   "url": "https://wapresri.go.id/pimpin-rapat-papua-wapres-tekankan-percepatan-pembangunan-berbasis-potensi-dan-kebutuhan-masyarakat/",
+   "judul": "Pimpin Rapat Papua, Wapres Tekankan Percepatan Pembangunan Berbasis Potensi dan Kebutuhan Masyarakat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-18",
+   "tanggal_terbit": "2026-12-18",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "ddd435b4e73a",
    "url": "https://setkab.go.id/momen-kehangatan-presiden-prabowo-dengan-sejumlah-pemimpin-dunia-di-ktt-g20-miami/",
