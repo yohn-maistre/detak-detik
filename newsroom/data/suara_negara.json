@@ -9,8 +9,18 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-17T16:24:11+00:00",
+ "diambil": "2026-12-18T01:08:16+00:00",
  "baris": [
+  {
+   "id": "8a9c7b6c5498",
+   "url": "https://tniad.mil.id/terkait-video-viral-penugasan-prajurit-ke-papua-ini-penjelasan-tni-ad/",
+   "judul": "Terkait Video Viral Penugasan Prajurit ke Papua, Ini Penjelasan TNI AD",
+   "ringkas": "Terkait video yang beredar di media sosial dan memperlihatkan oknum prajurit TNI AD diduga menyampaikan penolakan terhadap penempatan tugas di Papua, dapat kami sampaikan bahwa hal tersebut merupakan aksi spontanitas....",
+   "tanggal": "2026-12-18",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
   {
    "id": "511960b2f943",
    "url": "https://emedia.dpr.go.id/news/2026/12/17/dpr-minta-pemerintah-pastikan-kesiapan-jalur-mudik-dan-kebutuhan-pokok-jelang-nataru",
@@ -3450,16 +3460,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "d8ada46724cf",
-   "url": "https://tniad.mil.id/potret-tmmd-ke-129/",
-   "judul": "Buku Potret TMMD ke-129",
-   "ringkas": "#TNIAD #TNIADMengabdiDanMembangunBersamaRakyat",
-   "tanggal": "2026-09-25",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "cbdd6cc5bafe",
