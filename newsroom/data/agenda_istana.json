@@ -4,8 +4,41 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-18T15:53:37+00:00",
+ "diambil": "2026-12-19T15:06:04+00:00",
  "acara": [
+  {
+   "id": "df268677ae86",
+   "url": "https://wapresri.go.id/jelang-natal-dan-tahun-baru-wapres-amran-tekankan-stabilitas-harga-pangan-dan-kesejahteraan-peternak/",
+   "judul": "Jelang Natal dan Tahun Baru, Wapres Amran Tekankan Stabilitas Harga Pangan dan Kesejahteraan Peternak",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-19",
+   "tanggal_terbit": "2026-12-19",
+   "audiens": null,
+   "topik": [
+    "pangan",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e11b691f6b2e",
+   "url": "https://wapresri.go.id/tindak-lanjuti-arahan-presiden-wapres-dorong-pengembangan-potensi-sagu-untuk-kesejahteraan-papua/",
+   "judul": "Tindak Lanjuti Arahan Presiden, Wapres Dorong Pengembangan Potensi Sagu untuk Kesejahteraan Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-19",
+   "tanggal_terbit": "2026-12-19",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "abb714c4e8ce",
    "url": "https://wapresri.go.id/sambut-kepulangan-presiden-dari-ktt-g20-wapres-amran-laporkan-perkembangan-penanganan-papua/",
