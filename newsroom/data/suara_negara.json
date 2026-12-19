@@ -9,7 +9,7 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-18T16:08:50+00:00",
+ "diambil": "2026-12-19T00:59:49+00:00",
  "baris": [
   {
    "id": "8a9c7b6c5498",
@@ -549,6 +549,16 @@
    "url": "https://www.kemhan.go.id/2026/12/18/wamenhan-i-ri-terima-delegasi-vietnam-perkuat-kemitraan-strategis-di-bidang-pertahanan.html",
    "judul": "Wamenhan I RI Terima Delegasi Vietnam, Perkuat Kemitraan Strategis di Bidang Pertahanan",
    "ringkas": "Jakarta – Wamenhan I RI menerima kunjungan kehormatan Ketua Komisi Pertahanan, Keamanan, dan Luar Negeri Majelis Nasional Vietnam, Senior Lieutenant...",
+   "tanggal": "2026-12-18",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "1e9550f2e511",
+   "url": "https://www.kemhan.go.id/2026/12/19/indonesia-australia-perkuat-kerja-sama-pertahanan-melalui-penandatanganan-implementing-arrangement-dca.html",
+   "judul": "Indonesia–Australia Perkuat Kerja Sama Pertahanan melalui Penandatanganan Implementing Arrangement DCA",
+   "ringkas": "Canberra, Australia – Kementerian Pertahanan Republik Indonesia terus memperkuat kerja sama pertahanan bilateral dengan Australia melalui penandatanganan Implementing Arrangement (IA)...",
    "tanggal": "2026-12-18",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
@@ -2750,16 +2760,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "b88372184583",
-   "url": "https://www.kemhan.go.id/2026/12/03/sinergi-pusat-dan-daerah-di-wamena-menhan-bersama-panglima-tni-kapolri-ka-bin-dan-kasad-rangkul-tokoh-adat-perkuat-persaudaraan-dan-percepat-pemulihan.html",
-   "judul": "Sinergi Pusat dan Daerah di Wamena: Menhan Bersama Panglima TNI, Kapolri, Ka BIN, dan Kasad Rangkul Tokoh Adat Perkuat Persaudaraan dan Percepat Pemulihan",
-   "ringkas": "Wamena — Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin bersama Panglima TNI, Kapolri, Kepala Badan Intelijen Negara (Ka BIN),...",
-   "tanggal": "2026-12-03",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
   },
   {
    "id": "140f0e457855",
