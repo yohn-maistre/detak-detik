@@ -4,8 +4,72 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-19T15:06:04+00:00",
+ "diambil": "2026-12-20T15:23:06+00:00",
  "acara": [
+  {
+   "id": "92824e5fb8db",
+   "url": "https://wapresri.go.id/wapres-amran-di-bawah-kepemimpinan-presiden-prabowo-stok-beras-tertinggi-sepanjang-sejarah/",
+   "judul": "Wapres Amran: di Bawah Kepemimpinan Presiden Prabowo, Stok Beras Tertinggi Sepanjang Sejarah",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-20",
+   "tanggal_terbit": "2026-12-20",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "1774a0337b65",
+   "url": "https://wapresri.go.id/wapres-amran-ajak-media-sampaikan-informasi-berimbang-dan-sebarkan-energi-positif/",
+   "judul": "Wapres Amran Ajak Media Sampaikan Informasi Berimbang dan Sebarkan Energi Positif",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-20",
+   "tanggal_terbit": "2026-12-20",
+   "audiens": null,
+   "topik": [
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "8c2b79af492b",
+   "url": "https://wapresri.go.id/wapres-amran-jangan-pasrah-hadapi-banjir-pompanisasi-jadi-salah-satu-solusi/",
+   "judul": "Wapres Amran: Jangan Pasrah Hadapi Banjir, Pompanisasi Jadi Salah Satu Solusi",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-20",
+   "tanggal_terbit": "2026-12-20",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "f464c94fbba1",
+   "url": "https://wapresri.go.id/terima-aspirasi-ulama-wapres-ajak-seluruh-elemen-bangsa-perkuat-persatuan/",
+   "judul": "Terima Aspirasi Ulama, Wapres Ajak Seluruh Elemen Bangsa Perkuat Persatuan",
+   "aktor": "WAPRES",
+   "jenis": "MENERIMA",
+   "tanggal_acara": "2026-12-20",
+   "tanggal_terbit": "2026-12-20",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "df268677ae86",
    "url": "https://wapresri.go.id/jelang-natal-dan-tahun-baru-wapres-amran-tekankan-stabilitas-harga-pangan-dan-kesejahteraan-peternak/",
