@@ -1,0 +1,121 @@
+{
+ "edisi": 427,
+ "terbit": "2026-12-21T00:35:14.774446+00:00",
+ "sesi": "pagi",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-427-01",
+   "judul": "Cuaca Ekstrem Bayangi Nataru",
+   "skor": 43
+  },
+  {
+   "id": "klp-427-02",
+   "judul": "Kematian pengusaha showroom mobil — Mengapa klaim korban menembak diri sendiri diragukan?",
+   "skor": 32
+  },
+  {
+   "id": "klp-427-03",
+   "judul": "Adik Gubernur Kaltim Rudy Mas'ud Jadi Tersangka Kasus Dugaan Korupsi Pengadaan Alat Kesehatan",
+   "skor": 24
+  },
+  {
+   "id": "klp-427-04",
+   "judul": "Manchester United di Dasar Klasemen Saat Natal, Pochettino Akui Bencana tapi Yakin Segera Bangkit",
+   "skor": 18
+  },
+  {
+   "id": "klp-427-05",
+   "judul": "Ulang Tahun ke-28 Manis! Kylian Mbappe Cetak Brace saat Real Madrid Bungkam Deportivo 3-0",
+   "skor": 15
+  },
+  {
+   "id": "klp-427-06",
+   "judul": "Bulog Jabar Capai 104 Persen Target Pengadaan, Perkuat Kolaborasi Mitra Makloon",
+   "skor": 12
+  },
+  {
+   "id": "klp-427-07",
+   "judul": "Baru 6 Bulan Menjabat, Ipswich Town Pecat Gary O'Neil Usai Keok 0-4 dari Brighton",
+   "skor": 12
+  },
+  {
+   "id": "klp-427-08",
+   "judul": "Selebgram Aa Juju Dinyatakan Sehat Usai Diperiksa Polisi, Keluarga Ajukan Rehabilitasi",
+   "skor": 12
+  },
+  {
+   "id": "klp-427-09",
+   "judul": "Musim Hujan saat Liburan Nataru, Pengelola Wisata Diminta Utamakan Keselamatan Pengunjung",
+   "skor": 10
+  },
+  {
+   "id": "klp-427-10",
+   "judul": "Dukung Mobilitas Masyarakat dan Aktivitas Industri saat Nataru 2026-2027, Patra Logistik Optimalkan 326 Titik Penyaluran di Maluku–Papua",
+   "skor": 10
+  },
+  {
+   "id": "klp-427-11",
+   "judul": "Teknologi Presisi Bantu Tingkatkan Mutu Genetik Ayam Lokal",
+   "skor": 9
+  },
+  {
+   "id": "klp-427-12",
+   "judul": "Sidak Pasar di Cimahi, Dirut BULOG Pastikan Harga Bahan Pokok Stabil Menjelang Nataru",
+   "skor": 9
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}
