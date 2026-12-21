@@ -9,8 +9,19 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-20T15:37:28+00:00",
+ "diambil": "2026-12-21T00:52:38+00:00",
  "baris": [
+  {
+   "id": "2bb4bc00100a",
+   "url": "https://pks.id/content/ketua-dpp-pks-perekonomian-indonesia-2026-berhasil-bertahan-dari-tekanan-tahun-2027-harus-waspada",
+   "judul": "Ketua DPP PKS: Perekonomian Indonesia 2026 Berhasil Bertahan dari Tekanan, Tahun 2027 Harus Waspada",
+   "ringkas": "Bidang Ekonomi, Keuangan, dan Industri (EKUIN) DPP PKS mengelar Webinar Refleksi Ekonomi Akhir Tahun 2026 Dan Outlook Ekonomi 2027, Kamis (17/12/2026). Agenda yang dilaksanakan secara online dan disiarkan langsung melalui kanal PKSTV tersebut menghadirkan Menteri Keuangan RI Suah",
+   "tanggal": "2026-12-21",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
   {
    "id": "23b6aee37c7d",
    "url": "https://emedia.dpr.go.id/news/2026/12/20/legislator-bidik-peningkatan-kapasitas-bandara-minangkabau-hingga-57-juta-penumpang",
@@ -149,16 +160,6 @@
    "tanggal": "2026-12-20",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "be24ccd1ef6e",
-   "url": "https://tniad.mil.id/tinjau-pembangunan-kdkmp-di-timor-tengah-selatan-kasad-dorong-penguatan-ekonomi-masyarakat/",
-   "judul": "Tinjau Pembangunan KDKMP di Timor Tengah Selatan, Kasad Dorong Penguatan Ekonomi Masyarakat",
-   "ringkas": "Timor Tengah Selatan, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi meninjau pembangunan Koperasi Desa/Kelurahan Merah Putih (KDKMP) di Kelurahan Karang Siri, Kecamatan Kota SoE, Kabupaten Timor...",
-   "tanggal": "2026-12-19",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -372,6 +373,16 @@
    "cabang": "aparat"
   },
   {
+   "id": "be24ccd1ef6e",
+   "url": "https://tniad.mil.id/tinjau-pembangunan-kdkmp-di-timor-tengah-selatan-kasad-dorong-penguatan-ekonomi-masyarakat/",
+   "judul": "Tinjau Pembangunan KDKMP di Timor Tengah Selatan, Kasad Dorong Penguatan Ekonomi Masyarakat",
+   "ringkas": "Timor Tengah Selatan, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi meninjau pembangunan Koperasi Desa/Kelurahan Merah Putih (KDKMP) di Kelurahan Karang Siri, Kecamatan Kota SoE, Kabupaten Timor...",
+   "tanggal": "2026-12-19",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "e098888a0cd2",
    "url": "https://gerindra.id/2026/12/19/gelar-bimtek-dprd-gerindra-se-jabar-sugiono-tekankan-kedekatan-dengan-masyarakat/",
    "judul": "Gelar Bimtek DPRD Gerindra se-Jabar, Sugiono Tekankan Kedekatan dengan Masyarakat",
@@ -425,16 +436,6 @@
    "lembaga": "Partai Gerindra",
    "cabang": "partai",
    "partai": "gerindra"
-  },
-  {
-   "id": "8a9c7b6c5498",
-   "url": "https://tniad.mil.id/terkait-video-viral-penugasan-prajurit-ke-papua-ini-penjelasan-tni-ad/",
-   "judul": "Terkait Video Viral Penugasan Prajurit ke Papua, Ini Penjelasan TNI AD",
-   "ringkas": "Terkait video yang beredar di media sosial dan memperlihatkan oknum prajurit TNI AD diduga menyampaikan penolakan terhadap penempatan tugas di Papua, dapat kami sampaikan bahwa hal tersebut merupakan aksi spontanitas....",
-   "tanggal": "2026-12-18",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "77c5b360c328",
@@ -787,6 +788,82 @@
    "cabang": "aparat"
   },
   {
+   "id": "8a9c7b6c5498",
+   "url": "https://tniad.mil.id/terkait-video-viral-penugasan-prajurit-ke-papua-ini-penjelasan-tni-ad/",
+   "judul": "Terkait Video Viral Penugasan Prajurit ke Papua, Ini Penjelasan TNI AD",
+   "ringkas": "Terkait video yang beredar di media sosial dan memperlihatkan oknum prajurit TNI AD diduga menyampaikan penolakan terhadap penempatan tugas di Papua, dapat kami sampaikan bahwa hal tersebut merupakan aksi spontanitas....",
+   "tanggal": "2026-12-18",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "8ac9f17d0959",
+   "url": "https://gerindra.id/2026/12/18/kawal-ketahanan-pangan-melati-salurkan-bantuan-beras-bagi-warga-belitung/",
+   "judul": "Kawal Ketahanan Pangan, Melati Salurkan Bantuan Beras bagi Warga Belitung",
+   "ringkas": "Anggota Komisi IV DPR RI, Melati, menyalurkan bantuan pangan beras secara simbolis kepada masyarakat di Kelurahan Tanjung Pendam dan Kelurahan Parit, Kabupaten Belitung, Provinsi Kepulauan Bangka Belitung. Bantuan tersebut merupakan alokasi Oktober–Desember yang disalurkan pemeri",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "0a2849ef4c1e",
+   "url": "https://gerindra.id/2026/12/18/gerak-cepat-bantu-korban-kebakaran-pd-tidar-kaltara-hadir-di-nunukan/",
+   "judul": "Gerak Cepat Bantu Korban Kebakaran, PD TIDAR Kaltara Hadir di Nunukan",
+   "ringkas": "Kepedulian terhadap masyarakat terdampak bencana diwujudkan melalui aksi nyata Pengurus Daerah (PD) Tunas Indonesia Raya (TIDAR) Kalimantan Utara bersama Pengurus Cabang (PC) TIDAR Nunukan. Keduanya turun langsung mengunjungi lokasi kebakaran dan menyalurkan 31 paket sembako bagi",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "6326c1cf8332",
+   "url": "https://gerindra.id/2026/12/18/cegah-sengketa-regulasi-bob-hasan-pastikan-baleg-dpr-kawal-implementasi-uu-pemerintahan-aceh/",
+   "judul": "Cegah Sengketa Regulasi, Bob Hasan Pastikan Baleg DPR Kawal Implementasi UU Pemerintahan Aceh",
+   "ringkas": "Ketua Badan Legislasi (Baleg) DPR RI, Bob Hasan, memastikan pihaknya akan mengawal pelaksanaan perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh agar berjalan sesuai tata urutan peraturan perundang-undangan. Pengawalan ini dilakukan untuk mencegah tumpang tind",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "781d61548f6c",
+   "url": "https://gerindra.id/2026/12/18/uu-pemerintahan-aceh-direvisi-ta-khalid-ingatkan-pentingnya-menjalankan-kewenangan/",
+   "judul": "UU Pemerintahan Aceh Direvisi, TA Khalid Ingatkan Pentingnya Menjalankan Kewenangan",
+   "ringkas": "Anggota Badan Legislasi (Baleg) DPR RI, T.A. Khalid, menegaskan bahwa pengesahan perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh harus diikuti dengan pelaksanaan kewenangan secara optimal dan bertanggung jawab. Menurutnya, kewenangan yang telah diperjuangkan",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "03d24f52139d",
+   "url": "https://gerindra.id/2026/12/18/bob-hasan-mou-helsinki-harus-jadi-pijakan-perubahan-uu-pemerintahan-aceh/",
+   "judul": "Bob Hasan: MoU Helsinki Harus Jadi Pijakan Perubahan UU Pemerintahan Aceh",
+   "ringkas": "Ketua Badan Legislasi (Baleg) DPR RI, Bob Hasan, menegaskan pencantuman Nota Kesepahaman (MoU) Helsinki dalam konsiderans menimbang perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh merupakan penegasan terhadap landasan historis, filosofis, dan sosiologis lahi",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
+   "id": "c33738521115",
+   "url": "https://gerindra.id/2026/12/18/presiden-prabowo-tebar-kehangatan-di-ktt-g20-bawa-pesan-persahabatan-indonesia-ke-dunia/",
+   "judul": "Presiden Prabowo Tebar Kehangatan di KTT G20, Bawa Pesan Persahabatan Indonesia ke Dunia",
+   "ringkas": "Suasana hangat mewarnai sejumlah momen Presiden Republik Indonesia, Prabowo Subianto, di sela-sela rangkaian Konferensi Tingkat Tinggi (KTT) G20 di Miami, Florida, Amerika Serikat. Presiden Prabowo tampak berbincang akrab dengan sejumlah pemimpin dunia, mencerminkan eratnya hubun",
+   "tanggal": "2026-12-18",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
    "id": "26b04bd61dbf",
    "url": "https://pks.id/content/ketua-bksap-dpr-162-negara-akui-palestina-merdeka-rezim-baru-israel-justru-terus-menolak-solusi-dua-negara",
    "judul": "Ketua BKSAP DPR: 162 Negara Akui Palestina Merdeka, Rezim Baru Israel Justru Terus Menolak Solusi Dua Negara",
@@ -864,92 +941,6 @@
    "partai": "pks"
   },
   {
-   "id": "8ac9f17d0959",
-   "url": "https://gerindra.id/2026/12/18/kawal-ketahanan-pangan-melati-salurkan-bantuan-beras-bagi-warga-belitung/",
-   "judul": "Kawal Ketahanan Pangan, Melati Salurkan Bantuan Beras bagi Warga Belitung",
-   "ringkas": "Anggota Komisi IV DPR RI, Melati, menyalurkan bantuan pangan beras secara simbolis kepada masyarakat di Kelurahan Tanjung Pendam dan Kelurahan Parit, Kabupaten Belitung, Provinsi Kepulauan Bangka Belitung. Bantuan tersebut merupakan alokasi Oktober–Desember yang disalurkan pemeri",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "0a2849ef4c1e",
-   "url": "https://gerindra.id/2026/12/18/gerak-cepat-bantu-korban-kebakaran-pd-tidar-kaltara-hadir-di-nunukan/",
-   "judul": "Gerak Cepat Bantu Korban Kebakaran, PD TIDAR Kaltara Hadir di Nunukan",
-   "ringkas": "Kepedulian terhadap masyarakat terdampak bencana diwujudkan melalui aksi nyata Pengurus Daerah (PD) Tunas Indonesia Raya (TIDAR) Kalimantan Utara bersama Pengurus Cabang (PC) TIDAR Nunukan. Keduanya turun langsung mengunjungi lokasi kebakaran dan menyalurkan 31 paket sembako bagi",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "6326c1cf8332",
-   "url": "https://gerindra.id/2026/12/18/cegah-sengketa-regulasi-bob-hasan-pastikan-baleg-dpr-kawal-implementasi-uu-pemerintahan-aceh/",
-   "judul": "Cegah Sengketa Regulasi, Bob Hasan Pastikan Baleg DPR Kawal Implementasi UU Pemerintahan Aceh",
-   "ringkas": "Ketua Badan Legislasi (Baleg) DPR RI, Bob Hasan, memastikan pihaknya akan mengawal pelaksanaan perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh agar berjalan sesuai tata urutan peraturan perundang-undangan. Pengawalan ini dilakukan untuk mencegah tumpang tind",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "781d61548f6c",
-   "url": "https://gerindra.id/2026/12/18/uu-pemerintahan-aceh-direvisi-ta-khalid-ingatkan-pentingnya-menjalankan-kewenangan/",
-   "judul": "UU Pemerintahan Aceh Direvisi, TA Khalid Ingatkan Pentingnya Menjalankan Kewenangan",
-   "ringkas": "Anggota Badan Legislasi (Baleg) DPR RI, T.A. Khalid, menegaskan bahwa pengesahan perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh harus diikuti dengan pelaksanaan kewenangan secara optimal dan bertanggung jawab. Menurutnya, kewenangan yang telah diperjuangkan",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "03d24f52139d",
-   "url": "https://gerindra.id/2026/12/18/bob-hasan-mou-helsinki-harus-jadi-pijakan-perubahan-uu-pemerintahan-aceh/",
-   "judul": "Bob Hasan: MoU Helsinki Harus Jadi Pijakan Perubahan UU Pemerintahan Aceh",
-   "ringkas": "Ketua Badan Legislasi (Baleg) DPR RI, Bob Hasan, menegaskan pencantuman Nota Kesepahaman (MoU) Helsinki dalam konsiderans menimbang perubahan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh merupakan penegasan terhadap landasan historis, filosofis, dan sosiologis lahi",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "c33738521115",
-   "url": "https://gerindra.id/2026/12/18/presiden-prabowo-tebar-kehangatan-di-ktt-g20-bawa-pesan-persahabatan-indonesia-ke-dunia/",
-   "judul": "Presiden Prabowo Tebar Kehangatan di KTT G20, Bawa Pesan Persahabatan Indonesia ke Dunia",
-   "ringkas": "Suasana hangat mewarnai sejumlah momen Presiden Republik Indonesia, Prabowo Subianto, di sela-sela rangkaian Konferensi Tingkat Tinggi (KTT) G20 di Miami, Florida, Amerika Serikat. Presiden Prabowo tampak berbincang akrab dengan sejumlah pemimpin dunia, mencerminkan eratnya hubun",
-   "tanggal": "2026-12-18",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
-  },
-  {
-   "id": "1214f2c383ac",
-   "url": "https://tniad.mil.id/kasad-kunjungi-pengungsi-di-jayapura-tni-ad-hadir-bantu-warga-terdampak-kerusuhan/",
-   "judul": "Kasad Kunjungi Pengungsi di Jayapura, TNI AD Hadir Bantu Warga Terdampak Kerusuhan",
-   "ringkas": "Jayapura, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi, pada Kamis (17/12/2026), mengunjungi warga yang mengungsi di Jayapura pascakerusuhan yang melanda Wamena. Kunjungan ini menjadi wujud kepedulian...",
-   "tanggal": "2026-12-17",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "52d1f35be827",
-   "url": "https://tniad.mil.id/seminar-tni-ad-viii-bahas-strategi-pembangunan-papua-melalui-pendekatan-geokultural-dan-multiaktor/",
-   "judul": "Seminar TNI AD VIII Bahas Strategi Pembangunan Papua melalui Pendekatan Geokultural dan Multiaktor",
-   "ringkas": "Bandung, tniad.mil.id – TNI Angkatan Darat menggelar Seminar TNI AD VIII Tahun 2026 di Gedung Prof. Dr. Satrio Seskoad, Bandung, Kamis (17/12/2026). Mengusung tema “Pembangunan Papua secara Damai, Beradab, Bermartabat,...",
-   "tanggal": "2026-12-17",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "12dad68d5867",
    "url": "https://www.kemhan.go.id/2026/12/17/tinjau-marshalling-area-yonif-tp-344-jaya-dilaga-menhan-sjafrie-prajurit-yonif-tp-harus-jaga-kedaulatan-dan-hadir-membawa-manfaat-bagi-masyarakat.html",
    "judul": "Tinjau Marshalling Area Yonif TP 344/Jaya Dilaga, Menhan Sjafrie: Prajurit Yonif TP Harus Jaga Kedaulatan dan Hadir Membawa Manfaat bagi Masyarakat",
@@ -970,15 +961,24 @@
    "cabang": "aparat"
   },
   {
-   "id": "ed641385ed05",
-   "url": "https://pks.id/content/sowan-ke-ylpi-buntet-pesantren-cirebon-pks-siap-perjuangkan-aspirasi-pesantren",
-   "judul": "Sowan ke YLPI Buntet Pesantren Cirebon, PKS Siap Perjuangkan Aspirasi Pesantren",
-   "ringkas": "Presiden Partai Keadilan Sejahtera (PKS) Almuzzammil Yusuf (AMY) menegaskan komitmen PKS untuk menjadi corong aspirasi pesantren dan memperjuangkan kepentingan umat melalui peran anggota legislatif PKS.",
+   "id": "1214f2c383ac",
+   "url": "https://tniad.mil.id/kasad-kunjungi-pengungsi-di-jayapura-tni-ad-hadir-bantu-warga-terdampak-kerusuhan/",
+   "judul": "Kasad Kunjungi Pengungsi di Jayapura, TNI AD Hadir Bantu Warga Terdampak Kerusuhan",
+   "ringkas": "Jayapura, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi, pada Kamis (17/12/2026), mengunjungi warga yang mengungsi di Jayapura pascakerusuhan yang melanda Wamena. Kunjungan ini menjadi wujud kepedulian...",
    "tanggal": "2026-12-17",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "52d1f35be827",
+   "url": "https://tniad.mil.id/seminar-tni-ad-viii-bahas-strategi-pembangunan-papua-melalui-pendekatan-geokultural-dan-multiaktor/",
+   "judul": "Seminar TNI AD VIII Bahas Strategi Pembangunan Papua melalui Pendekatan Geokultural dan Multiaktor",
+   "ringkas": "Bandung, tniad.mil.id – TNI Angkatan Darat menggelar Seminar TNI AD VIII Tahun 2026 di Gedung Prof. Dr. Satrio Seskoad, Bandung, Kamis (17/12/2026). Mengusung tema “Pembangunan Papua secara Damai, Beradab, Bermartabat,...",
+   "tanggal": "2026-12-17",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "135436c7c013",
@@ -1080,6 +1080,17 @@
    "partai": "gerindra"
   },
   {
+   "id": "ed641385ed05",
+   "url": "https://pks.id/content/sowan-ke-ylpi-buntet-pesantren-cirebon-pks-siap-perjuangkan-aspirasi-pesantren",
+   "judul": "Sowan ke YLPI Buntet Pesantren Cirebon, PKS Siap Perjuangkan Aspirasi Pesantren",
+   "ringkas": "Presiden Partai Keadilan Sejahtera (PKS) Almuzzammil Yusuf (AMY) menegaskan komitmen PKS untuk menjadi corong aspirasi pesantren dan memperjuangkan kepentingan umat melalui peran anggota legislatif PKS.",
+   "tanggal": "2026-12-17",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
    "id": "d8e47f2d9a3b",
    "url": "https://kontras.org/ruu-pelaksana-pidana-mati-harusnya-diarahkan-untuk-penghapusan-pidana-mati-secara-de-facto-sesuai-amanat-kuhp-baru/",
    "judul": "RUU Pelaksana Pidana Mati Harusnya Diarahkan untuk Penghapusan Pidana Mati Secara De Facto Sesuai Amanat KUHP Baru",
@@ -1088,26 +1099,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "e286dfe2518a",
-   "url": "https://tniad.mil.id/hari-juang-tni-ad-kasad-karya-bakti-harus-beri-manfaat-nyata-bagi-rakyat/",
-   "judul": "Hari Juang TNI AD, Kasad: Karya Bakti Harus Beri Manfaat Nyata bagi Rakyat",
-   "ringkas": "Bengkulu, tniad.mil.id – Peringatan Hari Juang TNI Angkatan Darat (TNI AD) ke-81 menjadi momentum untuk memperkuat pengabdian kepada rakyat melalui kegiatan yang memberikan manfaat langsung bagi masyarakat. Kepala Staf Angkatan...",
-   "tanggal": "2026-12-16",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "0ecfecabd50b",
-   "url": "https://tniad.mil.id/kasad-tegaskan-dukungan-tni-ad-percepat-pembangunan-jalan-di-papua-tengah/",
-   "judul": "Kasad Tegaskan Dukungan TNI AD Percepat Pembangunan Jalan di Papua Tengah",
-   "ringkas": "Nabire, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi menegaskan kesiapan TNI Angkatan Darat (TNI AD) untuk mendukung percepatan pembangunan infrastruktur jalan di Provinsi Papua Tengah. Dukungan...",
-   "tanggal": "2026-12-16",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "454f4970b16d",
@@ -1150,114 +1141,24 @@
    "cabang": "aparat"
   },
   {
-   "id": "449f9795acf2",
-   "url": "https://pks.id/content/sekjen-pks-minta-bsu-segera-sampai-ke-pekerja-agar-daya-beli-membaik",
-   "judul": "Sekjen PKS Minta BSU Segera Sampai ke Pekerja agar Daya Beli Membaik",
-   "ringkas": "Anggota Komisi XI DPR RI dari Fraksi Partai Keadilan Sejahtera (PKS), Muhammad Kholid, mendukung Bantuan Subsidi Upah (BSU) dan meminta pemerintah segera menuntaskan penyalurannya kepada 12,27 juta pekerja yang berhak. Setiap penerima mendapat Rp600 ribu yang dibayarkan sekaligus",
+   "id": "e286dfe2518a",
+   "url": "https://tniad.mil.id/hari-juang-tni-ad-kasad-karya-bakti-harus-beri-manfaat-nyata-bagi-rakyat/",
+   "judul": "Hari Juang TNI AD, Kasad: Karya Bakti Harus Beri Manfaat Nyata bagi Rakyat",
+   "ringkas": "Bengkulu, tniad.mil.id – Peringatan Hari Juang TNI Angkatan Darat (TNI AD) ke-81 menjadi momentum untuk memperkuat pengabdian kepada rakyat melalui kegiatan yang memberikan manfaat langsung bagi masyarakat. Kepala Staf Angkatan...",
    "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
-   "id": "21994607d01d",
-   "url": "https://pks.id/content/perkuat-soliditas-struktur-mpw-pks-sumsel-gelar-forum-konsultasi-wilayah",
-   "judul": "Perkuat Soliditas Struktur, MPW PKS Sumsel Gelar Forum Konsultasi Wilayah",
-   "ringkas": "Agenda utama FKW MPW-MPD PKS Sumsel tersebut adalah adalah sosialisasi Lima Draft Konsepsi Dasar PKS Sumsel, yang meliputi Platform, Rencana Strategis, Garis Besar Kebijakan Partai, Wanantara, dan Pengarusutamaan Keluarga PKS Sumsel.",
+   "id": "0ecfecabd50b",
+   "url": "https://tniad.mil.id/kasad-tegaskan-dukungan-tni-ad-percepat-pembangunan-jalan-di-papua-tengah/",
+   "judul": "Kasad Tegaskan Dukungan TNI AD Percepat Pembangunan Jalan di Papua Tengah",
+   "ringkas": "Nabire, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi menegaskan kesiapan TNI Angkatan Darat (TNI AD) untuk mendukung percepatan pembangunan infrastruktur jalan di Provinsi Papua Tengah. Dukungan...",
    "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "1e73fa27e426",
-   "url": "https://pks.id/content/membaca-arah-platform-perekonomian-pks",
-   "judul": "Membaca Arah Platform Perekonomian PKS",
-   "ringkas": null,
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "3933f160c236",
-   "url": "https://pks.id/content/legislator-pks-dorong-penguatan-ekosistem-digital-untuk-buka-lapangan-kerja",
-   "judul": "Legislator PKS Dorong Penguatan Ekosistem Digital untuk Buka Lapangan Kerja",
-   "ringkas": "Pengembangan inovasi teknologi nasional menjadi perhatian dalam Kunjungan Kerja Spesifik Komisi I DPR RI ke Garuda Spark Innovation Hub, BSD, Tangerang, Banten, Senin (14/12/2026). Kegiatan tersebut diikuti Jalal Abdul Nasir, Anggota DPR RI Fraksi PKS dari Daerah Pemilihan Jawa B",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "2d4202bbd60d",
-   "url": "https://pks.id/content/legislator-pks-soroti-kesenjangan-penyaluran-bsps-desak-audit-dan-transparansi-anggaran",
-   "judul": "Legislator PKS Soroti Kesenjangan Penyaluran BSPS, Desak Audit dan Transparansi Anggaran",
-   "ringkas": "Anggota Komisi V DPR RI Fraksi Partai Keadilan Sejahtera (PKS), Johan Rosihan, meminta Kementerian Perumahan dan Kawasan Permukiman (PKP) memperkuat transparansi serta akuntabilitas pelaksanaan program perumahan nasional. Ia menyoroti kesenjangan antara realisasi anggaran, penyel",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "c11bbfd50ca3",
-   "url": "https://pks.id/content/legislator-pks-dorong-brin-fokus-pada-riset-tepat-guna-yang-berdampak-bagi-masyarakat",
-   "judul": "Legislator PKS Dorong BRIN Fokus pada Riset Tepat Guna yang Berdampak bagi Masyarakat",
-   "ringkas": "Sekretaris Fraksi Partai Keadilan Sejahtera (PKS) DPR RI sekaligus Anggota Komisi X DPR RI, Ledia Hanifa Amaliah, mendorong Badan Riset dan Inovasi Nasional (BRIN) memperkuat arah dan implementasi riset yang berdampak langsung terhadap kebutuhan masyarakat. Ia menekankan pentingn",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "63497a82ed6c",
-   "url": "https://pks.id/content/legislator-pks-pertanyakan-penundaan-sertifikasi-halal-hingga-2028-minta-bpjph-perjelas-alasannya",
-   "judul": "Legislator PKS Pertanyakan Penundaan Sertifikasi Halal hingga 2028, Minta BPJPH Perjelas Alasannya",
-   "ringkas": "Anggota Komisi VIII DPR RI Fraksi Partai Keadilan Sejahtera (PKS), Saadiah Uluputty, mempertanyakan kebijakan pemerintah yang memperpanjang masa penahapan kewajiban sertifikasi halal bagi usaha mikro dan kecil (UMK) hingga 17 Oktober 2028. Ia meminta Badan Penyelenggara Jaminan P",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "30d55a00cf54",
-   "url": "https://pks.id/content/dua-mahasiswi-ipb-jadi-korban-kecelakaan-legislator-pks-desak-polisi-berantas-balap-liar-di-kota-bogor",
-   "judul": "Dua Mahasiswi IPB Jadi Korban Kecelakaan, Legislator PKS Desak Polisi Berantas Balap Liar di Kota Bogor",
-   "ringkas": "Anggota Komisi III DPR RI Fraksi PKS, Ecky Awal Mucharam, menyampaikan belasungkawa mendalam atas meninggalnya dua mahasiswi IPB University, Revalizka Putri Shaloom Tampubolon dan Najwa Farida Pradika, akibat kecelakaan yang melibatkan pengendara sepeda motor di bawah umur yang m",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "a3db7df96c89",
-   "url": "https://pks.id/content/polri-serius-berantas-narkoba-legislator-pks-inilah-harapan-publik-sejak-lama",
-   "judul": "Polri Serius Berantas Narkoba, Legislator PKS: Inilah Harapan Publik Sejak Lama!",
-   "ringkas": "Harapan itu juga diungkapkan oleh Anggota DPR RI Fraksi PKS, Meity Rahmatia. Politisi yang dalam dua tahun terakhir dikenal aktif melakukan kunjungan ke lembaga pemasyarakatan (lapas) dan rumah tahanan negara (rutan) itu mengatakan bahwa dirinya sudah lama berharap kepolisian ser",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "c360d8aceaa7",
-   "url": "https://pks.id/content/dari-ibu-rumah-tangga-hingga-aktivis-pas-jabar-ajak-perempuan-berkontribusi-lebih-luas-bagi-masyarakat-jawa-barat",
-   "judul": "Dari Ibu Rumah Tangga hingga Aktivis, PAS Jabar Ajak Perempuan Berkontribusi Lebih Luas bagi Masyarakat Jawa Barat",
-   "ringkas": "Perempuan Adil Sejahtera (PAS) Jawa Barat menegaskan arah gerakannya untuk mewadahi perempuan dari berbagai kalangan agar berkontribusi lebih luas bagi masyarakat, keluarga, dan kebijakan publik. Gagasan ini berangkat dari posisi strategis perempuan dalam kemajuan peradaban sekal",
-   "tanggal": "2026-12-16",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "885b70eda1c6",
@@ -1381,24 +1282,114 @@
    "partai": "gerindra"
   },
   {
-   "id": "d7b2393878aa",
-   "url": "https://tniad.mil.id/yonif-tp-858-msb-hadir-untuk-rakyat/",
-   "judul": "Yonif TP 858/MSB Hadir untuk Rakyat",
-   "ringkas": null,
-   "tanggal": "2026-12-15",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
+   "id": "449f9795acf2",
+   "url": "https://pks.id/content/sekjen-pks-minta-bsu-segera-sampai-ke-pekerja-agar-daya-beli-membaik",
+   "judul": "Sekjen PKS Minta BSU Segera Sampai ke Pekerja agar Daya Beli Membaik",
+   "ringkas": "Anggota Komisi XI DPR RI dari Fraksi Partai Keadilan Sejahtera (PKS), Muhammad Kholid, mendukung Bantuan Subsidi Upah (BSU) dan meminta pemerintah segera menuntaskan penyalurannya kepada 12,27 juta pekerja yang berhak. Setiap penerima mendapat Rp600 ribu yang dibayarkan sekaligus",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
-   "id": "36326c07bf05",
-   "url": "https://tniad.mil.id/tni-ad-berangkatkan-adri-xlix-angkut-sarpras-untuk-1-319-titik-kdkmp-di-ntt-dan-sulawesi/",
-   "judul": "TNI AD Berangkatkan ADRI XLIX, Angkut Sarpras untuk 1.319 Titik KDKMP di NTT dan Sulawesi",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat kembali memberangkatkan kapal ADRI XLIX untuk mengangkut sarana dan prasarana (sarpras) pendukung 1.319 titik Koperasi Desa/Kelurahan Merah Putih (KDKMP) di Nusa Tenggara Timur (NTT)...",
-   "tanggal": "2026-12-15",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
+   "id": "21994607d01d",
+   "url": "https://pks.id/content/perkuat-soliditas-struktur-mpw-pks-sumsel-gelar-forum-konsultasi-wilayah",
+   "judul": "Perkuat Soliditas Struktur, MPW PKS Sumsel Gelar Forum Konsultasi Wilayah",
+   "ringkas": "Agenda utama FKW MPW-MPD PKS Sumsel tersebut adalah adalah sosialisasi Lima Draft Konsepsi Dasar PKS Sumsel, yang meliputi Platform, Rencana Strategis, Garis Besar Kebijakan Partai, Wanantara, dan Pengarusutamaan Keluarga PKS Sumsel.",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "1e73fa27e426",
+   "url": "https://pks.id/content/membaca-arah-platform-perekonomian-pks",
+   "judul": "Membaca Arah Platform Perekonomian PKS",
+   "ringkas": null,
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "3933f160c236",
+   "url": "https://pks.id/content/legislator-pks-dorong-penguatan-ekosistem-digital-untuk-buka-lapangan-kerja",
+   "judul": "Legislator PKS Dorong Penguatan Ekosistem Digital untuk Buka Lapangan Kerja",
+   "ringkas": "Pengembangan inovasi teknologi nasional menjadi perhatian dalam Kunjungan Kerja Spesifik Komisi I DPR RI ke Garuda Spark Innovation Hub, BSD, Tangerang, Banten, Senin (14/12/2026). Kegiatan tersebut diikuti Jalal Abdul Nasir, Anggota DPR RI Fraksi PKS dari Daerah Pemilihan Jawa B",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "2d4202bbd60d",
+   "url": "https://pks.id/content/legislator-pks-soroti-kesenjangan-penyaluran-bsps-desak-audit-dan-transparansi-anggaran",
+   "judul": "Legislator PKS Soroti Kesenjangan Penyaluran BSPS, Desak Audit dan Transparansi Anggaran",
+   "ringkas": "Anggota Komisi V DPR RI Fraksi Partai Keadilan Sejahtera (PKS), Johan Rosihan, meminta Kementerian Perumahan dan Kawasan Permukiman (PKP) memperkuat transparansi serta akuntabilitas pelaksanaan program perumahan nasional. Ia menyoroti kesenjangan antara realisasi anggaran, penyel",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "c11bbfd50ca3",
+   "url": "https://pks.id/content/legislator-pks-dorong-brin-fokus-pada-riset-tepat-guna-yang-berdampak-bagi-masyarakat",
+   "judul": "Legislator PKS Dorong BRIN Fokus pada Riset Tepat Guna yang Berdampak bagi Masyarakat",
+   "ringkas": "Sekretaris Fraksi Partai Keadilan Sejahtera (PKS) DPR RI sekaligus Anggota Komisi X DPR RI, Ledia Hanifa Amaliah, mendorong Badan Riset dan Inovasi Nasional (BRIN) memperkuat arah dan implementasi riset yang berdampak langsung terhadap kebutuhan masyarakat. Ia menekankan pentingn",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "63497a82ed6c",
+   "url": "https://pks.id/content/legislator-pks-pertanyakan-penundaan-sertifikasi-halal-hingga-2028-minta-bpjph-perjelas-alasannya",
+   "judul": "Legislator PKS Pertanyakan Penundaan Sertifikasi Halal hingga 2028, Minta BPJPH Perjelas Alasannya",
+   "ringkas": "Anggota Komisi VIII DPR RI Fraksi Partai Keadilan Sejahtera (PKS), Saadiah Uluputty, mempertanyakan kebijakan pemerintah yang memperpanjang masa penahapan kewajiban sertifikasi halal bagi usaha mikro dan kecil (UMK) hingga 17 Oktober 2028. Ia meminta Badan Penyelenggara Jaminan P",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "30d55a00cf54",
+   "url": "https://pks.id/content/dua-mahasiswi-ipb-jadi-korban-kecelakaan-legislator-pks-desak-polisi-berantas-balap-liar-di-kota-bogor",
+   "judul": "Dua Mahasiswi IPB Jadi Korban Kecelakaan, Legislator PKS Desak Polisi Berantas Balap Liar di Kota Bogor",
+   "ringkas": "Anggota Komisi III DPR RI Fraksi PKS, Ecky Awal Mucharam, menyampaikan belasungkawa mendalam atas meninggalnya dua mahasiswi IPB University, Revalizka Putri Shaloom Tampubolon dan Najwa Farida Pradika, akibat kecelakaan yang melibatkan pengendara sepeda motor di bawah umur yang m",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "a3db7df96c89",
+   "url": "https://pks.id/content/polri-serius-berantas-narkoba-legislator-pks-inilah-harapan-publik-sejak-lama",
+   "judul": "Polri Serius Berantas Narkoba, Legislator PKS: Inilah Harapan Publik Sejak Lama!",
+   "ringkas": "Harapan itu juga diungkapkan oleh Anggota DPR RI Fraksi PKS, Meity Rahmatia. Politisi yang dalam dua tahun terakhir dikenal aktif melakukan kunjungan ke lembaga pemasyarakatan (lapas) dan rumah tahanan negara (rutan) itu mengatakan bahwa dirinya sudah lama berharap kepolisian ser",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "c360d8aceaa7",
+   "url": "https://pks.id/content/dari-ibu-rumah-tangga-hingga-aktivis-pas-jabar-ajak-perempuan-berkontribusi-lebih-luas-bagi-masyarakat-jawa-barat",
+   "judul": "Dari Ibu Rumah Tangga hingga Aktivis, PAS Jabar Ajak Perempuan Berkontribusi Lebih Luas bagi Masyarakat Jawa Barat",
+   "ringkas": "Perempuan Adil Sejahtera (PAS) Jawa Barat menegaskan arah gerakannya untuk mewadahi perempuan dari berbagai kalangan agar berkontribusi lebih luas bagi masyarakat, keluarga, dan kebijakan publik. Gagasan ini berangkat dari posisi strategis perempuan dalam kemajuan peradaban sekal",
+   "tanggal": "2026-12-16",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
    "id": "75edb48afdd8",
@@ -1451,26 +1442,24 @@
    "cabang": "aparat"
   },
   {
-   "id": "2a98ad41cb01",
-   "url": "https://pks.id/content/perkuat-soliditas-struktur-mpw-pks-sumsel-gelar-forum-konsultasi-wilayah-mpw-mpd-pks-se-sumsel",
-   "judul": "Perkuat Soliditas Struktur, MPW PKS Sumsel Gelar Forum Konsultasi Wilayah MPW-MPD PKS se-Sumsel",
-   "ringkas": "\"MPD harus hadir sebagai perekat struktur. Jika MPD kuat, DPTD kuat, maka DPD akan kuat. Dan jika struktur di kabupaten/kota kuat, maka kemenangan itu bukan sekadar harapan, melainkan keniscayaan yang diperjuangkan,\" ujar Toha di hadapan peserta FKW.",
+   "id": "d7b2393878aa",
+   "url": "https://tniad.mil.id/yonif-tp-858-msb-hadir-untuk-rakyat/",
+   "judul": "Yonif TP 858/MSB Hadir untuk Rakyat",
+   "ringkas": null,
    "tanggal": "2026-12-15",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
-   "id": "224ac370f83a",
-   "url": "https://pks.id/content/17-fasilitas-kesehatan-tak-lanjut-kerja-sama-bpjs-legislator-pks-minta-hak-pasien-tetap-terlindungi",
-   "judul": "17 Fasilitas Kesehatan Tak Lanjut Kerja Sama BPJS, Legislator PKS Minta Hak Pasien Tetap Terlindungi",
-   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani Aher, meminta BPJS Kesehatan dan Kementerian Kesehatan memastikan keberlanjutan pelayanan bagi peserta Jaminan Kesehatan Nasional (JKN), menyusul 17 fasilitas kesehatan rujukan tingkat lanjutan (FKRTL) tidak melanjutkan kerja sama denga",
+   "id": "36326c07bf05",
+   "url": "https://tniad.mil.id/tni-ad-berangkatkan-adri-xlix-angkut-sarpras-untuk-1-319-titik-kdkmp-di-ntt-dan-sulawesi/",
+   "judul": "TNI AD Berangkatkan ADRI XLIX, Angkut Sarpras untuk 1.319 Titik KDKMP di NTT dan Sulawesi",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat kembali memberangkatkan kapal ADRI XLIX untuk mengangkut sarana dan prasarana (sarpras) pendukung 1.319 titik Koperasi Desa/Kelurahan Merah Putih (KDKMP) di Nusa Tenggara Timur (NTT)...",
    "tanggal": "2026-12-15",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "fa1eee5c2eb1",
@@ -1616,24 +1605,26 @@
    "partai": "gerindra"
   },
   {
-   "id": "fa56212d8a4e",
-   "url": "https://tniad.mil.id/tinjau-bener-meriah-kasad-prioritaskan-pemulihan-wilayah-jelang-ramadan/",
-   "judul": "Tinjau Bener Meriah, Kasad Prioritaskan Pemulihan Wilayah Jelang Ramadan",
-   "ringkas": "Bener Meriah, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi meninjau wilayah terdampak banjir bandang dan tanah longsor di Kampung Lampahan, Kecamatan Timang Gajah, Kabupaten Bener Meriah,...",
-   "tanggal": "2026-12-14",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
+   "id": "2a98ad41cb01",
+   "url": "https://pks.id/content/perkuat-soliditas-struktur-mpw-pks-sumsel-gelar-forum-konsultasi-wilayah-mpw-mpd-pks-se-sumsel",
+   "judul": "Perkuat Soliditas Struktur, MPW PKS Sumsel Gelar Forum Konsultasi Wilayah MPW-MPD PKS se-Sumsel",
+   "ringkas": "\"MPD harus hadir sebagai perekat struktur. Jika MPD kuat, DPTD kuat, maka DPD akan kuat. Dan jika struktur di kabupaten/kota kuat, maka kemenangan itu bukan sekadar harapan, melainkan keniscayaan yang diperjuangkan,\" ujar Toha di hadapan peserta FKW.",
+   "tanggal": "2026-12-15",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
-   "id": "c238ae82b12f",
-   "url": "https://tniad.mil.id/tni-ad-makamkan-enam-prajurit-awak-helikopter-ha-5176-dengan-upacara-militer-di-lima-daerah/",
-   "judul": "TNI AD Makamkan Enam Prajurit Awak Helikopter HA-5176 dengan Upacara Militer di Lima Daerah",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat melaksanakan pemakaman secara militer terhadap enam prajurit awak Helikopter Bell 412EP nomor registrasi HA-5176 yang gugur dalam kecelakaan di Ciwidey, Kabupaten Bandung, Jawa Barat,...",
-   "tanggal": "2026-12-14",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
+   "id": "224ac370f83a",
+   "url": "https://pks.id/content/17-fasilitas-kesehatan-tak-lanjut-kerja-sama-bpjs-legislator-pks-minta-hak-pasien-tetap-terlindungi",
+   "judul": "17 Fasilitas Kesehatan Tak Lanjut Kerja Sama BPJS, Legislator PKS Minta Hak Pasien Tetap Terlindungi",
+   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani Aher, meminta BPJS Kesehatan dan Kementerian Kesehatan memastikan keberlanjutan pelayanan bagi peserta Jaminan Kesehatan Nasional (JKN), menyusul 17 fasilitas kesehatan rujukan tingkat lanjutan (FKRTL) tidak melanjutkan kerja sama denga",
+   "tanggal": "2026-12-15",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
    "id": "4aed78b96732",
@@ -1696,37 +1687,24 @@
    "cabang": "aparat"
   },
   {
-   "id": "48b13668e667",
-   "url": "https://pks.id/content/legislator-pks-minta-presiden-segera-tunjuk-mentan-definitif-demi-jaga-swasembada-dan-kesejahteraan-petani",
-   "judul": "Legislator PKS Minta Presiden Segera Tunjuk Mentan Definitif Demi Jaga Swasembada dan Kesejahteraan Petani",
-   "ringkas": "Anggota Komisi IV DPR RI Fraksi PKS, Riyono, mendorong Presiden Prabowo Subianto segera menunjuk Menteri Pertanian (Mentan) definitif menyusul dilantiknya Andi Amran Sulaiman sebagai Wakil Presiden RI. Ia menekankan pentingnya menjaga keberlanjutan program strategis pertanian, me",
+   "id": "fa56212d8a4e",
+   "url": "https://tniad.mil.id/tinjau-bener-meriah-kasad-prioritaskan-pemulihan-wilayah-jelang-ramadan/",
+   "judul": "Tinjau Bener Meriah, Kasad Prioritaskan Pemulihan Wilayah Jelang Ramadan",
+   "ringkas": "Bener Meriah, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi meninjau wilayah terdampak banjir bandang dan tanah longsor di Kampung Lampahan, Kecamatan Timang Gajah, Kabupaten Bener Meriah,...",
    "tanggal": "2026-12-14",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
-   "id": "9b3eb53f0092",
-   "url": "https://pks.id/content/legislator-pks-apresiasi-operasi-gabungan-tangkap-bandar-narkoba-maboy-sinergi-aparat-harus-terus-diperkuat",
-   "judul": "Legislator PKS Apresiasi Operasi Gabungan Tangkap Bandar Narkoba Maboy, Sinergi Aparat Harus Terus Diperkuat",
-   "ringkas": "Anggota Komisi III DPR RI Fraksi PKS, Adang Daradjatun, mengapresiasi keberhasilan operasi gabungan yang dilakukan Bareskrim Polri bersama Badan Narkotika Nasional (BNN), Direktorat Jenderal Bea dan Cukai, serta Kementerian Imigrasi dan Pemasyarakatan dalam menangkap Faturrahman ",
+   "id": "c238ae82b12f",
+   "url": "https://tniad.mil.id/tni-ad-makamkan-enam-prajurit-awak-helikopter-ha-5176-dengan-upacara-militer-di-lima-daerah/",
+   "judul": "TNI AD Makamkan Enam Prajurit Awak Helikopter HA-5176 dengan Upacara Militer di Lima Daerah",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat melaksanakan pemakaman secara militer terhadap enam prajurit awak Helikopter Bell 412EP nomor registrasi HA-5176 yang gugur dalam kecelakaan di Ciwidey, Kabupaten Bandung, Jawa Barat,...",
    "tanggal": "2026-12-14",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
-  },
-  {
-   "id": "273bf482a80f",
-   "url": "https://pks.id/content/perijove-terdeteksi-di-malaysia-pks-minta-indonesia-perkuat-kewaspadaan-covid-19",
-   "judul": "Perijove Terdeteksi di Malaysia, PKS Minta Indonesia Perkuat Kewaspadaan COVID-19",
-   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani, meminta pemerintah memperkuat kewaspadaan dan pengawasan terhadap perkembangan subvarian baru COVID-19 PJ.2.1 atau Perijove. Hal ini menyusul konfirmasi Kementerian Kesehatan Malaysia mengenai temuan subvarian tersebut di negaranya.",
-   "tanggal": "2026-12-14",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
   },
   {
    "id": "e85baf7e3473",
@@ -1905,14 +1883,37 @@
    "partai": "gerindra"
   },
   {
-   "id": "23bb9d9bc75c",
-   "url": "https://tniad.mil.id/yonif-tp-942-mengawal-negeri/",
-   "judul": "Yonif TP 942 Mengawal Negeri",
-   "ringkas": null,
-   "tanggal": "2026-12-13",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
+   "id": "48b13668e667",
+   "url": "https://pks.id/content/legislator-pks-minta-presiden-segera-tunjuk-mentan-definitif-demi-jaga-swasembada-dan-kesejahteraan-petani",
+   "judul": "Legislator PKS Minta Presiden Segera Tunjuk Mentan Definitif Demi Jaga Swasembada dan Kesejahteraan Petani",
+   "ringkas": "Anggota Komisi IV DPR RI Fraksi PKS, Riyono, mendorong Presiden Prabowo Subianto segera menunjuk Menteri Pertanian (Mentan) definitif menyusul dilantiknya Andi Amran Sulaiman sebagai Wakil Presiden RI. Ia menekankan pentingnya menjaga keberlanjutan program strategis pertanian, me",
+   "tanggal": "2026-12-14",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "9b3eb53f0092",
+   "url": "https://pks.id/content/legislator-pks-apresiasi-operasi-gabungan-tangkap-bandar-narkoba-maboy-sinergi-aparat-harus-terus-diperkuat",
+   "judul": "Legislator PKS Apresiasi Operasi Gabungan Tangkap Bandar Narkoba Maboy, Sinergi Aparat Harus Terus Diperkuat",
+   "ringkas": "Anggota Komisi III DPR RI Fraksi PKS, Adang Daradjatun, mengapresiasi keberhasilan operasi gabungan yang dilakukan Bareskrim Polri bersama Badan Narkotika Nasional (BNN), Direktorat Jenderal Bea dan Cukai, serta Kementerian Imigrasi dan Pemasyarakatan dalam menangkap Faturrahman ",
+   "tanggal": "2026-12-14",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
+  },
+  {
+   "id": "273bf482a80f",
+   "url": "https://pks.id/content/perijove-terdeteksi-di-malaysia-pks-minta-indonesia-perkuat-kewaspadaan-covid-19",
+   "judul": "Perijove Terdeteksi di Malaysia, PKS Minta Indonesia Perkuat Kewaspadaan COVID-19",
+   "ringkas": "Anggota Komisi IX DPR RI, Netty Prasetiyani, meminta pemerintah memperkuat kewaspadaan dan pengawasan terhadap perkembangan subvarian baru COVID-19 PJ.2.1 atau Perijove. Hal ini menyusul konfirmasi Kementerian Kesehatan Malaysia mengenai temuan subvarian tersebut di negaranya.",
+   "tanggal": "2026-12-14",
+   "kanal": "pks",
+   "lembaga": "PKS",
+   "cabang": "partai",
+   "partai": "pks"
   },
   {
    "id": "97146fe8d1ce",
@@ -1955,6 +1956,16 @@
    "cabang": "aparat"
   },
   {
+   "id": "23bb9d9bc75c",
+   "url": "https://tniad.mil.id/yonif-tp-942-mengawal-negeri/",
+   "judul": "Yonif TP 942 Mengawal Negeri",
+   "ringkas": null,
+   "tanggal": "2026-12-13",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "2298802c7e5f",
    "url": "https://pks.id/content/tiga-pilar-platform-pks-membangun-masyarakat-berdaya-ekonomi-berkeadilan-dan-politik-berkeadaban",
    "judul": "Tiga Pilar Platform PKS: Membangun Masyarakat Berdaya, Ekonomi Berkeadilan, dan Politik Berkeadaban",
@@ -1975,26 +1986,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "c693d1950871",
-   "url": "https://tniad.mil.id/hari-juang-tni-ad-2026/",
-   "judul": "HARI JUANG TNI AD 2026",
-   "ringkas": "BANNER, LOGO LINK DOWNLOAD DISINI",
-   "tanggal": "2026-12-12",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "58e82b91cf06",
-   "url": "https://tniad.mil.id/yonif-tp-819-hadir-untuk-rakyat/",
-   "judul": "Yonif TP 819 Hadir untuk Rakyat",
-   "ringkas": null,
-   "tanggal": "2026-12-12",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "ce2c99d2b855",
@@ -2047,6 +2038,26 @@
    "cabang": "aparat"
   },
   {
+   "id": "c693d1950871",
+   "url": "https://tniad.mil.id/hari-juang-tni-ad-2026/",
+   "judul": "HARI JUANG TNI AD 2026",
+   "ringkas": "BANNER, LOGO LINK DOWNLOAD DISINI",
+   "tanggal": "2026-12-12",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "58e82b91cf06",
+   "url": "https://tniad.mil.id/yonif-tp-819-hadir-untuk-rakyat/",
+   "judul": "Yonif TP 819 Hadir untuk Rakyat",
+   "ringkas": null,
+   "tanggal": "2026-12-12",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "c44d7be1b4bb",
    "url": "https://pks.id/content/membaca-arah-platform-sosial-budaya-pks",
    "judul": "Membaca Arah Platform Sosial Budaya PKS",
@@ -2056,26 +2067,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "d8e89ec3f1f1",
-   "url": "https://tniad.mil.id/kasad-lepas-adri-xlviii-tni-ad-percepat-operasionalisasi-941-kdkmp-di-kalimantan/",
-   "judul": "Kasad Lepas ADRI XLVIII, TNI AD Percepat Operasionalisasi 941 KDKMP di Kalimantan",
-   "ringkas": "Jakarta, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melepas keberangkatan Kapal ADRI XLVIII yang membawa perlengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP) menuju sejumlah wilayah di Kalimantan....",
-   "tanggal": "2026-12-11",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "d55bf1ef6440",
-   "url": "https://tniad.mil.id/yonif-tp-895-kujur-cakti-hadir-untuk-rakyat/",
-   "judul": "Yonif TP 895 Kujur Cakti Hadir untuk Rakyat",
-   "ringkas": null,
-   "tanggal": "2026-12-11",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "1764a63fe68d",
@@ -2118,6 +2109,26 @@
    "cabang": "aparat"
   },
   {
+   "id": "d8e89ec3f1f1",
+   "url": "https://tniad.mil.id/kasad-lepas-adri-xlviii-tni-ad-percepat-operasionalisasi-941-kdkmp-di-kalimantan/",
+   "judul": "Kasad Lepas ADRI XLVIII, TNI AD Percepat Operasionalisasi 941 KDKMP di Kalimantan",
+   "ringkas": "Jakarta, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi melepas keberangkatan Kapal ADRI XLVIII yang membawa perlengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP) menuju sejumlah wilayah di Kalimantan....",
+   "tanggal": "2026-12-11",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
+   "id": "d55bf1ef6440",
+   "url": "https://tniad.mil.id/yonif-tp-895-kujur-cakti-hadir-untuk-rakyat/",
+   "judul": "Yonif TP 895 Kujur Cakti Hadir untuk Rakyat",
+   "ringkas": null,
+   "tanggal": "2026-12-11",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
+   "cabang": "aparat"
+  },
+  {
    "id": "1b8a020ce9b3",
    "url": "https://pks.id/content/jelang-pemilihan-wapres-legislator-pks-sebaiknya-musyawarah-mufakat-namun-siap-jika-harus-voting",
    "judul": "Jelang Pemilihan Wapres, Legislator PKS: Sebaiknya Musyawarah Mufakat, Namun Siap Jika Harus Voting",
@@ -2137,16 +2148,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "48c53bc01dea",
-   "url": "https://tniad.mil.id/tni-ad-raih-be-award-2026-sebagai-mitra-kolaborasi-terbaik-dari-bssn/",
-   "judul": "TNI AD Raih Be Award 2026 sebagai Mitra Kolaborasi Terbaik dari BSSN",
-   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menerima penghargaan Be Award 2026 dari Badan Siber dan Sandi Negara (BSSN) dalam kategori Mitra Kolaborasi Terbaik. Penghargaan ini merupakan bentuk apresiasi atas kontribusi...",
-   "tanggal": "2026-12-10",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
   },
   {
    "id": "9fa387c567f9",
@@ -2246,6 +2247,16 @@
    "tanggal": "2026-12-10",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "48c53bc01dea",
+   "url": "https://tniad.mil.id/tni-ad-raih-be-award-2026-sebagai-mitra-kolaborasi-terbaik-dari-bssn/",
+   "judul": "TNI AD Raih Be Award 2026 sebagai Mitra Kolaborasi Terbaik dari BSSN",
+   "ringkas": "Jakarta, tniad.mil.id – TNI Angkatan Darat menerima penghargaan Be Award 2026 dari Badan Siber dan Sandi Negara (BSSN) dalam kategori Mitra Kolaborasi Terbaik. Penghargaan ini merupakan bentuk apresiasi atas kontribusi...",
+   "tanggal": "2026-12-10",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -2515,16 +2526,6 @@
    "cabang": "pengawas"
   },
   {
-   "id": "089bc6856dcc",
-   "url": "https://tniad.mil.id/dorong-pembinaan-masyarakat-berlandaskan-pancasila-tni-ad-kembali-gelar-kasad-award-kampung-pancasila-2026/",
-   "judul": "Dorong Pembinaan Masyarakat Berlandaskan Pancasila, TNI AD Kembali Gelar Kasad Award Kampung Pancasila 2026",
-   "ringkas": "JAKARTA, tniad.mil.id – TNI Angkatan Darat terus mendorong pembinaan masyarakat yang berlandaskan nilai-nilai Pancasila melalui program Kampung Pancasila di berbagai daerah. Untuk mengapresiasi sekaligus memacu keberhasilan pembinaan tersebut, TNI AD...",
-   "tanggal": "2026-12-08",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
    "id": "0674ae17e2fa",
    "url": "https://www.kemhan.go.id/2026/12/08/plt-sekjen-kemhan-tekankan-integritas-dan-peningkatan-kinerja-personel-baharwathan-kemhan.html",
    "judul": "Plt. Sekjen Kemhan Tekankan Integritas dan Peningkatan Kinerja Personel Baharwathan Kemhan",
@@ -2542,6 +2543,16 @@
    "tanggal": "2026-12-08",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "089bc6856dcc",
+   "url": "https://tniad.mil.id/dorong-pembinaan-masyarakat-berlandaskan-pancasila-tni-ad-kembali-gelar-kasad-award-kampung-pancasila-2026/",
+   "judul": "Dorong Pembinaan Masyarakat Berlandaskan Pancasila, TNI AD Kembali Gelar Kasad Award Kampung Pancasila 2026",
+   "ringkas": "JAKARTA, tniad.mil.id – TNI Angkatan Darat terus mendorong pembinaan masyarakat yang berlandaskan nilai-nilai Pancasila melalui program Kampung Pancasila di berbagai daerah. Untuk mengapresiasi sekaligus memacu keberhasilan pembinaan tersebut, TNI AD...",
+   "tanggal": "2026-12-08",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -2759,17 +2770,6 @@
    "kanal": "kontras",
    "lembaga": "KontraS",
    "cabang": "pengawas"
-  },
-  {
-   "id": "317407dc2a92",
-   "url": "https://pks.id/content/tempe-diakui-dunia-pks-bukti-pangan-lokal-pangan-masa-depan",
-   "judul": "Tempe Diakui Dunia, PKS: Bukti Pangan Lokal Pangan Masa Depan",
-   "ringkas": "Ketua DPP PKS Bidang Petani, Peternak, dan Nelayan, Riyono Caping, menyambut positif pengakuan UNESCO terhadap Budaya Tempe sebagai Warisan Budaya Takbenda Kemanusiaan (Intangible Cultural Heritage of Humanity).",
-   "tanggal": "2026-12-03",
-   "kanal": "pks",
-   "lembaga": "PKS",
-   "cabang": "partai",
-   "partai": "pks"
   },
   {
    "id": "140f0e457855",
