@@ -4,8 +4,121 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-20T15:23:06+00:00",
+ "diambil": "2026-12-21T19:17:02+00:00",
  "acara": [
+  {
+   "id": "c307782df2a7",
+   "url": "https://wapresri.go.id/percepat-rehabilitasi-dan-pembangunan-infrastruktur-papua-wapres-amran-sebut-pemerintah-siapkan-rp56-triliun/",
+   "judul": "Percepat Rehabilitasi dan Pembangunan Infrastruktur Papua, Wapres Amran Sebut Pemerintah Siapkan Rp5,6 Triliun",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "bca4ea2fe9e8",
+   "url": "https://wapresri.go.id/wapres-amran-siapkan-industrialisasi-sagu-papua-berpotensi-jadi-penghasil-etanol/",
+   "judul": "Wapres Amran Siapkan Industrialisasi Sagu, Papua Berpotensi Jadi Penghasil Etanol",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "3be0815f258d",
+   "url": "https://wapresri.go.id/wapres-amran-tegaskan-perkebunan-kopi-di-papua-100-persen-milik-masyarakat/",
+   "judul": "Wapres Amran Tegaskan Perkebunan Kopi di Papua 100 Persen Milik Masyarakat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "881e41d797e6",
+   "url": "https://wapresri.go.id/presiden-beri-arahan-hingga-tengah-malam-wapres-amran-percepat-pembangunan-papua/",
+   "judul": "Presiden Beri Arahan hingga Tengah Malam, Wapres Amran Percepat Pembangunan Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "70ce42597969",
+   "url": "https://wapresri.go.id/perkuat-sinergi-kementerian-wapres-pastikan-percepatan-pembangunan-papua-berjalan-terpadu/",
+   "judul": "Perkuat Sinergi Kementerian, Wapres Pastikan Percepatan Pembangunan Papua Berjalan Terpadu",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "3e977d6cbe3a",
+   "url": "https://wapresri.go.id/wapres-dorong-bulog-tampung-pangan-lokal-papua-pastikan-hasil-produksi-masyarakat-terserap/",
+   "judul": "Wapres Dorong Bulog Tampung Pangan Lokal Papua, Pastikan Hasil Produksi Masyarakat Terserap",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e96cff2b97c2",
+   "url": "https://wapresri.go.id/pimpin-rapat-lanjutan-percepatan-pembangunan-papua-wapres-amran-prioritaskan-penyerapan-tenaga-kerja-oap/",
+   "judul": "Pimpin Rapat Lanjutan Percepatan Pembangunan Papua, Wapres Amran Prioritaskan Penyerapan Tenaga Kerja OAP",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "92824e5fb8db",
    "url": "https://wapresri.go.id/wapres-amran-di-bawah-kepemimpinan-presiden-prabowo-stok-beras-tertinggi-sepanjang-sejarah/",
