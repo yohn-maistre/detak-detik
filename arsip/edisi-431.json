@@ -1,0 +1,121 @@
+{
+ "edisi": 431,
+ "terbit": "2026-12-22T17:01:43.693640+00:00",
+ "sesi": "pagi",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-431-01",
+   "judul": "Mendagri Tito Apresiasi Kolaborasi Program Pusat dan Daerah untuk Pulihkan Nagari di Tanah Datar",
+   "skor": 33
+  },
+  {
+   "id": "klp-431-02",
+   "judul": "Eks Menag Yaqut Cholil Qoumas divonis enam tahun penjara dan denda Rp300 juta – Mengapa institusi agama tidak kebal korupsi?",
+   "skor": 31
+  },
+  {
+   "id": "klp-431-03",
+   "judul": "Prabowo Saksikan Penyerahan Uang Sitaan dari Satgas PKH Senilai Rp23,97 Triliun ke Negara",
+   "skor": 24
+  },
+  {
+   "id": "klp-431-04",
+   "judul": "Pertamina Patra Niaga Regional Sumbagut Perkuat Koordinasi Lintas Sektor Sambut Libur Natal 2026 dan Tahun Baru 2027",
+   "skor": 23
+  },
+  {
+   "id": "klp-431-05",
+   "judul": "DKPP copot Ketua KPU terkait pelanggaran etik syarat pencalonan Gibran di Pemilu 2024",
+   "skor": 18
+  },
+  {
+   "id": "klp-431-06",
+   "judul": "Listrik di Wilayah Bogor Pulih 100%, Penyebab Kebakaran Trafo Mobile di GI Sentul Masih Diselidiki",
+   "skor": 17
+  },
+  {
+   "id": "klp-431-07",
+   "judul": "Cerita Prabowo Hendak Disogok 1 Miliar Dolar: Belum Sebulan Jadi Presiden, Mau Dibeli",
+   "skor": 17
+  },
+  {
+   "id": "klp-431-08",
+   "judul": "Buntut Kasus Kematian Bos Showroom, Kapolres dan Kasat Reskrim Metro Depok Dilaporkan ke Propam",
+   "skor": 16
+  },
+  {
+   "id": "klp-431-09",
+   "judul": "Hotman Paris Geram Laporkan Jaksa Kasus Silva ke Jampidum karena Dakwaan Tak Lengkap",
+   "skor": 16
+  },
+  {
+   "id": "klp-431-10",
+   "judul": "Prabowo Tegaskan Komitmen Berantas Korupsi Tanpa Pandang Bulu, Utamakan Kepentingan Rakyat",
+   "skor": 16
+  },
+  {
+   "id": "klp-431-11",
+   "judul": "Kejagung Geledah Rumah Jabatan Gubernur Kaltim Terkait Kasus Korupsi Hasil OTT",
+   "skor": 14
+  },
+  {
+   "id": "klp-431-12",
+   "judul": "Christmas Carol Colossal Selesai, Keramaian Bundaran HI Bubar-Lalin Mulai Lancar",
+   "skor": 13
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}
