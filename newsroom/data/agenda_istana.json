@@ -4,8 +4,157 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-22T17:02:10+00:00",
+ "diambil": "2026-12-23T16:47:40+00:00",
  "acara": [
+  {
+   "id": "20b797d2585d",
+   "url": "https://wapresri.go.id/libatkan-ikm-dan-masyarakat-lokal-wapres-dorong-pengembangan-industri-sagu-di-papua/",
+   "judul": "Libatkan IKM dan Masyarakat Lokal, Wapres Dorong Pengembangan Industri Sagu di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "69ec8282f2b1",
+   "url": "https://wapresri.go.id/wapres-amran-presiden-setujui-percepatan-pembangunan-jalan-dan-pemulihan-pascakonflik-di-papua/",
+   "judul": "Wapres Amran: Presiden Setujui Percepatan Pembangunan Jalan dan Pemulihan Pascakonflik di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "infrastruktur"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "d586b880bf62",
+   "url": "https://wapresri.go.id/wapres-amran-dorong-pengembangan-industri-sagu-modern-di-papua/",
+   "judul": "Wapres Amran Dorong Pengembangan Industri Sagu Modern di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "3b39d4065c61",
+   "url": "https://wapresri.go.id/wapres-amran-targetkan-pra-fs-pembangunan-industri-sagu-di-papua-rampung-akhir-januari-2027/",
+   "judul": "Wapres Amran Targetkan Pra-FS Pembangunan Industri Sagu di Papua Rampung Akhir Januari 2027",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "0a2e8a34b92a",
+   "url": "https://wapresri.go.id/wapres-amran-tekankan-peran-investasi-sebagai-motor-penggerak-pertumbuhan-ekonomi/",
+   "judul": "Wapres Amran Tekankan Peran Investasi Sebagai Motor Penggerak Pertumbuhan Ekonomi",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "7f627474cee0",
+   "url": "https://wapresri.go.id/wapres-tekankan-pemberdayaan-orang-asli-papua-sebagai-penggerak-ekonomi-daerah/",
+   "judul": "Wapres Tekankan Pemberdayaan Orang Asli Papua sebagai Penggerak Ekonomi Daerah",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "6ffa7f11da01",
+   "url": "https://wapresri.go.id/wapres-amran-perkuat-kolaborasi-untuk-wujudkan-pembangunan-papua-yang-holistik/",
+   "judul": "Wapres Amran Perkuat Kolaborasi untuk Wujudkan Pembangunan Papua yang Holistik",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "776ad777e5a3",
+   "url": "https://wapresri.go.id/wapres-minta-pendapat-para-ekonom-untuk-pembangunan-papua/",
+   "judul": "Wapres Minta Pendapat Para Ekonom untuk Pembangunan Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "4c302b81d08f",
+   "url": "https://wapresri.go.id/wapres-gandeng-ekonom-bangun-papua-dan-genjot-investasi/",
+   "judul": "Wapres Gandeng Ekonom Bangun Papua dan Genjot Investasi",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "c307782df2a7",
    "url": "https://wapresri.go.id/percepat-rehabilitasi-dan-pembangunan-infrastruktur-papua-wapres-amran-sebut-pemerintah-siapkan-rp56-triliun/",
