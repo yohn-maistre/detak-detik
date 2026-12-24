@@ -1,0 +1,121 @@
+{
+ "edisi": 434,
+ "terbit": "2026-12-24T16:41:24.614287+00:00",
+ "sesi": "petang",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-434-01",
+   "judul": "Pastikan Ibadah Natal Aman dan Nyaman, Kapolda Jateng Pantau Langsung Sterilisasi Sejumlah Gereja di Semarang",
+   "skor": 39
+  },
+  {
+   "id": "klp-434-02",
+   "judul": "Alasan Sugiono Ajukan Suntik Mati: Ikuti Arahan Tim Hukum agar Persoalan Lahannya jadi Perhatian",
+   "skor": 29
+  },
+  {
+   "id": "klp-434-03",
+   "judul": "Wapres Amran: Presiden Setujui Percepatan Pembangunan Jalan dan Pemulihan Pascakonflik di Papua",
+   "skor": 21
+  },
+  {
+   "id": "klp-434-04",
+   "judul": "Sumber Asap Diduga dari Perangkat Elektronik, Pelita Air Pastikan 162 Penumpang dan Awak Selamat",
+   "skor": 19
+  },
+  {
+   "id": "klp-434-05",
+   "judul": "Polisi: pengusaha showroom tewas 'diakibatkan oleh tindakan almarhum sendiri' – Apa yang diketahui sejauh ini?",
+   "skor": 19
+  },
+  {
+   "id": "klp-434-06",
+   "judul": "PLN dan Badan Bank Tanah Siapkan Sinergi Penyediaan Lahan untuk Proyek Ketenagalistrikan dan PLTS 100 GWp",
+   "skor": 16
+  },
+  {
+   "id": "klp-434-07",
+   "judul": "Sambut Libur Sekolah dan Akhir Tahun, Menteri Kebudayaan Ajak Masyarakat Berkunjung ke Museum",
+   "skor": 16
+  },
+  {
+   "id": "klp-434-08",
+   "judul": "Wamenhaj Kantongi Identitas Calo Cium Hajar Aswad Tarif 100 Riyal: Kita Tindak Tegas",
+   "skor": 14
+  },
+  {
+   "id": "klp-434-09",
+   "judul": "Surati DPR dan Pemerintah untuk Dilibatkan Bahas RUU Pemilu, GKSR: Alhamdulillah Belum Direspons!",
+   "skor": 13
+  },
+  {
+   "id": "klp-434-10",
+   "judul": "Ketua Komisi IV DPR RI dan Dirut BULOG Salurkan Bantuan Pangan dan Kemanusiaan bagi Pengungsi Wamena",
+   "skor": 12
+  },
+  {
+   "id": "klp-434-11",
+   "judul": "PLN Teken 11 Kontrak Strategis, Dari Jual Beli Listrik hingga Infrastuktur Transmisi",
+   "skor": 10
+  },
+  {
+   "id": "klp-434-12",
+   "judul": "Ekonom INDEF: Investasi Infrastruktur Energi Menopang Pertumbuhan Ekonomi Nasional",
+   "skor": 9
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}

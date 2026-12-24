@@ -4,8 +4,23 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-23T16:47:40+00:00",
+ "diambil": "2026-12-24T16:41:51+00:00",
  "acara": [
+  {
+   "id": "9c42368826b9",
+   "url": "https://wapresri.go.id/buka-expo-kreatif-andalan-ibu-martati-amran-dorong-wastra-dan-kriya-sulsel-tembus-pasar-internasional/",
+   "judul": "Buka Expo Kreatif Andalan, Ibu Martati Amran Dorong Wastra dan Kriya Sulsel Tembus Pasar Internasional",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-24",
+   "tanggal_terbit": "2026-12-24",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "20b797d2585d",
    "url": "https://wapresri.go.id/libatkan-ikm-dan-masyarakat-lokal-wapres-dorong-pengembangan-industri-sagu-di-papua/",
@@ -150,6 +165,38 @@
    "topik": [
     "ekonomi"
    ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "4018354b1430",
+   "url": "https://wapresri.go.id/percepatan-investasi-jadi-kunci-penguatan-fundamental-ekonomi-dan-rupiah/",
+   "judul": "Percepatan Investasi Jadi Kunci Penguatan Fundamental Ekonomi dan Rupiah",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "b643cf32d6ce",
+   "url": "https://wapresri.go.id/ekonom-apresiasi-wapres-lakukan-perubahan-pendekatan-pembangunan-di-papua/",
+   "judul": "Ekonom Apresiasi Wapres Lakukan Perubahan Pendekatan Pembangunan di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [],
    "venue": null,
    "kota": null,
    "prov": null,
