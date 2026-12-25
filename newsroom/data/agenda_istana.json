@@ -4,7 +4,7 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-25T01:31:55+00:00",
+ "diambil": "2026-12-25T17:09:42+00:00",
  "acara": [
   {
    "id": "47159ba680ee",
@@ -18,6 +18,51 @@
    "topik": [
     "agama"
    ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "75dde0b86ad7",
+   "url": "https://wapresri.go.id/tamsil-linrung-ungkap-sikap-wapres-amran-yang-tegak-lurus-pada-presiden/",
+   "judul": "Tamsil Linrung Ungkap Sikap Wapres Amran yang Tegak Lurus pada Presiden",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-25",
+   "tanggal_terbit": "2026-12-25",
+   "audiens": "Presiden",
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "76213083a952",
+   "url": "https://wapresri.go.id/wapres-amran-sejak-awal-tegaskan-bukan-kader-parpol-minta-isu-politik-tak-jadi-ajang-adu-domba/",
+   "judul": "Wapres Amran Sejak Awal Tegaskan Bukan Kader Parpol, Minta Isu Politik Tak Jadi Ajang Adu Domba",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-25",
+   "tanggal_terbit": "2026-12-25",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "f7b4416e633c",
+   "url": "https://wapresri.go.id/ketua-bp3okp-wapres-amran-beri-perhatian-khusus-pada-revitalisasi-yalimo/",
+   "judul": "Ketua BP3OKP, Wapres Amran Beri Perhatian Khusus pada Revitalisasi Yalimo",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-25",
+   "tanggal_terbit": "2026-12-25",
+   "audiens": "Revitalisasi Yalimo",
+   "topik": [],
    "venue": null,
    "kota": null,
    "prov": null,
