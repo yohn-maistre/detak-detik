@@ -1,0 +1,121 @@
+{
+ "edisi": 435,
+ "terbit": "2026-12-25T01:31:35.856250+00:00",
+ "sesi": "pagi",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-435-01",
+   "judul": "Wapres Amran Hadiri Rapat Kabinet Dipimpin Presiden, Bahas Perekonomian Nasional dan Rencana Kerja Pemerintah 2027",
+   "skor": 44
+  },
+  {
+   "id": "klp-435-02",
+   "judul": "3 Warga Batam Diduga Diarahkan Pengacara Tanda Tangani Permohonan Suntik Mati yang Tak Mereka Pahami",
+   "skor": 19
+  },
+  {
+   "id": "klp-435-03",
+   "judul": "Berburu Hidden Gems dan Koleksi Unik di Year-end Flea Market, Rangkaian Tahun Baru 2027 The Papandayan",
+   "skor": 18
+  },
+  {
+   "id": "klp-435-04",
+   "judul": "Resmi! Richarlison Tinggalkan Tottenham, Trabzonspor Tebus Rp 236 Miliar",
+   "skor": 15
+  },
+  {
+   "id": "klp-435-05",
+   "judul": "Jelang Nataru, Polisi Waspadai Cuaca Buruk di Perairan Kepulauan Seribu",
+   "skor": 15
+  },
+  {
+   "id": "klp-435-06",
+   "judul": "PLN Teken 11 Kontrak Strategis, Dari Jual Beli Listrik hingga Infrastuktur Transmisi",
+   "skor": 13
+  },
+  {
+   "id": "klp-435-07",
+   "judul": "PLN dan Badan Bank Tanah Siapkan Sinergi Penyediaan Lahan untuk Proyek Ketenagalistrikan dan PLTS 100 GWp",
+   "skor": 13
+  },
+  {
+   "id": "klp-435-08",
+   "judul": "Polisi: pengusaha showroom tewas 'diakibatkan oleh tindakan almarhum sendiri' – Apa yang diketahui sejauh ini?",
+   "skor": 13
+  },
+  {
+   "id": "klp-435-09",
+   "judul": "Jelang Nataru, ATSI Minta Pemerintah Beredel Penjualan Travel eSIM WhatsApp",
+   "skor": 12
+  },
+  {
+   "id": "klp-435-10",
+   "judul": "Roma Incar Patrick Dorgu, Pochettino Justru Siapkan Peran Penting di Manchester United",
+   "skor": 12
+  },
+  {
+   "id": "klp-435-11",
+   "judul": "Prediksi Skor Newcastle United vs Manchester City: Haaland Ancam Pesta Boxing Day The Magpies",
+   "skor": 12
+  },
+  {
+   "id": "klp-435-12",
+   "judul": "Wamenhaj Kantongi Identitas Calo Cium Hajar Aswad Tarif 100 Riyal: Kita Tindak Tegas",
+   "skor": 11
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}

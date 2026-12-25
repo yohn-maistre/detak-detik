@@ -4,8 +4,25 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-24T16:41:51+00:00",
+ "diambil": "2026-12-25T01:31:55+00:00",
  "acara": [
+  {
+   "id": "47159ba680ee",
+   "url": "https://wapresri.go.id/natal-2026-wapres-amran-ajak-perkuat-kedamaian-dan-persaudaraan-dalam-keberagaman/",
+   "judul": "Natal 2026, Wapres Amran Ajak Perkuat Kedamaian dan Persaudaraan dalam Keberagaman",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-25",
+   "tanggal_terbit": "2026-12-25",
+   "audiens": null,
+   "topik": [
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "9c42368826b9",
    "url": "https://wapresri.go.id/buka-expo-kreatif-andalan-ibu-martati-amran-dorong-wastra-dan-kriya-sulsel-tembus-pasar-internasional/",
@@ -16,6 +33,23 @@
    "tanggal_terbit": "2026-12-24",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "00b54e481a15",
+   "url": "https://wapresri.go.id/wapres-amran-hadiri-rapat-kabinet-dipimpin-presiden-bahas-perekonomian-nasional-dan-rencana-kerja-pemerintah-2027/",
+   "judul": "Wapres Amran Hadiri Rapat Kabinet Dipimpin Presiden, Bahas Perekonomian Nasional dan Rencana Kerja Pemerintah 2027",
+   "aktor": "WAPRES",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-24",
+   "tanggal_terbit": "2026-12-24",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,
