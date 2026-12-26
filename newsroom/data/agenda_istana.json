@@ -4,8 +4,23 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-25T17:09:42+00:00",
+ "diambil": "2026-12-26T16:10:47+00:00",
  "acara": [
+  {
+   "id": "b399aaa500b4",
+   "url": "https://wapresri.go.id/wapres-ngantor-di-hari-libur-sore-sampai-malam-bersama-presiden/",
+   "judul": "Wapres Ngantor di Hari Libur, Sore sampai Malam Bersama Presiden",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-26",
+   "tanggal_terbit": "2026-12-26",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "47159ba680ee",
    "url": "https://wapresri.go.id/natal-2026-wapres-amran-ajak-perkuat-kedamaian-dan-persaudaraan-dalam-keberagaman/",
