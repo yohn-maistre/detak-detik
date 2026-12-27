@@ -1,7 +1,79 @@
 {
- "diperbarui": "2026-12-26T01:29:58.929634+00:00",
- "edisi": 437,
+ "diperbarui": "2026-12-27T01:00:45.115931+00:00",
+ "edisi": 439,
  "pilihan": [
+  {
+   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
+   "wadah": "Unconventional Resources",
+   "doi": "10.1016/j.uncres.2026.100518",
+   "tanggal": "2027-5",
+   "alasan": "Studi ini mengkaji hambatan pengembangan panas bumi di Indonesia melalui tinjauan kebijakan berbasis cekungan sedimen. Topik ini sangat relevan bagi pembaca Indonesia karena berkaitan langsung dengan upaya transisi energi nasional dan pemanfaatan potensi sumber daya terbarukan.",
+   "kategori": "ENERGI & BUMI",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "Symbolic resistance and empowerment: Women's negotiation of patriarchal culture in rural Indonesia",
+   "wadah": "Social Sciences &amp; Humanities Open",
+   "doi": "10.1016/j.ssaho.2026.104242",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini meneliti negosiasi perempuan terhadap budaya patriarki di perdesaan Indonesia melalui resistensi simbolik dan pemberdayaan. Relevan bagi pembaca lokal untuk memahami dinamika gender, ketimpangan sosial, serta perjuangan kesetaraan di tingkat akar rumput.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "The knowledge-impact paradox: A systematic review of community-based stunting interventions in Rural Indonesia",
+   "wadah": "Journal of Pediatric Nursing",
+   "doi": "10.1016/j.pedn.2026.12.025",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini melakukan tinjauan sistematis terhadap intervensi tengkes berbasis komunitas di perdesaan Indonesia dan menemukan paradoks dampak pengetahuan. Sangat penting bagi masyarakat untuk memahami efektivitas program penurunan tengkes yang sedang digalakkan pemerintah.",
+   "kategori": "KESEHATAN & PUBLIK",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "Integrated satellite gravity inversion and geochemical characterization of low- to medium-enthalpy geothermal systems in an old volcanic setting: insights from South Sulawesi, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103924",
+   "tanggal": "2027-3",
+   "alasan": "Riset ini mengintegrasikan inversi gravitasi satelit dan karakterisasi geokimia untuk sistem panas bumi di Sulawesi Selatan, Indonesia. Relevan bagi pembaca karena menyajikan data teknis mendalam mengenai eksplorasi energi bersih di wilayah vulkanik tua nusantara.",
+   "kategori": "ENERGI & BUMI",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "The cultural construction of childcare: an ethnonursing study on family nursing and stunting in the Tenggerese community of Indonesia",
+   "wadah": "Journal of Pediatric Nursing",
+   "doi": "10.1016/j.pedn.2026.11.048",
+   "tanggal": "2027-3",
+   "alasan": "Studi keperawatan etnis ini menginvestigasi konstruksi kultural pengasuhan anak dan kaitannya dengan tengkes pada komunitas Tengger di Indonesia. Temuannya krusial bagi pembaca untuk melihat bagaimana kearifan lokal beririsan langsung dengan masalah kesehatan anak.",
+   "kategori": "KESEHATAN & PUBLIK",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini membandingkan model peramalan spasial dan temporal untuk kasus demam berdarah dengue di Indonesia demi meningkatkan keselamatan publik. Sangat relevan bagi warga negara untuk mengantisipasi wabah penyakit menular melalui pendekatan pemodelan mutakhir.",
+   "kategori": "KESEHATAN & PUBLIK",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam kesuksesan konservasi alam di Raja Ampat, Indonesia, melampaui pendekatan dualisme konvensional. Relevan bagi pembaca untuk mengevaluasi efektivitas perlindungan ekosistem laut dan darat di kawasan timur.",
+   "kategori": "ALAM & KONSERVASI",
+   "sejak_edisi": 439
+  },
+  {
+   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
+   "wadah": "Results in Engineering",
+   "doi": "10.1016/j.rineng.2026.114520",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini memetakan multi-bahaya banjir dan tsunami di kawasan Bandara Internasional Yogyakarta menggunakan proses hierarki analitik. Relevan bagi publik Indonesia untuk memahami mitigasi risiko bencana infrastruktur vital di wilayah pesisir rawan.",
+   "kategori": "BENCANA & WILAYAH",
+   "sejak_edisi": 439
+  },
   {
    "judul": "Resilience-oriented siting and sizing of PV–BESS in an earthquake-prone distribution feeder: A case study of Lombok, Indonesia",
    "wadah": "Electric Power Systems Research",
@@ -35,42 +107,6 @@
    "doi": "10.1016/j.exis.2026.102072",
    "tanggal": "2027-3",
    "alasan": "Riset ini menyelidiki teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Analisis ini relevan untuk memahami tata kelola ruang laut dan dampaknya terhadap ekosistem pesisir.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
-   "wadah": "Environmental Challenges",
-   "doi": "10.1016/j.envc.2026.101736",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini memodelkan dinamika spasial dan temporal deforestasi serta kehilangan karbon di Provinsi Riau menggunakan pendekatan lingkungan. Informasi ini krusial untuk mengevaluasi kebijakan mitigasi perubahan iklim dan perlindungan hutan.",
-   "kategori": "ALAM & LINGKUNGAN",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "Push-net catch assemblage structure and environmental gradients across two seasonal sampling periods in the Musi River Estuary, Indonesia",
-   "wadah": "Marine Environmental Research",
-   "doi": "10.1016/j.marenvres.2026.108643",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini menganalisis struktur kelompok hasil tangkapan jaring dorong dan gradien lingkungan di Muara Sungai Musi selama dua musim. Data tersebut penting bagi pengelolaan perikanan estuaria dan pemantauan kesehatan perairan setempat.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "A village-scale entrepreneurial ecosystem index for sustainable tourism: Construction, weighting and validation with household data from Lake Toba, Indonesia",
-   "wadah": "Environmental and Sustainability Indicators",
-   "doi": "10.1016/j.indic.2026.101660",
-   "tanggal": "2027-2",
-   "alasan": "Makalah ini membangun dan memvalidasi indeks ekosistem kewirausahaan berskala desa untuk pariwisata berkelanjutan berbasis data rumah tangga di Danau Toba. Metodologi ini berguna untuk merumuskan strategi pengembangan pariwisata daerah.",
-   "kategori": "PARIWISATA LOKAL",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "Assessing seagrass climate risk and biodiversity vulnerability to support marine spatial planning in Indonesia",
-   "wadah": "Marine Policy",
-   "doi": "10.1016/j.marpol.2026.107326",
-   "tanggal": "2027-2",
-   "alasan": "Kajian ini menilai risiko iklim padang lamun dan kerentanan keanekaragaman hayati guna mendukung perencanaan tata ruang laut di Indonesia. Hasilnya menjadi acuan strategis dalam melindungi ekosistem pesisir dari dampak perubahan iklim.",
    "kategori": "LAUT & PESISIR",
    "sejak_edisi": 437
   }
