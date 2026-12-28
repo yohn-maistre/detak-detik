@@ -1,7 +1,43 @@
 {
- "diperbarui": "2026-12-27T01:00:45.115931+00:00",
- "edisi": 439,
+ "diperbarui": "2026-12-28T01:29:51.410289+00:00",
+ "edisi": 441,
  "pilihan": [
+  {
+   "judul": "Regulatory challenges in offshore oil and gas platform decommissioning: The case of Indonesia",
+   "wadah": "Social Sciences &amp; Humanities Open",
+   "doi": "10.1016/j.ssaho.2026.104237",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji tantangan regulasi dalam dekomisioning anjungan minyak dan gas lepas pantai di Indonesia. Relevan untuk memahami tata kelola lingkungan laut dan kepatuhan hukum industri ekstraktif di wilayah perairan nusantara.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 441
+  },
+  {
+   "judul": "Facultative mixotrophic bacteria from intensive Litopenaeus vannamei ponds in South Sulawesi, Indonesia: Growth enhancement and nitrogen–sulfur transformation potential",
+   "wadah": "Aquaculture Reports",
+   "doi": "10.1016/j.aqrep.2026.103986",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini mengisolasi bakteri mixotrofik fakultatif dari tambak udang intensif di Sulawesi Selatan untuk pertumbuhan dan transformasi nitrogen. Temuannya penting bagi keberlanjutan akuakultur lokal dan pengelolaan kualitas air.",
+   "kategori": "ALAM & LINGKUNGAN",
+   "sejak_edisi": 441
+  },
+  {
+   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
+   "wadah": "Environmental Challenges",
+   "doi": "10.1016/j.envc.2026.101736",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini memodelkan dinamika spasial dan temporal deforestasi serta kehilangan karbon di Provinsi Riau. Relevan bagi pembaca untuk memahami laju kerusakan hutan dan implikasinya terhadap emisi gas rumah kaca.",
+   "kategori": "ALAM & LINGKUNGAN",
+   "sejak_edisi": 441
+  },
+  {
+   "judul": "Push-net catch assemblage structure and environmental gradients across two seasonal sampling periods in the Musi River Estuary, Indonesia",
+   "wadah": "Marine Environmental Research",
+   "doi": "10.1016/j.marenvres.2026.108643",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini menganalisis struktur hasil tangkapan jaring dorong dan gradien lingkungan di Estuari Sungai Musi lintas musim. Sangat relevan untuk memantau kesehatan ekosistem perairan muara dan stok sumber daya ikan.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 441
+  },
   {
    "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
    "wadah": "Unconventional Resources",
@@ -73,42 +109,6 @@
    "alasan": "Makalah ini memetakan multi-bahaya banjir dan tsunami di kawasan Bandara Internasional Yogyakarta menggunakan proses hierarki analitik. Relevan bagi publik Indonesia untuk memahami mitigasi risiko bencana infrastruktur vital di wilayah pesisir rawan.",
    "kategori": "BENCANA & WILAYAH",
    "sejak_edisi": 439
-  },
-  {
-   "judul": "Resilience-oriented siting and sizing of PV–BESS in an earthquake-prone distribution feeder: A case study of Lombok, Indonesia",
-   "wadah": "Electric Power Systems Research",
-   "doi": "10.1016/j.epsr.2026.114778",
-   "tanggal": "2027-6",
-   "alasan": "Studi ini meneliti penempatan dan penentuan ukuran sistem surya fotovoltaik serta penyimpanan energi baterai untuk ketahanan jaringan distribusi di Lombok yang rawan gempa. Temuannya sangat penting bagi perencana energi untuk meningkatkan keandalan listrik lokal.",
-   "kategori": "INFRASTRUKTUR & ENERGI",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengkaji asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah, menggunakan pendekatan geosains. Hasilnya memberikan pemahaman baru mengenai potensi sumber energi bersih di wilayah tersebut bagi masa depan energi nasional.",
-   "kategori": "BUMI & GEOLOGI",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "Cooking biodiversity: Traditional vegetable gastronomy, cultural heritage, and culinary identity among Javanese communities in Malang, Indonesia",
-   "wadah": "International Journal of Gastronomy and Food Science",
-   "doi": "10.1016/j.ijgfs.2026.101760",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini mendokumentasikan keanekaragaman hayati masakan, gastrosentrisme sayuran tradisional, dan identitas kuliner masyarakat Jawa di Malang. Penelitian ini memperkaya arsip pengetahuan budaya lokal bagi pelestarian warisan Nusantara.",
-   "kategori": "SOSIAL & BUDAYA",
-   "sejak_edisi": 437
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini menyelidiki teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Analisis ini relevan untuk memahami tata kelola ruang laut dan dampaknya terhadap ekosistem pesisir.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 437
   }
  ]
 }
