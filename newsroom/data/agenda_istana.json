@@ -4,8 +4,40 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-26T16:10:47+00:00",
+ "diambil": "2026-12-28T20:42:15+00:00",
  "acara": [
+  {
+   "id": "85eec636f2f7",
+   "url": "https://wapresri.go.id/wapres-amran-presiden-siapkan-anggaran-pembangunan-10-pabrik-sagu-di-papua/",
+   "judul": "Wapres Amran: Presiden Siapkan Anggaran Pembangunan 10 Pabrik Sagu di Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-28",
+   "tanggal_terbit": "2026-12-28",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "7b0118a49220",
+   "url": "https://wapresri.go.id/wapres-dorong-pengawalan-percepatan-investasi-demi-pertumbuhan-ekonomi-dan-kesejahteraan-masyarakat/",
+   "judul": "Wapres Dorong Pengawalan Percepatan Investasi demi Pertumbuhan Ekonomi dan Kesejahteraan Masyarakat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-28",
+   "tanggal_terbit": "2026-12-28",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "b399aaa500b4",
    "url": "https://wapresri.go.id/wapres-ngantor-di-hari-libur-sore-sampai-malam-bersama-presiden/",
