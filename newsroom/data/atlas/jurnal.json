@@ -1,7 +1,70 @@
 {
- "diperbarui": "2026-12-28T01:29:51.410289+00:00",
- "edisi": 441,
+ "diperbarui": "2026-12-29T03:53:53.716474+00:00",
+ "edisi": 443,
  "pilihan": [
+  {
+   "judul": "Resilience-oriented siting and sizing of PV–BESS in an earthquake-prone distribution feeder: A case study of Lombok, Indonesia",
+   "wadah": "Electric Power Systems Research",
+   "doi": "10.1016/j.epsr.2026.114778",
+   "tanggal": "2027-6",
+   "alasan": "Penelitian ini mengkaji penempatan dan penentuan ukuran sistem PV-BESS untuk ketahanan jaringan listrik terhadap gempa di Lombok. Relevan bagi pembaca untuk memahami solusi kelistrikan tangguh di wilayah rawan bencana Indonesia.",
+   "kategori": "ENERGI & INFRASTRUKTUR",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "Does tradition guarantee acceptance? Entomophagy experience, motivations, and barriers among adolescents in an indigenous insect-eating community in Indonesia",
+   "wadah": "Appetite",
+   "doi": "10.1016/j.appet.2026.108867",
+   "tanggal": "2027-4",
+   "alasan": "Studi ini mengeksplorasi pengalaman, motivasi, dan hambatan konsumsi serangga di kalangan remaja komunitas adat di Indonesia. Relevan untuk memahami tradisi pangan lokal dan keberlanjutan nutrisi masyarakat adat.",
+   "kategori": "SOSIAL & BUDAYA",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
+   "wadah": "Geoscience Frontiers",
+   "doi": "10.1016/j.gsf.2026.102472",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini menyelidiki asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah, menggunakan pendekatan geosains. Relevan bagi pembaca untuk mengetahui potensi sumber energi bersih baru di bumi Indonesia.",
+   "kategori": "ALAM & GEOLOGI",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "Cooking biodiversity: Traditional vegetable gastronomy, cultural heritage, and culinary identity among Javanese communities in Malang, Indonesia",
+   "wadah": "International Journal of Gastronomy and Food Science",
+   "doi": "10.1016/j.ijgfs.2026.101760",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini meneliti gastronomi sayuran tradisional, warisan budaya, dan identitas kuliner masyarakat Jawa di Malang. Relevan bagi publik untuk mendalami kekayaan keanekaragaman hayati pangan lokal nusantara.",
+   "kategori": "SOSIAL & BUDAYA",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini menganalisis teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Relevan untuk memantau tata kelola wilayah pesisir dan dampak industri ekstraktif.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "Digital transformation in public administration: Local government credit card implementation in Cimahi City Government, Indonesia",
+   "wadah": "Social Sciences &amp; Humanities Open",
+   "doi": "10.1016/j.ssaho.2026.104283",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini mengkaji transformasi digital dalam administrasi publik melalui penerapan kartu kredit pemerintah daerah di Kota Cimahi. Relevan bagi pembaca untuk memantau efisiensi tata kelola keuangan birokrasi Indonesia.",
+   "kategori": "BIROKRASI & PUBLIK",
+   "sejak_edisi": 443
+  },
+  {
+   "judul": "Legal Pluralism and Everyday Resistance: Navigating Customary Forest Recognition in Post-Reformation Indonesia",
+   "wadah": "The Indonesian Journal of Sociolegal Development",
+   "doi": "10.84079/ijsld.v2i1.150",
+   "tanggal": "2027-3-1",
+   "alasan": "Penelitian ini mengkaji pluralisme hukum dan perlawanan sehari-hari dalam navigasi pengakuan hutan adat di Indonesia pasca-reformasi. Relevan bagi masyarakat untuk memahami perlindungan hak atas tanah adat.",
+   "kategori": "HUKUM & MASYARAKAT",
+   "sejak_edisi": 443
+  },
   {
    "judul": "Regulatory challenges in offshore oil and gas platform decommissioning: The case of Indonesia",
    "wadah": "Social Sciences &amp; Humanities Open",
@@ -45,69 +108,6 @@
    "tanggal": "2027-5",
    "alasan": "Studi ini mengkaji hambatan pengembangan panas bumi di Indonesia melalui tinjauan kebijakan berbasis cekungan sedimen. Topik ini sangat relevan bagi pembaca Indonesia karena berkaitan langsung dengan upaya transisi energi nasional dan pemanfaatan potensi sumber daya terbarukan.",
    "kategori": "ENERGI & BUMI",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "Symbolic resistance and empowerment: Women's negotiation of patriarchal culture in rural Indonesia",
-   "wadah": "Social Sciences &amp; Humanities Open",
-   "doi": "10.1016/j.ssaho.2026.104242",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini meneliti negosiasi perempuan terhadap budaya patriarki di perdesaan Indonesia melalui resistensi simbolik dan pemberdayaan. Relevan bagi pembaca lokal untuk memahami dinamika gender, ketimpangan sosial, serta perjuangan kesetaraan di tingkat akar rumput.",
-   "kategori": "MASYARAKAT & BUDAYA",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "The knowledge-impact paradox: A systematic review of community-based stunting interventions in Rural Indonesia",
-   "wadah": "Journal of Pediatric Nursing",
-   "doi": "10.1016/j.pedn.2026.12.025",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini melakukan tinjauan sistematis terhadap intervensi tengkes berbasis komunitas di perdesaan Indonesia dan menemukan paradoks dampak pengetahuan. Sangat penting bagi masyarakat untuk memahami efektivitas program penurunan tengkes yang sedang digalakkan pemerintah.",
-   "kategori": "KESEHATAN & PUBLIK",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "Integrated satellite gravity inversion and geochemical characterization of low- to medium-enthalpy geothermal systems in an old volcanic setting: insights from South Sulawesi, Indonesia",
-   "wadah": "Geothermics",
-   "doi": "10.1016/j.geothermics.2026.103924",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini mengintegrasikan inversi gravitasi satelit dan karakterisasi geokimia untuk sistem panas bumi di Sulawesi Selatan, Indonesia. Relevan bagi pembaca karena menyajikan data teknis mendalam mengenai eksplorasi energi bersih di wilayah vulkanik tua nusantara.",
-   "kategori": "ENERGI & BUMI",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "The cultural construction of childcare: an ethnonursing study on family nursing and stunting in the Tenggerese community of Indonesia",
-   "wadah": "Journal of Pediatric Nursing",
-   "doi": "10.1016/j.pedn.2026.11.048",
-   "tanggal": "2027-3",
-   "alasan": "Studi keperawatan etnis ini menginvestigasi konstruksi kultural pengasuhan anak dan kaitannya dengan tengkes pada komunitas Tengger di Indonesia. Temuannya krusial bagi pembaca untuk melihat bagaimana kearifan lokal beririsan langsung dengan masalah kesehatan anak.",
-   "kategori": "KESEHATAN & PUBLIK",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini membandingkan model peramalan spasial dan temporal untuk kasus demam berdarah dengue di Indonesia demi meningkatkan keselamatan publik. Sangat relevan bagi warga negara untuk mengantisipasi wabah penyakit menular melalui pendekatan pemodelan mutakhir.",
-   "kategori": "KESEHATAN & PUBLIK",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam kesuksesan konservasi alam di Raja Ampat, Indonesia, melampaui pendekatan dualisme konvensional. Relevan bagi pembaca untuk mengevaluasi efektivitas perlindungan ekosistem laut dan darat di kawasan timur.",
-   "kategori": "ALAM & KONSERVASI",
-   "sejak_edisi": 439
-  },
-  {
-   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
-   "wadah": "Results in Engineering",
-   "doi": "10.1016/j.rineng.2026.114520",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini memetakan multi-bahaya banjir dan tsunami di kawasan Bandara Internasional Yogyakarta menggunakan proses hierarki analitik. Relevan bagi publik Indonesia untuk memahami mitigasi risiko bencana infrastruktur vital di wilayah pesisir rawan.",
-   "kategori": "BENCANA & WILAYAH",
    "sejak_edisi": 439
   }
  ]
