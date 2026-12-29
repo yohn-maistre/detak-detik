@@ -1,7 +1,79 @@
 {
- "diperbarui": "2026-12-29T03:53:53.716474+00:00",
- "edisi": 443,
+ "diperbarui": "2026-12-29T17:29:15.829117+00:00",
+ "edisi": 445,
  "pilihan": [
+  {
+   "judul": "Symbolic resistance and empowerment: Women's negotiation of patriarchal culture in rural Indonesia",
+   "wadah": "Social Sciences &amp; Humanities Open",
+   "doi": "10.1016/j.ssaho.2026.104242",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji resistensi simbolik dan pemberdayaan perempuan dalam menavigasi budaya patriarki di pedesaan Indonesia. Relevan bagi pembaca untuk memahami dinamika sosial gender di tingkat akar rumput.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "The knowledge-impact paradox: A systematic review of community-based stunting interventions in Rural Indonesia",
+   "wadah": "Journal of Pediatric Nursing",
+   "doi": "10.1016/j.pedn.2026.12.025",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini meninjau paradoks dampak pengetahuan dalam intervensi tengkes berbasis komunitas di pedesaan Indonesia. Penting untuk mengevaluasi efektivitas penanggulangan masalah gizi buruk secara nasional.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "The cultural construction of childcare: an ethnonursing study on family nursing and stunting in the Tenggerese community of Indonesia",
+   "wadah": "Journal of Pediatric Nursing",
+   "doi": "10.1016/j.pedn.2026.11.048",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini meneliti konstruksi kultural pengasuhan anak dan kaitannya dengan tengkes pada komunitas Tengger melalui pendekatan etnografi keperawatan. Relevan untuk memahami konteks lokal kesehatan anak.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
+   "wadah": "Journal of Biosafety and Biosecurity",
+   "doi": "10.1016/j.jobb.2026.10.002",
+   "tanggal": "2027-3",
+   "alasan": "Riset ini melakukan peramalan spatiotemporal demam berdarah dengue di Indonesia menggunakan model pemodelan spasial. Temuannya krusial untuk meningkatkan mitigasi dini dan keselamatan kesehatan masyarakat.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Fuel price volatility and freight logistics cost vulnerability: evidence from freight modal structure in Indonesia — a comparative ASEAN case study",
+   "wadah": "Case Studies on Transport Policy",
+   "doi": "10.1016/j.cstp.2026.102013",
+   "tanggal": "2027-3",
+   "alasan": "Artikel ini menganalisis kerentanan biaya logistik angkutan akibat volatilitas harga bahan bakar dalam struktur modal pengiriman di Indonesia. Relevan bagi pembuat kebijakan dan sektor transportasi domestik.",
+   "kategori": "INFRASTRUKTUR & LOGISTIK",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
+   "wadah": "Journal for Nature Conservation",
+   "doi": "10.1016/j.jnc.2026.127496",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat, Papua. Temuannya memberikan wawasan penting bagi pengelolaan kawasan perlindungan laut.",
+   "kategori": "ALAM & KONSERVASI",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
+   "wadah": "Results in Engineering",
+   "doi": "10.1016/j.rineng.2026.114520",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini memetakan multi-bahaya banjir dan tsunami secara terpadu di kawasan Bandara Internasional Yogyakarta. Sangat relevan untuk mitigasi risiko infrastruktur vital di wilayah pesisir.",
+   "kategori": "BENCANA & WILAYAH",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Balancing Flexibility and Protection: A Transaction Cost Analysis of Legal Classification for Gig Workers in Indonesia",
+   "wadah": "The Indonesian Journal of Economic Analysis of Law",
+   "doi": "10.84079/ijeal.v2i1.149",
+   "tanggal": "2027-2-2",
+   "alasan": "Makalah ini menganalisis klasifikasi hukum pekerja gig di Indonesia menggunakan pendekatan biaya transaksi untuk menyeimbangkan fleksibilitas dan perlindungan. Relevan di tengah pertumbuhan ekonomi digital.",
+   "kategori": "KETENAGAKERJAAN",
+   "sejak_edisi": 445
+  },
   {
    "judul": "Resilience-oriented siting and sizing of PV–BESS in an earthquake-prone distribution feeder: A case study of Lombok, Indonesia",
    "wadah": "Electric Power Systems Research",
@@ -37,78 +109,6 @@
    "alasan": "Penelitian ini meneliti gastronomi sayuran tradisional, warisan budaya, dan identitas kuliner masyarakat Jawa di Malang. Relevan bagi publik untuk mendalami kekayaan keanekaragaman hayati pangan lokal nusantara.",
    "kategori": "SOSIAL & BUDAYA",
    "sejak_edisi": 443
-  },
-  {
-   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
-   "wadah": "The Extractive Industries and Society",
-   "doi": "10.1016/j.exis.2026.102072",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini menganalisis teritorialisasi laut dan kontrol operasional yang terfragmentasi dalam penambangan timah lepas pantai di Pulau Bangka. Relevan untuk memantau tata kelola wilayah pesisir dan dampak industri ekstraktif.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "Digital transformation in public administration: Local government credit card implementation in Cimahi City Government, Indonesia",
-   "wadah": "Social Sciences &amp; Humanities Open",
-   "doi": "10.1016/j.ssaho.2026.104283",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini mengkaji transformasi digital dalam administrasi publik melalui penerapan kartu kredit pemerintah daerah di Kota Cimahi. Relevan bagi pembaca untuk memantau efisiensi tata kelola keuangan birokrasi Indonesia.",
-   "kategori": "BIROKRASI & PUBLIK",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "Legal Pluralism and Everyday Resistance: Navigating Customary Forest Recognition in Post-Reformation Indonesia",
-   "wadah": "The Indonesian Journal of Sociolegal Development",
-   "doi": "10.84079/ijsld.v2i1.150",
-   "tanggal": "2027-3-1",
-   "alasan": "Penelitian ini mengkaji pluralisme hukum dan perlawanan sehari-hari dalam navigasi pengakuan hutan adat di Indonesia pasca-reformasi. Relevan bagi masyarakat untuk memahami perlindungan hak atas tanah adat.",
-   "kategori": "HUKUM & MASYARAKAT",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "Regulatory challenges in offshore oil and gas platform decommissioning: The case of Indonesia",
-   "wadah": "Social Sciences &amp; Humanities Open",
-   "doi": "10.1016/j.ssaho.2026.104237",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengkaji tantangan regulasi dalam dekomisioning anjungan minyak dan gas lepas pantai di Indonesia. Relevan untuk memahami tata kelola lingkungan laut dan kepatuhan hukum industri ekstraktif di wilayah perairan nusantara.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 441
-  },
-  {
-   "judul": "Facultative mixotrophic bacteria from intensive Litopenaeus vannamei ponds in South Sulawesi, Indonesia: Growth enhancement and nitrogen–sulfur transformation potential",
-   "wadah": "Aquaculture Reports",
-   "doi": "10.1016/j.aqrep.2026.103986",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini mengisolasi bakteri mixotrofik fakultatif dari tambak udang intensif di Sulawesi Selatan untuk pertumbuhan dan transformasi nitrogen. Temuannya penting bagi keberlanjutan akuakultur lokal dan pengelolaan kualitas air.",
-   "kategori": "ALAM & LINGKUNGAN",
-   "sejak_edisi": 441
-  },
-  {
-   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
-   "wadah": "Environmental Challenges",
-   "doi": "10.1016/j.envc.2026.101736",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini memodelkan dinamika spasial dan temporal deforestasi serta kehilangan karbon di Provinsi Riau. Relevan bagi pembaca untuk memahami laju kerusakan hutan dan implikasinya terhadap emisi gas rumah kaca.",
-   "kategori": "ALAM & LINGKUNGAN",
-   "sejak_edisi": 441
-  },
-  {
-   "judul": "Push-net catch assemblage structure and environmental gradients across two seasonal sampling periods in the Musi River Estuary, Indonesia",
-   "wadah": "Marine Environmental Research",
-   "doi": "10.1016/j.marenvres.2026.108643",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini menganalisis struktur hasil tangkapan jaring dorong dan gradien lingkungan di Estuari Sungai Musi lintas musim. Sangat relevan untuk memantau kesehatan ekosistem perairan muara dan stok sumber daya ikan.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 441
-  },
-  {
-   "judul": "Overcoming geothermal development barriers in Indonesia: A narrative policy review of sedimentary basin-based geothermal development",
-   "wadah": "Unconventional Resources",
-   "doi": "10.1016/j.uncres.2026.100518",
-   "tanggal": "2027-5",
-   "alasan": "Studi ini mengkaji hambatan pengembangan panas bumi di Indonesia melalui tinjauan kebijakan berbasis cekungan sedimen. Topik ini sangat relevan bagi pembaca Indonesia karena berkaitan langsung dengan upaya transisi energi nasional dan pemanfaatan potensi sumber daya terbarukan.",
-   "kategori": "ENERGI & BUMI",
-   "sejak_edisi": 439
   }
  ]
 }
