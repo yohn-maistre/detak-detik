@@ -9,7 +9,7 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-29T17:50:14+00:00",
+ "diambil": "2026-12-30T02:22:40+00:00",
  "baris": [
   {
    "id": "525ba21d1484",
@@ -332,16 +332,6 @@
    "partai": "pks"
   },
   {
-   "id": "895ebb1ec0cb",
-   "url": "https://www.kemhan.go.id/2026/12/28/kemhan-perkuat-sinergi-dengan-kemendagri-dan-bps-dalam-mendukung-pertahanan-negara.html",
-   "judul": "Kemhan Perkuat Sinergi dengan Kemendagri dan BPS dalam Mendukung Pertahanan Negara",
-   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memimpin rapat koordinasi terkait penguatan...",
-   "tanggal": "2026-12-28",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "da6bb4d12cda",
    "url": "https://emedia.dpr.go.id/news/2026/12/28/dasco-hadiri-sidang-silva-tekankan-pentingnya-proses-hukum-yang-adil",
    "judul": "Dasco Hadiri Sidang Silva, Tekankan Pentingnya Proses Hukum yang Adil",
@@ -580,6 +570,16 @@
    "partai": "gerindra"
   },
   {
+   "id": "895ebb1ec0cb",
+   "url": "https://www.kemhan.go.id/2026/12/28/kemhan-perkuat-sinergi-dengan-kemendagri-dan-bps-dalam-mendukung-pertahanan-negara.html",
+   "judul": "Kemhan Perkuat Sinergi dengan Kemendagri dan BPS dalam Mendukung Pertahanan Negara",
+   "ringkas": "Jakarta – Pelaksana Tugas (Plt.) Sekretaris Jenderal Kementerian Pertahanan (Sekjen Kemhan) Letjen TNI Gabriel Lema memimpin rapat koordinasi terkait penguatan...",
+   "tanggal": "2026-12-28",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "5476e4336fd8",
    "url": "https://pks.id/content/pks-sulteng-kukuhkan-dewan-penasihat-dan-dewan-pakar-wahyuddin-targetkan-kembali-raih-kursi-dpr-ri",
    "judul": "PKS Sulteng Kukuhkan Dewan Penasihat dan Dewan Pakar, Wahyuddin Targetkan Kembali Raih Kursi DPR RI",
@@ -673,26 +673,6 @@
    "kanal": "dewan",
    "lembaga": "DPR RI · e-Media",
    "cabang": "legislatif"
-  },
-  {
-   "id": "3aea7b756a41",
-   "url": "https://www.kemhan.go.id/2026/12/25/menhan-hadiri-perayaan-natal-bersama-keluarga-besar-tni-polri-dan-masyarakat-papua-barat.html",
-   "judul": "Menhan Hadiri Perayaan Natal Bersama Keluarga Besar TNI, Polri, dan Masyarakat Papua Barat",
-   "ringkas": "Manokwari – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri perayaan Natal Bersama keluarga besar TNI, Polri, pemerintah daerah,...",
-   "tanggal": "2026-12-25",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "366d7202b6ef",
-   "url": "https://www.kemhan.go.id/2026/12/25/menhan-sjafrie-sjamsoeddin-hadiri-rapat-bersama-presiden-ri-bahas-perekonomian-nasional-dan-rencana-kerja-pemerintah-2027.html",
-   "judul": "Menhan Sjafrie Sjamsoeddin Hadiri Rapat Bersama Presiden RI Bahas Perekonomian Nasional dan Rencana Kerja Pemerintah 2027",
-   "ringkas": "Bogor – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri rapat bersama Presiden RI Prabowo Subianto dan sejumlah anggota...",
-   "tanggal": "2026-12-25",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
   },
   {
    "id": "c03a84fa408c",
@@ -890,6 +870,26 @@
    "lembaga": "Partai Gerindra",
    "cabang": "partai",
    "partai": "gerindra"
+  },
+  {
+   "id": "3aea7b756a41",
+   "url": "https://www.kemhan.go.id/2026/12/25/menhan-hadiri-perayaan-natal-bersama-keluarga-besar-tni-polri-dan-masyarakat-papua-barat.html",
+   "judul": "Menhan Hadiri Perayaan Natal Bersama Keluarga Besar TNI, Polri, dan Masyarakat Papua Barat",
+   "ringkas": "Manokwari – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri perayaan Natal Bersama keluarga besar TNI, Polri, pemerintah daerah,...",
+   "tanggal": "2026-12-25",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "366d7202b6ef",
+   "url": "https://www.kemhan.go.id/2026/12/25/menhan-sjafrie-sjamsoeddin-hadiri-rapat-bersama-presiden-ri-bahas-perekonomian-nasional-dan-rencana-kerja-pemerintah-2027.html",
+   "judul": "Menhan Sjafrie Sjamsoeddin Hadiri Rapat Bersama Presiden RI Bahas Perekonomian Nasional dan Rencana Kerja Pemerintah 2027",
+   "ringkas": "Bogor – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin menghadiri rapat bersama Presiden RI Prabowo Subianto dan sejumlah anggota...",
+   "tanggal": "2026-12-25",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
   },
   {
    "id": "4c91d8e0be1c",
@@ -1186,26 +1186,6 @@
    "cabang": "aparat"
   },
   {
-   "id": "e8f93143e750",
-   "url": "https://www.kemhan.go.id/2026/12/23/kemhan-dan-pandi-perkuat-kerja-sama-dalam-pengembangan-sdm-dan-ketahanan-ekosistem-internet.html",
-   "judul": "Kemhan dan PANDI Perkuat Kerja Sama dalam Pengembangan SDM dan Ketahanan Ekosistem Internet",
-   "ringkas": "Jakarta – Kementerian Pertahanan (Kemhan) RI menjalin kerja sama dengan Pengelola Nama Domain Internet Indonesia (PANDI) melalui penandatanganan Nota Kesepahaman...",
-   "tanggal": "2026-12-23",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "97eb62471a66",
-   "url": "https://www.kemhan.go.id/2026/12/23/menhan-sjafrie-dampingi-presiden-prabowo-saksikan-penyelamatan-keuangan-negara-rp2397-triliun-dan-kuasai-kembali-445-ribu-hektare-kawasan-hutan.html",
-   "judul": "Menhan Sjafrie Dampingi Presiden Prabowo Saksikan Penyelamatan Keuangan Negara Rp23,97 Triliun dan Kuasai Kembali 445 Ribu Hektare Kawasan Hutan",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mendampingi Presiden RI Prabowo Subianto menyaksikan penyerahan denda administratif dan...",
-   "tanggal": "2026-12-23",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "0bf6854b35e2",
    "url": "https://emedia.dpr.go.id/news/2026/12/23/kip-kuliah-penting-buka-akses-pendidikan-tinggi",
    "judul": "KIP Kuliah Penting Buka Akses Pendidikan Tinggi",
@@ -1406,6 +1386,26 @@
    "partai": "gerindra"
   },
   {
+   "id": "e8f93143e750",
+   "url": "https://www.kemhan.go.id/2026/12/23/kemhan-dan-pandi-perkuat-kerja-sama-dalam-pengembangan-sdm-dan-ketahanan-ekosistem-internet.html",
+   "judul": "Kemhan dan PANDI Perkuat Kerja Sama dalam Pengembangan SDM dan Ketahanan Ekosistem Internet",
+   "ringkas": "Jakarta – Kementerian Pertahanan (Kemhan) RI menjalin kerja sama dengan Pengelola Nama Domain Internet Indonesia (PANDI) melalui penandatanganan Nota Kesepahaman...",
+   "tanggal": "2026-12-23",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "97eb62471a66",
+   "url": "https://www.kemhan.go.id/2026/12/23/menhan-sjafrie-dampingi-presiden-prabowo-saksikan-penyelamatan-keuangan-negara-rp2397-triliun-dan-kuasai-kembali-445-ribu-hektare-kawasan-hutan.html",
+   "judul": "Menhan Sjafrie Dampingi Presiden Prabowo Saksikan Penyelamatan Keuangan Negara Rp23,97 Triliun dan Kuasai Kembali 445 Ribu Hektare Kawasan Hutan",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin mendampingi Presiden RI Prabowo Subianto menyaksikan penyerahan denda administratif dan...",
+   "tanggal": "2026-12-23",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "e34d87de15d6",
    "url": "https://tniad.mil.id/wakasad-pimpin-peringatan-hut-ke-65-kowad/",
    "judul": "Wakasad Pimpin Peringatan HUT ke-65 Kowad",
@@ -1446,56 +1446,6 @@
    "lembaga": "PKS",
    "cabang": "partai",
    "partai": "pks"
-  },
-  {
-   "id": "81608ab52217",
-   "url": "https://www.kemhan.go.id/2026/12/22/wamenhan-i-ri-hadiri-rapat-mitigasi-pengelolaan-sumber-daya-mineral.html",
-   "judul": "Wamenhan I RI Hadiri Rapat Mitigasi Pengelolaan Sumber Daya Mineral",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan I RI menghadiri rapat koordinasi bersama Ka BPKP, Jampidsus, dengan Menteri ESDM, Dirjen Minerba, Dirjen...",
-   "tanggal": "2026-12-22",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "72cf3d98fbe6",
-   "url": "https://www.kemhan.go.id/2026/12/22/plt-sekjen-kemhan-berikan-pengarahan-kepada-dosen-tetap-unhan-ri.html",
-   "judul": "Plt. Sekjen Kemhan Berikan Pengarahan kepada Dosen Tetap Unhan RI",
-   "ringkas": "Bogor – Pelaksana Tugas Sekretaris Jenderal Kementerian Pertahanan (Plt. Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada Dosen Tetap...",
-   "tanggal": "2026-12-22",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "54b20c4a2d8c",
-   "url": "https://www.kemhan.go.id/2026/12/22/kabatekhan-kemhan-hadiri-kick-off-meeting-forum-komunikasi-riset-dan-inovasi-fkri-tahun-2026.html",
-   "judul": "Kabatekhan Kemhan Hadiri Kick-off Meeting Forum Komunikasi Riset dan Inovasi (FKRI) Tahun 2026",
-   "ringkas": "Jakarta — Kepala Badan Teknologi Pertahanan Kementerian Pertahanan Republik Indonesia (Kabatekhan Kemhan RI) Laksamana Muda TNI Dr. Arif Harnanto, mewakili...",
-   "tanggal": "2026-12-22",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "9c91cd24cb82",
-   "url": "https://www.kemhan.go.id/2026/12/22/44049.html",
-   "judul": "Wamenhan I Pimpin Rakor Penyelesaian Permasalahan Pengelolaan Aset Negara",
-   "ringkas": "Jakarta – Wakil Menteri Pertahanan I RI memimpin rapat koordinasi penyelesaian permasalahan pengelolaan aset negara di kawasan Lanud Pangeran M....",
-   "tanggal": "2026-12-22",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "db4a603cf2ed",
-   "url": "https://www.kemhan.go.id/2026/12/22/plt-sekjen-kemhan-lepas-satgas-nakes-gaza-palestina-patriot-husada-viii.html",
-   "judul": "Plt. Sekjen Kemhan Lepas Satgas Nakes Gaza Palestina Patriot Husada VIII",
-   "ringkas": "Jakarta – Pelaksana Tugas Sekretaris Jenderal Kementerian Pertahanan (Plt. Sekjen Kemhan) Letjen TNI Gabriel Lema melepas pemberangkatan Satuan Tugas Tenaga...",
-   "tanggal": "2026-12-22",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
   },
   {
    "id": "d106f11fac5a",
@@ -1608,6 +1558,56 @@
    "partai": "gerindra"
   },
   {
+   "id": "81608ab52217",
+   "url": "https://www.kemhan.go.id/2026/12/22/wamenhan-i-ri-hadiri-rapat-mitigasi-pengelolaan-sumber-daya-mineral.html",
+   "judul": "Wamenhan I RI Hadiri Rapat Mitigasi Pengelolaan Sumber Daya Mineral",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan I RI menghadiri rapat koordinasi bersama Ka BPKP, Jampidsus, dengan Menteri ESDM, Dirjen Minerba, Dirjen...",
+   "tanggal": "2026-12-22",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "72cf3d98fbe6",
+   "url": "https://www.kemhan.go.id/2026/12/22/plt-sekjen-kemhan-berikan-pengarahan-kepada-dosen-tetap-unhan-ri.html",
+   "judul": "Plt. Sekjen Kemhan Berikan Pengarahan kepada Dosen Tetap Unhan RI",
+   "ringkas": "Bogor – Pelaksana Tugas Sekretaris Jenderal Kementerian Pertahanan (Plt. Sekjen Kemhan) Letjen TNI Gabriel Lema memberikan pengarahan kepada Dosen Tetap...",
+   "tanggal": "2026-12-22",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "54b20c4a2d8c",
+   "url": "https://www.kemhan.go.id/2026/12/22/kabatekhan-kemhan-hadiri-kick-off-meeting-forum-komunikasi-riset-dan-inovasi-fkri-tahun-2026.html",
+   "judul": "Kabatekhan Kemhan Hadiri Kick-off Meeting Forum Komunikasi Riset dan Inovasi (FKRI) Tahun 2026",
+   "ringkas": "Jakarta — Kepala Badan Teknologi Pertahanan Kementerian Pertahanan Republik Indonesia (Kabatekhan Kemhan RI) Laksamana Muda TNI Dr. Arif Harnanto, mewakili...",
+   "tanggal": "2026-12-22",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "9c91cd24cb82",
+   "url": "https://www.kemhan.go.id/2026/12/22/44049.html",
+   "judul": "Wamenhan I Pimpin Rakor Penyelesaian Permasalahan Pengelolaan Aset Negara",
+   "ringkas": "Jakarta – Wakil Menteri Pertahanan I RI memimpin rapat koordinasi penyelesaian permasalahan pengelolaan aset negara di kawasan Lanud Pangeran M....",
+   "tanggal": "2026-12-22",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "db4a603cf2ed",
+   "url": "https://www.kemhan.go.id/2026/12/22/plt-sekjen-kemhan-lepas-satgas-nakes-gaza-palestina-patriot-husada-viii.html",
+   "judul": "Plt. Sekjen Kemhan Lepas Satgas Nakes Gaza Palestina Patriot Husada VIII",
+   "ringkas": "Jakarta – Pelaksana Tugas Sekretaris Jenderal Kementerian Pertahanan (Plt. Sekjen Kemhan) Letjen TNI Gabriel Lema melepas pemberangkatan Satuan Tugas Tenaga...",
+   "tanggal": "2026-12-22",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "86504d45e7e4",
    "url": "https://tniad.mil.id/kasad-pimpin-laporan-korps-kenaikan-pangkat-30-pati-tni-ad/",
    "judul": "Kasad Pimpin Laporan Korps Kenaikan Pangkat 30 Pati TNI AD",
@@ -1684,36 +1684,6 @@
    "partai": "pks"
   },
   {
-   "id": "9407278c24c3",
-   "url": "https://www.kemhan.go.id/2026/12/21/menhan-sjafrie-rapat-di-hambalang-presiden-prabowo-pastikan-kesiapan-pasokan-energi-jelang-natal-dan-tahun-baru.html",
-   "judul": "Menhan Sjafrie Rapat di Hambalang, Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Natal dan Tahun Baru",
-   "ringkas": "Bogor – Menteri Pertahanan RI Sjafrie Sjamsoeddin menghadiri rapat bersama Presiden RI Prabowo Subianto, dan Wakil Presiden RI Andi Amran...",
-   "tanggal": "2026-12-21",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "e6be18ca337b",
-   "url": "https://www.kemhan.go.id/2026/12/21/diklat-sppi-kdkmp-batch-ii-resmi-ditutup-lulusan-diminta-jadi-penggerak-pembangunan-desa.html",
-   "judul": "Diklat SPPI KDKMP Batch II Resmi Ditutup, Lulusan Diminta Jadi Penggerak Pembangunan Desa",
-   "ringkas": "Cimahi – Kepala Badan Pengembangan Sumber Daya Manusia Pertahanan Kementerian Pertahanan (Ka BPSDM Han Kemhan) Mayjen TNI Ketut Gede Wetan...",
-   "tanggal": "2026-12-21",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
-   "id": "2db8b1443bc1",
-   "url": "https://www.kemhan.go.id/2026/12/21/menhan-sjafrie-pimpin-pengangkatan-sumpah-dan-pelantikan-pejabat-kkip.html",
-   "judul": "Menhan Sjafrie Pimpin Pengangkatan Sumpah dan Pelantikan Pejabat KKIP",
-   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin selaku Ketua Harian Komite Kebijakan Industri Pertahanan (KKIP) memimpin upacara...",
-   "tanggal": "2026-12-21",
-   "kanal": "kemhan",
-   "lembaga": "Kemhan",
-   "cabang": "aparat"
-  },
-  {
    "id": "a30073777a89",
    "url": "https://gerindra.id/2026/12/21/bob-hasan-tekankan-kerukunan-lintas-agama-untuk-jaga-kondusifitas-nataru-di-lampung/",
    "judul": "Bob Hasan Tekankan Kerukunan Lintas Agama untuk Jaga Kondusifitas Nataru di Lampung",
@@ -1780,6 +1750,36 @@
    "partai": "gerindra"
   },
   {
+   "id": "9407278c24c3",
+   "url": "https://www.kemhan.go.id/2026/12/21/menhan-sjafrie-rapat-di-hambalang-presiden-prabowo-pastikan-kesiapan-pasokan-energi-jelang-natal-dan-tahun-baru.html",
+   "judul": "Menhan Sjafrie Rapat di Hambalang, Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Natal dan Tahun Baru",
+   "ringkas": "Bogor – Menteri Pertahanan RI Sjafrie Sjamsoeddin menghadiri rapat bersama Presiden RI Prabowo Subianto, dan Wakil Presiden RI Andi Amran...",
+   "tanggal": "2026-12-21",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "e6be18ca337b",
+   "url": "https://www.kemhan.go.id/2026/12/21/diklat-sppi-kdkmp-batch-ii-resmi-ditutup-lulusan-diminta-jadi-penggerak-pembangunan-desa.html",
+   "judul": "Diklat SPPI KDKMP Batch II Resmi Ditutup, Lulusan Diminta Jadi Penggerak Pembangunan Desa",
+   "ringkas": "Cimahi – Kepala Badan Pengembangan Sumber Daya Manusia Pertahanan Kementerian Pertahanan (Ka BPSDM Han Kemhan) Mayjen TNI Ketut Gede Wetan...",
+   "tanggal": "2026-12-21",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "2db8b1443bc1",
+   "url": "https://www.kemhan.go.id/2026/12/21/menhan-sjafrie-pimpin-pengangkatan-sumpah-dan-pelantikan-pejabat-kkip.html",
+   "judul": "Menhan Sjafrie Pimpin Pengangkatan Sumpah dan Pelantikan Pejabat KKIP",
+   "ringkas": "Jakarta – Menteri Pertahanan Republik Indonesia (Menhan RI) Sjafrie Sjamsoeddin selaku Ketua Harian Komite Kebijakan Industri Pertahanan (KKIP) memimpin upacara...",
+   "tanggal": "2026-12-21",
+   "kanal": "kemhan",
+   "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
    "id": "d51394d016f5",
    "url": "https://tniad.mil.id/tutup-latihan-siwa-yudha-2026-kasad-tekankan-nilai-historis-dan-profesionalisme-prajurit-kostrad/",
    "judul": "Tutup Latihan Siwa Yudha 2026, Kasad Tekankan Nilai Historis dan Profesionalisme Prajurit Kostrad",
@@ -1830,6 +1830,17 @@
    "cabang": "aparat"
   },
   {
+   "id": "e098888a0cd2",
+   "url": "https://gerindra.id/2026/12/19/gelar-bimtek-dprd-gerindra-se-jabar-sugiono-tekankan-kedekatan-dengan-masyarakat/",
+   "judul": "Gelar Bimtek DPRD Gerindra se-Jabar, Sugiono Tekankan Kedekatan dengan Masyarakat",
+   "ringkas": "Bimbingan Teknis dan Pendalaman Tugas Anggota DPRD Fraksi Partai Gerindra se-Jawa Barat digelar di Grand Travello Hotel, Kota Bekasi, Jumat (18/12/2026) malam. Kegiatan tersebut dihadiri Sekretaris Jenderal DPP Partai Gerindra, Sugiono dan Ketua DPD Partai Gerindra Jawa Barat, H.",
+   "tanggal": "2026-12-19",
+   "kanal": "gerindra",
+   "lembaga": "Partai Gerindra",
+   "cabang": "partai",
+   "partai": "gerindra"
+  },
+  {
    "id": "19228caba041",
    "url": "https://www.kemhan.go.id/2026/12/19/plt-sekjen-kemhan-pimpin-upacara-peringatan-hari-bela-negara-ke-78-tegaskan-kebersamaan-sebagai-kekuatan-bangsa.html",
    "judul": "Plt. Sekjen Kemhan Pimpin Upacara Peringatan Hari Bela Negara ke-78, Tegaskan Kebersamaan sebagai Kekuatan Bangsa",
@@ -1848,17 +1859,6 @@
    "kanal": "kemhan",
    "lembaga": "Kemhan",
    "cabang": "aparat"
-  },
-  {
-   "id": "e098888a0cd2",
-   "url": "https://gerindra.id/2026/12/19/gelar-bimtek-dprd-gerindra-se-jabar-sugiono-tekankan-kedekatan-dengan-masyarakat/",
-   "judul": "Gelar Bimtek DPRD Gerindra se-Jabar, Sugiono Tekankan Kedekatan dengan Masyarakat",
-   "ringkas": "Bimbingan Teknis dan Pendalaman Tugas Anggota DPRD Fraksi Partai Gerindra se-Jawa Barat digelar di Grand Travello Hotel, Kota Bekasi, Jumat (18/12/2026) malam. Kegiatan tersebut dihadiri Sekretaris Jenderal DPP Partai Gerindra, Sugiono dan Ketua DPD Partai Gerindra Jawa Barat, H.",
-   "tanggal": "2026-12-19",
-   "kanal": "gerindra",
-   "lembaga": "Partai Gerindra",
-   "cabang": "partai",
-   "partai": "gerindra"
   },
   {
    "id": "be24ccd1ef6e",

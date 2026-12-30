@@ -4,8 +4,25 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-29T17:28:04+00:00",
+ "diambil": "2026-12-30T02:22:06+00:00",
  "acara": [
+  {
+   "id": "ede34bc1f415",
+   "url": "https://setkab.go.id/usai-kunjungan-kerja-ke-papua-dan-maluku-presiden-prabowo-langsung-kumpulkan-pimpinan-tni-polri-di-istana/",
+   "judul": "Usai Kunjungan Kerja ke Papua dan Maluku, Presiden Prabowo Langsung Kumpulkan Pimpinan TNI-Polri di Istana",
+   "aktor": "PRESIDEN",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "pertahanan-keamanan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": "94",
+   "prov_nama": "Papua"
+  },
   {
    "id": "85eec636f2f7",
    "url": "https://wapresri.go.id/wapres-amran-presiden-siapkan-anggaran-pembangunan-10-pabrik-sagu-di-papua/",
