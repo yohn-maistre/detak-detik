@@ -4,7 +4,7 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-30T02:22:06+00:00",
+ "diambil": "2026-12-30T20:54:32+00:00",
  "acara": [
   {
    "id": "ede34bc1f415",
@@ -22,6 +22,110 @@
    "kota": null,
    "prov": "94",
    "prov_nama": "Papua"
+  },
+  {
+   "id": "ebd9a1bd5362",
+   "url": "https://wapresri.go.id/wapres-amran-perkuat-pengawalan-investasi-bumn-sejumlah-proyek-strategis-dipercepat/",
+   "judul": "Wapres Amran Perkuat Pengawalan Investasi BUMN, Sejumlah Proyek Strategis Dipercepat",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e657bae61813",
+   "url": "https://wapresri.go.id/bumn-sambut-baik-inisiatif-wapres-siap-dukung-percepatan-realisasi-investasi-nasional/",
+   "judul": "BUMN Sambut Baik Inisiatif Wapres, Siap Dukung Percepatan Realisasi Investasi Nasional",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "7dcb2348fc89",
+   "url": "https://wapresri.go.id/pemerintah-tegaskan-tidak-ada-ruang-bagi-pungli-dalam-investasi-pelanggar-akan-diproses-pidana/",
+   "judul": "Pemerintah Tegaskan Tidak Ada Ruang bagi Pungli dalam Investasi, Pelanggar Akan Diproses Pidana",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "26a8a7459c46",
+   "url": "https://wapresri.go.id/wapres-pimpin-satgas-percepatan-investasi-urai-berbagai-hambatan-di-lapangan/",
+   "judul": "Wapres Pimpin Satgas Percepatan Investasi, Urai Berbagai Hambatan di Lapangan",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e8b99785c67d",
+   "url": "https://wapresri.go.id/wapres-amran-presiden-minta-investasi-rp17-000-triliun-dikawal-khusus-jangan-permainkan-investor/",
+   "judul": "Wapres Amran: Presiden Minta Investasi Rp17.000 Triliun Dikawal Khusus, Jangan Permainkan Investor",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-30",
+   "tanggal_terbit": "2026-12-30",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "ea93f55814ef",
+   "url": "https://setkab.go.id/berbagi-sukacita-natal-istana-hadirkan-berkat-natal-untuk-rakyat-di-sejumlah-titik-di-indonesia/",
+   "judul": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat di Sejumlah Titik di Indonesia",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-29",
+   "tanggal_terbit": "2026-12-29",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
   },
   {
    "id": "85eec636f2f7",
@@ -88,6 +192,24 @@
    "prov_nama": null
   },
   {
+   "id": "68fbde696f0f",
+   "url": "https://setkab.go.id/resmikan-rsup-jayapura-presiden-prabowo-tekankan-pemerataan-layanan-kesehatan-berkualitas-di-papua/",
+   "judul": "Resmikan RSUP Jayapura, Presiden Prabowo Tekankan Pemerataan Layanan Kesehatan Berkualitas di Papua",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-28",
+   "tanggal_terbit": "2026-12-28",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "kesehatan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
    "id": "b399aaa500b4",
    "url": "https://wapresri.go.id/wapres-ngantor-di-hari-libur-sore-sampai-malam-bersama-presiden/",
    "judul": "Wapres Ngantor di Hari Libur, Sore sampai Malam Bersama Presiden",
@@ -97,6 +219,43 @@
    "tanggal_terbit": "2026-12-26",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "4d992ecf792a",
+   "url": "https://setkab.go.id/akhir-pekan-libur-natal-presiden-prabowo-berdiskusi-dengan-akademisi-ekonomi-di-hambalang/",
+   "judul": "Akhir Pekan Libur Natal, Presiden Prabowo Berdiskusi dengan Akademisi Ekonomi di Hambalang",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-26",
+   "tanggal_terbit": "2026-12-26",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pangan",
+    "pendidikan",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": "32",
+   "prov_nama": "Jawa Barat"
+  },
+  {
+   "id": "3460ec9bb95c",
+   "url": "https://setkab.go.id/sukacita-natal-di-kawasan-istana-merdeka-merajut-kebersamaan-dalam-keberagaman/",
+   "judul": "Sukacita Natal di Kawasan Istana Merdeka, Merajut Kebersamaan dalam Keberagaman",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-26",
+   "tanggal_terbit": "2026-12-26",
+   "audiens": null,
+   "topik": [
+    "agama"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,
@@ -165,6 +324,24 @@
    "prov_nama": null
   },
   {
+   "id": "d9a6da78e7d1",
+   "url": "https://setkab.go.id/berawal-dari-kenangan-masa-kecil-seskab-teddy-hadirkan-si-bagol-sebagai-ikon-baru-ragunan/",
+   "judul": "Berawal dari Kenangan Masa Kecil, Seskab Teddy Hadirkan “Si Bagol” sebagai Ikon Baru Ragunan",
+   "aktor": "SESKAB",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-25",
+   "tanggal_terbit": "2026-12-25",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
    "id": "9c42368826b9",
    "url": "https://wapresri.go.id/buka-expo-kreatif-andalan-ibu-martati-amran-dorong-wastra-dan-kriya-sulsel-tembus-pasar-internasional/",
    "judul": "Buka Expo Kreatif Andalan, Ibu Martati Amran Dorong Wastra dan Kriya Sulsel Tembus Pasar Internasional",
@@ -190,6 +367,59 @@
    "audiens": null,
    "topik": [
     "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "043eacd94b7f",
+   "url": "https://setkab.go.id/presiden-prabowo-bahas-perekonomian-nasional-dan-rencana-kerja-pemerintah-2027-di-hambalang/",
+   "judul": "Presiden Prabowo Bahas Perekonomian Nasional dan Rencana Kerja Pemerintah 2027 di Hambalang",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-24",
+   "tanggal_terbit": "2026-12-24",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": "32",
+   "prov_nama": "Jawa Barat"
+  },
+  {
+   "id": "20e00ecbe98a",
+   "url": "https://setkab.go.id/presiden-prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh-persatuan-bangsa/",
+   "judul": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-24",
+   "tanggal_terbit": "2026-12-24",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "3e51517549ee",
+   "url": "https://setkab.go.id/gemerlap-ornamen-natal-di-istana-merdeka-hadirkan-keceriaan-dan-semangat-toleransi/",
+   "judul": "Gemerlap Ornamen Natal di Istana Merdeka Hadirkan Keceriaan dan Semangat Toleransi",
+   "aktor": "ISTANA",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-24",
+   "tanggal_terbit": "2026-12-24",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "agama"
    ],
    "venue": null,
    "kota": null,
@@ -378,6 +608,40 @@
    "prov_nama": null
   },
   {
+   "id": "2ea2ab27e411",
+   "url": "https://setkab.go.id/presiden-prabowo-resmikan-akad-massal-71-000-kpr-rumah-subsidi-dan-kur-perumahan-rp1-triliun-wujudkan-impian-keluarga-miliki-hunian-layak/",
+   "judul": "Presiden Prabowo Resmikan Akad Massal 71.000 KPR Rumah Subsidi dan KUR Perumahan Rp1 Triliun, Wujudkan Impian Keluarga Miliki Hunian Layak",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-23",
+   "tanggal_terbit": "2026-12-23",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": "35",
+   "prov_nama": "Jawa Timur"
+  },
+  {
+   "id": "3038cd0bed79",
+   "url": "https://setkab.go.id/presiden-prabowo-saksikan-penyelamatan-keuangan-negara-rp2397-triliun-dan-kuasai-kembali-445-ribu-hektare-kawasan-hutan/",
+   "judul": "Presiden Prabowo Saksikan Penyelamatan Keuangan Negara Rp23,97 Triliun dan Kuasai Kembali 445 Ribu Hektare Kawasan Hutan",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-22",
+   "tanggal_terbit": "2026-12-22",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "hukum",
+    "energi-sda"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
    "id": "c307782df2a7",
    "url": "https://wapresri.go.id/percepat-rehabilitasi-dan-pembangunan-infrastruktur-papua-wapres-amran-sebut-pemerintah-siapkan-rp56-triliun/",
    "judul": "Percepat Rehabilitasi dan Pembangunan Infrastruktur Papua, Wapres Amran Sebut Pemerintah Siapkan Rp5,6 Triliun",
@@ -525,6 +789,25 @@
    "prov_nama": null
   },
   {
+   "id": "653ca54e496a",
+   "url": "https://setkab.go.id/seskab-teddy-baru-pertama-kali-ada-pohon-natal-di-istana-tidak-kalah-dengan-white-house/",
+   "judul": "Seskab Teddy: Baru Pertama Kali Ada Pohon Natal di Istana, Tidak Kalah dengan White House",
+   "aktor": "SESKAB",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-21",
+   "tanggal_terbit": "2026-12-21",
+   "audiens": null,
+   "topik": [
+    "infrastruktur",
+    "pendidikan",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
    "id": "92824e5fb8db",
    "url": "https://wapresri.go.id/wapres-amran-di-bawah-kepemimpinan-presiden-prabowo-stok-beras-tertinggi-sepanjang-sejarah/",
    "judul": "Wapres Amran: di Bawah Kepemimpinan Presiden Prabowo, Stok Beras Tertinggi Sepanjang Sejarah",
@@ -616,6 +899,65 @@
    "tanggal_terbit": "2026-12-19",
    "audiens": null,
    "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "fe5661c541f7",
+   "url": "https://setkab.go.id/seskab-teddy-presiden-prabowo-beri-atensi-khusus-terhadap-keselamatan-masyarakat-jelang-nataru-ingatkan-seluruh-jajaran-waspadai-cuaca-ekstrem/",
+   "judul": "Seskab Teddy: Presiden Prabowo Beri Atensi Khusus terhadap Keselamatan Masyarakat Jelang Nataru, Ingatkan Seluruh Jajaran Waspadai Cuaca Ekstrem",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-19",
+   "tanggal_terbit": "2026-12-19",
+   "audiens": null,
+   "topik": [
+    "pertahanan-keamanan",
+    "kesehatan",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "e682349d1555",
+   "url": "https://setkab.go.id/panggil-sejumlah-tokoh-presiden-prabowo-pastikan-persiapan-natal-dan-tahun-baru-berjalan-optimal/",
+   "judul": "Panggil Sejumlah Tokoh, Presiden Prabowo Pastikan Persiapan Natal dan Tahun Baru Berjalan Optimal",
+   "aktor": "PRESIDEN",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-19",
+   "tanggal_terbit": "2026-12-19",
+   "audiens": null,
+   "topik": [
+    "pertahanan-keamanan",
+    "infrastruktur",
+    "agama"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "9f71de06e3c5",
+   "url": "https://setkab.go.id/seskab-teddy-ungkap-dua-kunjungan-luar-negeri-presiden-prabowo-hasilkan-peluang-investasi-hampir-usd95-miliar/",
+   "judul": "Seskab Teddy Ungkap Dua Kunjungan Luar Negeri Presiden Prabowo Hasilkan Peluang Investasi Hampir USD95 Miliar",
+   "aktor": "PRESIDEN",
+   "jenis": "KUNJUNGAN",
+   "tanggal_acara": "2026-12-19",
+   "tanggal_terbit": "2026-12-19",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pertahanan-keamanan",
+    "infrastruktur",
+    "luar-negeri",
+    "energi-sda"
+   ],
    "venue": null,
    "kota": null,
    "prov": null,
