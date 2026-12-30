@@ -1,7 +1,61 @@
 {
- "diperbarui": "2026-12-29T17:29:15.829117+00:00",
+ "diperbarui": "2026-12-30T02:05:00.099686+00:00",
  "edisi": 445,
  "pilihan": [
+  {
+   "judul": "&lt;p&gt;Bayesian Spatial Modeling of Recorded Dengue Cases in North Sumatra, Indonesia&lt;/p&gt;",
+   "wadah": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+   "doi": "10.18860/cauchy.v12i1.46174",
+   "tanggal": "2027-5-30",
+   "alasan": "Makalah ini memodelkan kasus demam berdarah secara spasial di Sumatera Utara menggunakan pendekatan Bayes. Studi ini sangat relevan bagi pembaca Indonesia untuk memahami pola sebaran penyakit tropis guna mitigasi kesehatan masyarakat.",
+   "kategori": "KESEHATAN & EPIDEMIOLOGI",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Modeling Hourly Areal Precipitation in Indonesia Using a Two-Regime Markov Switching Mean–Variance Model",
+   "wadah": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+   "doi": "10.18860/cauchy.v12i1.42430",
+   "tanggal": "2027-5-30",
+   "alasan": "Penelitian ini memodelkan curah hujan per jam di wilayah Indonesia dengan model Markov Switching. Relevan bagi pemahaman iklim nasional, manajemen sumber daya air, serta mitigasi bencana hidrometeorologi di berbagai daerah.",
+   "kategori": "ALAM & IKLIM",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Territorializing the sea: fragmented operational control in offshore tin mining on Bangka Island, Indonesia",
+   "wadah": "The Extractive Industries and Society",
+   "doi": "10.1016/j.exis.2026.102072",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini menganalisis teritorialisasi laut dan kontrol operasional penambangan timah lepas pantai di Pulau Bangka. Relevan untuk menyoroti tata kelola ruang maritim dan dampak lingkungan pesisir di perairan Indonesia.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Facultative mixotrophic bacteria from intensive Litopenaeus vannamei ponds in South Sulawesi, Indonesia: Growth enhancement and nitrogen–sulfur transformation potential",
+   "wadah": "Aquaculture Reports",
+   "doi": "10.1016/j.aqrep.2026.103986",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini mengkaji bakteri mixotrof dari tambak udang intensif di Sulawesi Selatan serta potensinya dalam transformasi nitrogen dan sulfur. Relevan bagi keberlanjutan sektor akuakultur dan kesehatan lingkungan perairan budidaya.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Spatial and temporal modelling of deforestation and carbon loss in Riau Province, Indonesia",
+   "wadah": "Environmental Challenges",
+   "doi": "10.1016/j.envc.2026.101736",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini memodelkan deforestasi serta kehilangan karbon secara spasial dan temporal di Provinsi Riau. Temuannya sangat krusial bagi pembaca Indonesia untuk mengevaluasi kebijakan lingkungan dan laju perubahan tutupan lahan.",
+   "kategori": "ALAM & IKLIM",
+   "sejak_edisi": 445
+  },
+  {
+   "judul": "Push-net catch assemblage structure and environmental gradients across two seasonal sampling periods in the Musi River Estuary, Indonesia",
+   "wadah": "Marine Environmental Research",
+   "doi": "10.1016/j.marenvres.2026.108643",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini meneliti struktur hasil tangkapan jaring dorong dan gradien lingkungan di Estuari Sungai Musi lintas musim. Relevan untuk pemahaman ekologi estuari, pengelolaan perikanan tangkap, dan konservasi perairan di Indonesia.",
+   "kategori": "LAUT & PESISIR",
+   "sejak_edisi": 445
+  },
   {
    "judul": "Symbolic resistance and empowerment: Women's negotiation of patriarchal culture in rural Indonesia",
    "wadah": "Social Sciences &amp; Humanities Open",
@@ -55,60 +109,6 @@
    "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat, Papua. Temuannya memberikan wawasan penting bagi pengelolaan kawasan perlindungan laut.",
    "kategori": "ALAM & KONSERVASI",
    "sejak_edisi": 445
-  },
-  {
-   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
-   "wadah": "Results in Engineering",
-   "doi": "10.1016/j.rineng.2026.114520",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini memetakan multi-bahaya banjir dan tsunami secara terpadu di kawasan Bandara Internasional Yogyakarta. Sangat relevan untuk mitigasi risiko infrastruktur vital di wilayah pesisir.",
-   "kategori": "BENCANA & WILAYAH",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Balancing Flexibility and Protection: A Transaction Cost Analysis of Legal Classification for Gig Workers in Indonesia",
-   "wadah": "The Indonesian Journal of Economic Analysis of Law",
-   "doi": "10.84079/ijeal.v2i1.149",
-   "tanggal": "2027-2-2",
-   "alasan": "Makalah ini menganalisis klasifikasi hukum pekerja gig di Indonesia menggunakan pendekatan biaya transaksi untuk menyeimbangkan fleksibilitas dan perlindungan. Relevan di tengah pertumbuhan ekonomi digital.",
-   "kategori": "KETENAGAKERJAAN",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Resilience-oriented siting and sizing of PV–BESS in an earthquake-prone distribution feeder: A case study of Lombok, Indonesia",
-   "wadah": "Electric Power Systems Research",
-   "doi": "10.1016/j.epsr.2026.114778",
-   "tanggal": "2027-6",
-   "alasan": "Penelitian ini mengkaji penempatan dan penentuan ukuran sistem PV-BESS untuk ketahanan jaringan listrik terhadap gempa di Lombok. Relevan bagi pembaca untuk memahami solusi kelistrikan tangguh di wilayah rawan bencana Indonesia.",
-   "kategori": "ENERGI & INFRASTRUKTUR",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "Does tradition guarantee acceptance? Entomophagy experience, motivations, and barriers among adolescents in an indigenous insect-eating community in Indonesia",
-   "wadah": "Appetite",
-   "doi": "10.1016/j.appet.2026.108867",
-   "tanggal": "2027-4",
-   "alasan": "Studi ini mengeksplorasi pengalaman, motivasi, dan hambatan konsumsi serangga di kalangan remaja komunitas adat di Indonesia. Relevan untuk memahami tradisi pangan lokal dan keberlanjutan nutrisi masyarakat adat.",
-   "kategori": "SOSIAL & BUDAYA",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "The origin of natural hydrogen in the Banggai Peninsula, Central Sulawesi, Indonesia",
-   "wadah": "Geoscience Frontiers",
-   "doi": "10.1016/j.gsf.2026.102472",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini menyelidiki asal-usul hidrogen alam di Semenanjung Banggai, Sulawesi Tengah, menggunakan pendekatan geosains. Relevan bagi pembaca untuk mengetahui potensi sumber energi bersih baru di bumi Indonesia.",
-   "kategori": "ALAM & GEOLOGI",
-   "sejak_edisi": 443
-  },
-  {
-   "judul": "Cooking biodiversity: Traditional vegetable gastronomy, cultural heritage, and culinary identity among Javanese communities in Malang, Indonesia",
-   "wadah": "International Journal of Gastronomy and Food Science",
-   "doi": "10.1016/j.ijgfs.2026.101760",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini meneliti gastronomi sayuran tradisional, warisan budaya, dan identitas kuliner masyarakat Jawa di Malang. Relevan bagi publik untuk mendalami kekayaan keanekaragaman hayati pangan lokal nusantara.",
-   "kategori": "SOSIAL & BUDAYA",
-   "sejak_edisi": 443
   }
  ]
 }
