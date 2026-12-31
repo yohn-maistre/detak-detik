@@ -1,7 +1,70 @@
 {
- "diperbarui": "2026-12-30T02:05:00.099686+00:00",
- "edisi": 445,
+ "diperbarui": "2026-12-31T01:51:17.911713+00:00",
+ "edisi": 447,
  "pilihan": [
+  {
+   "judul": "Does tradition guarantee acceptance? Entomophagy experience, motivations, and barriers among adolescents in an indigenous insect-eating community in Indonesia",
+   "wadah": "Appetite",
+   "doi": "10.1016/j.appet.2026.108867",
+   "tanggal": "2027-4",
+   "alasan": "Makalah ini meneliti pengalaman, motivasi, dan hambatan konsumsi serangga tradisional di kalangan remaja pada komunitas pemakan serangga adat di Indonesia. Topik ini sangat relevan bagi pembaca untuk memahami pelestarian warisan budaya kuliner lokal di tengah modernisasi.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Cooking biodiversity: Traditional vegetable gastronomy, cultural heritage, and culinary identity among Javanese communities in Malang, Indonesia",
+   "wadah": "International Journal of Gastronomy and Food Science",
+   "doi": "10.1016/j.ijgfs.2026.101760",
+   "tanggal": "2027-3",
+   "alasan": "Studi ini menginvestigasi gastronomi sayuran tradisional, warisan budaya, dan identitas kuliner di kalangan komunitas Jawa di Malang, Indonesia. Penelitian ini penting untuk mendokumentasikan keanekaragaman hayati pangan lokal bagi pembaca Nusantara.",
+   "kategori": "MASYARAKAT & BUDAYA",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Cost-Utility Analysis of Dolutegravir Versus Efavirenz-Based Regimens for HIV Treatment in Indonesia: A Model-Based Extrapolation From Primary Healthcare Settings",
+   "wadah": "Value in Health Regional Issues",
+   "doi": "10.1016/j.vhri.2026.101676",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini melakukan analisis biaya-utilitas untuk pengobatan HIV antara rejimen Dolutegravir dan Efavirenz di fasilitas layanan kesehatan primer di Indonesia. Relevan guna memberikan referensi kebijakan efisiensi penanganan kesehatan masyarakat nasional.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Integrated satellite gravity inversion and geochemical characterization of low- to medium-enthalpy geothermal systems in an old volcanic setting: insights from South Sulawesi, Indonesia",
+   "wadah": "Geothermics",
+   "doi": "10.1016/j.geothermics.2026.103924",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini mengkaji inversi gravitasi satelit terpadu dan karakterisasi geokimia sistem panas bumi entalpi rendah hingga sedang di Sulawesi Selatan. Sangat relevan untuk pengembangan energi terbarukan geothermal di wilayah timur Indonesia.",
+   "kategori": "BENCANA & GEOLOGI",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Legal Pluralism and Everyday Resistance: Navigating Customary Forest Recognition in Post-Reformation Indonesia",
+   "wadah": "The Indonesian Journal of Sociolegal Development",
+   "doi": "10.84079/ijsld.v2i1.150",
+   "tanggal": "2027-3-1",
+   "alasan": "Studi ini menganalisis pluralisme hukum dan perlawanan sehari-hari dalam menavigasi pengakuan hutan adat di Indonesia pasca-reformasi. Relevan bagi pembaca untuk memahami dinamika agraria, hak masyarakat adat, dan tata kelola hutan.",
+   "kategori": "HUKUM & KEBIJAKAN",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Implementation challenges of postmortem CT-scan in a low-resource setting: Lesson from a methanol poisoning case in Indonesia",
+   "wadah": "Forensic Imaging",
+   "doi": "10.1016/j.fri.2026.200850",
+   "tanggal": "2027-3",
+   "alasan": "Penelitian ini membahas tantangan implementasi CT-scan postmortem melalui studi kasus keracunan metanol di fasilitas kesehatan terbatas di Indonesia. Relevan untuk meningkatkan standar investigasi forensik dan penanganan medis di tanah air.",
+   "kategori": "KESEHATAN PUBLIK",
+   "sejak_edisi": 447
+  },
+  {
+   "judul": "Integrated flood and tsunami multi-hazard mapping using analytical hierarchy process: a case study of Yogyakarta International Airport, Indonesia",
+   "wadah": "Results in Engineering",
+   "doi": "10.1016/j.rineng.2026.114520",
+   "tanggal": "2027-3",
+   "alasan": "Makalah ini melakukan pemetaan multi-bahaya banjir dan tsunami terpadu menggunakan proses hierarki analitik di Bandara Internasional Yogyakarta. Sangat penting bagi mitigasi bencana infrastruktur vital di wilayah pesisir rawan.",
+   "kategori": "BENCANA & GEOLOGI",
+   "sejak_edisi": 447
+  },
   {
    "judul": "&lt;p&gt;Bayesian Spatial Modeling of Recorded Dengue Cases in North Sumatra, Indonesia&lt;/p&gt;",
    "wadah": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
@@ -45,69 +108,6 @@
    "tanggal": "2027-3",
    "alasan": "Makalah ini memodelkan deforestasi serta kehilangan karbon secara spasial dan temporal di Provinsi Riau. Temuannya sangat krusial bagi pembaca Indonesia untuk mengevaluasi kebijakan lingkungan dan laju perubahan tutupan lahan.",
    "kategori": "ALAM & IKLIM",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Push-net catch assemblage structure and environmental gradients across two seasonal sampling periods in the Musi River Estuary, Indonesia",
-   "wadah": "Marine Environmental Research",
-   "doi": "10.1016/j.marenvres.2026.108643",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini meneliti struktur hasil tangkapan jaring dorong dan gradien lingkungan di Estuari Sungai Musi lintas musim. Relevan untuk pemahaman ekologi estuari, pengelolaan perikanan tangkap, dan konservasi perairan di Indonesia.",
-   "kategori": "LAUT & PESISIR",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Symbolic resistance and empowerment: Women's negotiation of patriarchal culture in rural Indonesia",
-   "wadah": "Social Sciences &amp; Humanities Open",
-   "doi": "10.1016/j.ssaho.2026.104242",
-   "tanggal": "2027-3",
-   "alasan": "Penelitian ini mengkaji resistensi simbolik dan pemberdayaan perempuan dalam menavigasi budaya patriarki di pedesaan Indonesia. Relevan bagi pembaca untuk memahami dinamika sosial gender di tingkat akar rumput.",
-   "kategori": "MASYARAKAT & BUDAYA",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "The knowledge-impact paradox: A systematic review of community-based stunting interventions in Rural Indonesia",
-   "wadah": "Journal of Pediatric Nursing",
-   "doi": "10.1016/j.pedn.2026.12.025",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini meninjau paradoks dampak pengetahuan dalam intervensi tengkes berbasis komunitas di pedesaan Indonesia. Penting untuk mengevaluasi efektivitas penanggulangan masalah gizi buruk secara nasional.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "The cultural construction of childcare: an ethnonursing study on family nursing and stunting in the Tenggerese community of Indonesia",
-   "wadah": "Journal of Pediatric Nursing",
-   "doi": "10.1016/j.pedn.2026.11.048",
-   "tanggal": "2027-3",
-   "alasan": "Makalah ini meneliti konstruksi kultural pengasuhan anak dan kaitannya dengan tengkes pada komunitas Tengger melalui pendekatan etnografi keperawatan. Relevan untuk memahami konteks lokal kesehatan anak.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Spatiotemporal forecasting of dengue haemorrhagic fever in Indonesia: a comparative study of GSTARX, GSTARIMAX, and spatial LSTM models for enhanced public safety",
-   "wadah": "Journal of Biosafety and Biosecurity",
-   "doi": "10.1016/j.jobb.2026.10.002",
-   "tanggal": "2027-3",
-   "alasan": "Riset ini melakukan peramalan spatiotemporal demam berdarah dengue di Indonesia menggunakan model pemodelan spasial. Temuannya krusial untuk meningkatkan mitigasi dini dan keselamatan kesehatan masyarakat.",
-   "kategori": "KESEHATAN PUBLIK",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Fuel price volatility and freight logistics cost vulnerability: evidence from freight modal structure in Indonesia — a comparative ASEAN case study",
-   "wadah": "Case Studies on Transport Policy",
-   "doi": "10.1016/j.cstp.2026.102013",
-   "tanggal": "2027-3",
-   "alasan": "Artikel ini menganalisis kerentanan biaya logistik angkutan akibat volatilitas harga bahan bakar dalam struktur modal pengiriman di Indonesia. Relevan bagi pembuat kebijakan dan sektor transportasi domestik.",
-   "kategori": "INFRASTRUKTUR & LOGISTIK",
-   "sejak_edisi": 445
-  },
-  {
-   "judul": "Beyond the dualism: exploring the role of structure and agency in conservation success in Raja Ampat, Indonesia",
-   "wadah": "Journal for Nature Conservation",
-   "doi": "10.1016/j.jnc.2026.127496",
-   "tanggal": "2027-3",
-   "alasan": "Studi ini mengeksplorasi peran struktur dan agensi dalam keberhasilan konservasi alam di Raja Ampat, Papua. Temuannya memberikan wawasan penting bagi pengelolaan kawasan perlindungan laut.",
-   "kategori": "ALAM & KONSERVASI",
    "sejak_edisi": 445
   }
  ]

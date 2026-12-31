@@ -1,0 +1,121 @@
+{
+ "edisi": 447,
+ "terbit": "2026-12-31T01:49:27.800812+00:00",
+ "sesi": "pagi",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-447-02",
+   "judul": "Bareskrim Tetapkan 18 Tersangka Kasus Manipulasi Saham DSSA, Keuntungan Diduga Tembus Rp10,6 Triliun",
+   "skor": 29
+  },
+  {
+   "id": "klp-447-04",
+   "judul": "300 Penumpang KMP Rishel Selamat, Menhub Dudy Pastikan Penanganan dengan Maksimal",
+   "skor": 19
+  },
+  {
+   "id": "klp-447-15",
+   "judul": "Layanan Dukcapil Pulih 100% di Seluruh Indonesia Pasca-Serangan Ransomware, Warga Bisa Cetak e-KTP",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-13",
+   "judul": "1.170 Orang Tewas akibat Kecelakaan di Jabar Sepanjang Tahun 2026",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-10",
+   "judul": "Wapres Amran: Presiden Minta Investasi Rp17.000 Triliun Dikawal Khusus, Jangan Permainkan Investor",
+   "skor": 12
+  },
+  {
+   "id": "klp-447-20",
+   "judul": "Penjelasan Prof Nunuk soal Aneka Tunjangan Guru, PPPK Paruh Waktu dan Non-ASN juga Perlu Tahu",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-21",
+   "judul": "Aturan Tak Otomatis Naik Kelas Berlaku Mulai 2027, Cek Ketentuan Terbarunya",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-01",
+   "judul": "Bagpam Roum Setjen Kemhan Gelar Pelatihan Simulasi Penanganan Bahaya Terorisme bagi Pejabat VIP Kemhan Tahun 2026, Tingkatkan Profesionalisme Personel Pengamanan",
+   "skor": 41
+  },
+  {
+   "id": "klp-447-17",
+   "judul": "Ungkap 9 Kasus BBM Ilegal, Polres Inhu Tangkap 16 Tersangka dan Sita 10.500 Liter",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-19",
+   "judul": "Koops TNI Habema Amankan Terduga Penyalur Logistik KKB Egianus Kogoya di Wamena",
+   "skor": 9
+  },
+  {
+   "id": "klp-447-11",
+   "judul": "Keluarga Bos Showroom Steven Ajukan Ekshumasi, Tunjuk Dokter Forensik FKUI Djaja Surya Atmadja",
+   "skor": 12
+  },
+  {
+   "id": "klp-447-12",
+   "judul": "Polisi Terima 45 Laporan Penipuan Tiket Konser BTS, Kerugian Rp3,7 Miliar",
+   "skor": 12
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}
