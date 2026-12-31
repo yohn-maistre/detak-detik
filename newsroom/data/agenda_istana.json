@@ -4,8 +4,43 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-30T20:54:32+00:00",
+ "diambil": "2026-12-31T17:25:33+00:00",
  "acara": [
+  {
+   "id": "17a8dc456df4",
+   "url": "https://wapresri.go.id/wapres-amran-dorong-investasi-bumn-perkuat-industri-strategis-nasional/",
+   "judul": "Wapres Amran Dorong Investasi BUMN Perkuat Industri Strategis Nasional",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-31",
+   "tanggal_terbit": "2026-12-31",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "b25a9caaadf2",
+   "url": "https://wapresri.go.id/wapres-amran-jangan-permainkan-investor-investasi-serap-lapangan-kerja/",
+   "judul": "Wapres Amran: Jangan Permainkan Investor, Investasi Serap Lapangan Kerja",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2026-12-31",
+   "tanggal_terbit": "2026-12-31",
+   "audiens": null,
+   "topik": [
+    "ekonomi",
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "ede34bc1f415",
    "url": "https://setkab.go.id/usai-kunjungan-kerja-ke-papua-dan-maluku-presiden-prabowo-langsung-kumpulkan-pimpinan-tni-polri-di-istana/",

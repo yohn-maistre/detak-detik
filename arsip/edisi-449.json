@@ -1,0 +1,121 @@
+{
+ "edisi": 449,
+ "terbit": "2026-12-31T17:24:57.338420+00:00",
+ "sesi": "pagi",
+ "angka": {
+  "label": "Total kerugian negara dalam vonis korupsi yang diputus bulan ini.",
+  "nilai": 388350000000.0
+ },
+ "kliping": [
+  {
+   "id": "klp-449-01",
+   "judul": "Jelang Tahun Baru 2027 dan Arus Balik Nataru, PLN Tinjau Kesiapan Kelistrikan dan SPKLU di Jatim dan Jateng",
+   "skor": 47
+  },
+  {
+   "id": "klp-449-21",
+   "judul": "Server Dukcapil Diserang Ransomware, Apakah Data Penduduk Bocor?",
+   "skor": 6
+  },
+  {
+   "id": "klp-449-04",
+   "judul": "Gempa Trenggalek: 48 Bangunan di Lumajang Rusak, Termasuk Rumah Milik Sri Wahyuningsih",
+   "skor": 21
+  },
+  {
+   "id": "klp-449-05",
+   "judul": "Kilang LPG Cilamaya Karawang Terbakar, Polisi Pastikan Tak Ada Korban Jiwa",
+   "skor": 13
+  },
+  {
+   "id": "klp-449-14",
+   "judul": "BSSN: 3,8 Miliar Percobaan Serangan Siber Terjadi di RI Sepanjang 2026",
+   "skor": 9
+  },
+  {
+   "id": "klp-449-17",
+   "judul": "August Mellaz Resmi Jadi Ketua KPU Gantikan Afifuddin yang Diberhentikan DKPP",
+   "skor": 8
+  },
+  {
+   "id": "klp-449-13",
+   "judul": "Pemerintah Klaim MBG Bisa Hemat Pengeluaran Kelas Menengah Rp600 Ribu per Bulan",
+   "skor": 9
+  },
+  {
+   "id": "klp-449-18",
+   "judul": "ASTRO Buka Suara soal Insiden Kebocoran Data Pribadi di Aplikasi: Kami dengan Tulus Memohon Maaf",
+   "skor": 7
+  },
+  {
+   "id": "klp-449-20",
+   "judul": "Google diretas saat Natal, kode model AI tercanggihnya dicuri",
+   "skor": 6
+  },
+  {
+   "id": "klp-449-22",
+   "judul": "Waspada RPG Stealer, Malware yang Menyamar sebagai Update Google Chrome untuk Curi Data Mac",
+   "skor": 6
+  },
+  {
+   "id": "klp-449-03",
+   "judul": "Empat terdakwa penganiayaan Silva dituntut 20 tahun pidana penjara, jaksa pakai pasal pembunuhan berencana",
+   "skor": 25
+  },
+  {
+   "id": "klp-449-07",
+   "judul": "Eks Wakapolda Babel Brigjen Murry Muranda dan Kapolres Belitung AKBP Satria Darma Didemosi Terkait Kasus Tambang Ilegal",
+   "skor": 11
+  }
+ ],
+ "janji": [
+  {
+   "id": "pdb-8",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "mbg-82jt",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "rumah-3jt",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "beras-impor-0",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "b50-2026",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "miskin-ekstrem-0",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "elektrifikasi-100",
+   "status": "BERJALAN"
+  },
+  {
+   "id": "kopdes-80rb",
+   "status": "TIDAK TERCAPAI"
+  },
+  {
+   "id": "sekolah-rakyat-100",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "guru-nonasn-2jt",
+   "status": "TERCAPAI"
+  },
+  {
+   "id": "jetp-cair",
+   "status": "DATA TIDAK TERSEDIA"
+  },
+  {
+   "id": "hutan-12jt-ha",
+   "status": "DATA TIDAK TERSEDIA"
+  }
+ ]
+}
