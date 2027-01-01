@@ -4,8 +4,42 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2026-12-31T17:25:33+00:00",
+ "diambil": "2027-01-01T02:21:14+00:00",
  "acara": [
+  {
+   "id": "957973c00c24",
+   "url": "https://wapresri.go.id/sambut-2027-wapres-amran-ajak-masyarakat-perkuat-ketahanan-ekonomi-dan-kemandirian-nasional/",
+   "judul": "Sambut 2027, Wapres Amran Ajak Masyarakat Perkuat Ketahanan Ekonomi dan Kemandirian Nasional",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-01",
+   "tanggal_terbit": "2027-01-01",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "65fd7ca0f50d",
+   "url": "https://wapresri.go.id/pesan-akhir-tahun-wapres-amran-soroti-lapangan-kerja-dan-harapan-generasi-muda-papua/",
+   "judul": "Pesan Akhir Tahun, Wapres Amran Soroti Lapangan Kerja dan Harapan Generasi Muda Papua",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-01",
+   "tanggal_terbit": "2027-01-01",
+   "audiens": null,
+   "topik": [
+    "pangan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "17a8dc456df4",
    "url": "https://wapresri.go.id/wapres-amran-dorong-investasi-bumn-perkuat-industri-strategis-nasional/",

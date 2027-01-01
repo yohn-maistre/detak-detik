@@ -9,7 +9,7 @@
   "https://kontras.org/feed/",
   "https://antikorupsi.org/rss.xml"
  ],
- "diambil": "2026-12-31T17:47:09+00:00",
+ "diambil": "2027-01-01T02:21:45+00:00",
  "baris": [
   {
    "id": "e568c313042c",
@@ -202,6 +202,16 @@
    "tanggal": "2026-12-31",
    "kanal": "kemhan",
    "lembaga": "Kemhan",
+   "cabang": "aparat"
+  },
+  {
+   "id": "ffae325928f8",
+   "url": "https://tniad.mil.id/yonif-tp-823-raja-wakaaka/",
+   "judul": "Yonif TP 823/Raja Wakaaka",
+   "ringkas": null,
+   "tanggal": "2026-12-31",
+   "kanal": "tniad",
+   "lembaga": "TNI AD",
    "cabang": "aparat"
   },
   {
@@ -3276,16 +3286,6 @@
    "url": "https://tniad.mil.id/kasad-pimpin-pemakaman-militer-sertu-anumerta-heri-prasetyo/",
    "judul": "Kasad Pimpin Pemakaman Militer Sertu (Anumerta) Heri Prasetyo",
    "ringkas": "Trenggalek, tniad.mil.id – Kepala Staf Angkatan Darat (Kasad) Jenderal TNI Tandyo Budi R. memimpin upacara pemakaman militer Sertu (Anumerta) Heri Prasetyo di Taman Makam Pahlawan (TMP) Karangsuko, Kabupaten Trenggalek, Jawa...",
-   "tanggal": "2026-11-07",
-   "kanal": "tniad",
-   "lembaga": "TNI AD",
-   "cabang": "aparat"
-  },
-  {
-   "id": "b6b4774abd4f",
-   "url": "https://tniad.mil.id/pangdam-xxii-tambun-bungai-pimpin-pelepasan-jenazah-sertu-anumerta-heri-prasetyo/",
-   "judul": "Pangdam XXII/Tambun Bungai Pimpin Pelepasan Jenazah Sertu (Anumerta) Heri Prasetyo",
-   "ringkas": "SERUYAN, tniad.mil.id – Pangdam XXII/Tambun Bungai Mayjen TNI Zainul Arifin, S.A.P., M.Sc., memimpin upacara pelepasan jenazah Sertu (Anumerta) Heri Prasetyo, prajurit TNI AD yang gugur dalam kecelakaan helikopter MI-17V5 TNI...",
    "tanggal": "2026-11-07",
    "kanal": "tniad",
    "lembaga": "TNI AD",
