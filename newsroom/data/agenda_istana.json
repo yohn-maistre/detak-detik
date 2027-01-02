@@ -4,8 +4,102 @@
   "https://setkab.go.id/feed/",
   "https://www.wapresri.go.id/feed/"
  ],
- "diambil": "2027-01-01T02:21:14+00:00",
+ "diambil": "2027-01-02T16:50:54+00:00",
  "acara": [
+  {
+   "id": "29341e94d417",
+   "url": "https://wapresri.go.id/wapres-amran-ajak-alumni-perguruan-tinggi-se-indonesia-bergandengan-tangan-bangun-indonesia/",
+   "judul": "Wapres Amran Ajak Alumni Perguruan Tinggi se-Indonesia Bergandengan Tangan Bangun Indonesia",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [
+    "pendidikan"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "bf08ad8fbd43",
+   "url": "https://wapresri.go.id/wapres-amran-kritik-konstruktif-baik-bagi-negara-persatuan-tetap-terjaga/",
+   "judul": "Wapres Amran: Kritik Konstruktif Baik bagi Negara, Persatuan Tetap Terjaga",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "39c3cba4f45a",
+   "url": "https://wapresri.go.id/wapres-amran-investasi-jantung-pertumbuhan-ekonomi-harus-dipercepat-realisasinya/",
+   "judul": "Wapres Amran: Investasi Jantung Pertumbuhan Ekonomi, Harus Dipercepat Realisasinya",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [
+    "ekonomi"
+   ],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "1888d09ca92d",
+   "url": "https://wapresri.go.id/wapres-amran-alumni-unhas-harus-jadi-obor-penerang-di-seluruh-nusantara/",
+   "judul": "Wapres Amran: Alumni Unhas Harus Jadi Obor Penerang di Seluruh Nusantara",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "96a8980d86cb",
+   "url": "https://wapresri.go.id/wapres-amran-ajak-alumni-unhas-jadikan-perbedaan-sebagai-kekuatan-untuk-membangun-bangsa/",
+   "judul": "Wapres Amran Ajak Alumni Unhas Jadikan Perbedaan sebagai Kekuatan untuk Membangun Bangsa",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
+  {
+   "id": "8b57a49aab65",
+   "url": "https://wapresri.go.id/wapres-amran-indonesia-harus-lakukan-lompatan-eksponensial-kolaborasi-jadi-kunci-menuju-negara-maju/",
+   "judul": "Wapres Amran: Indonesia Harus Lakukan Lompatan Eksponensial, Kolaborasi Jadi Kunci Menuju Negara Maju",
+   "aktor": "WAPRES",
+   "jenis": "LAINNYA",
+   "tanggal_acara": "2027-01-02",
+   "tanggal_terbit": "2027-01-02",
+   "audiens": null,
+   "topik": [],
+   "venue": null,
+   "kota": null,
+   "prov": null,
+   "prov_nama": null
+  },
   {
    "id": "957973c00c24",
    "url": "https://wapresri.go.id/sambut-2027-wapres-amran-ajak-masyarakat-perkuat-ketahanan-ekonomi-dan-kemandirian-nasional/",
